@@ -1,0 +1,8 @@
+calibration_id,source_asset,asset_url,x0_pixel,x1_pixel,x0_value,x1_value,x_unit,y0_pixel,y1_pixel,y0_value,y1_value,y_unit,y_transform
+camp_4a,camp-f4.jpg,https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20da/3299535/1fb2ef499c51/nihms-276245-f0004.jpg,52.7,382.3,0,600,s,241.1,3.2,0,1,fraction,linear
+camp_4b,camp-f4.jpg,https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20da/3299535/1fb2ef499c51/nihms-276245-f0004.jpg,52.7,381.5,0,100,s,532.8,285.8,0,1,fraction,linear
+camp_4c,camp-f4.jpg,https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20da/3299535/1fb2ef499c51/nihms-276245-f0004.jpg,52.7,381.5,0,100,s,805.5,558.5,0.01,1,fraction,log10
+adhi_2b,adhikari-f2.jpg,https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5ba/4800024/3976e762fbc3/nihms398339f2.jpg,617.4,1045.6,0,1200,s,342.4,21.7,0,1.2,fraction,linear
+adhi_s1,adhikari-s1.png,https://ndownloader.figshare.com/files/4139014,78.4,491.1,0,1200,s,298.5,44.0,0,1,fraction,linear
+adhi_s7,adhikari-s7.png,https://ndownloader.figshare.com/files/4139014,68.5,475.2,0,12,pN,338.7,29.6,0,1.4,min^-1,linear
+adhi_s10,adhikari-s10.png,https://ndownloader.figshare.com/files/4139014,68.8,382.2,0,600,s,306.8,26.4,1e-05,1,fraction,log10

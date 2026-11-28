@@ -1,0 +1,180 @@
+observation_id,figure,panel,source_id,pass_a_x_px,pass_a_y_px,pass_b_x_px,pass_b_y_px,pass_a_x,pass_a_y,pass_b_x,pass_b_y,abs_x_repeat_difference,abs_y_repeat_difference,x_reading_floor_px,y_reading_floor_px,method_pass_b,reading_flag
+FLYNN2013-F4-zero-0000,4,whole,FLYNN2013,121.00,49.00,120.70,48.44,-4.252774,413.636364,-3.462042,414.305311,0.790732,0.668948,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-zero-0300,4,whole,FLYNN2013,160.00,120.00,159.97,119.45,297.371176,332.954545,300.615550,333.571542,3.244374,0.616996,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-zero-0600,4,whole,FLYNN2013,199.00,194.00,198.50,193.50,598.995125,248.863636,598.916799,249.386728,0.078326,0.523092,2,3,geometric partial symbol read,three markers intersect; second read uses visible parts of each symbol
+FLYNN2013-F4-zero-0900,4,whole,FLYNN2013,238.00,278.00,237.50,277.17,900.619075,153.409091,900.890976,154.258691,0.271902,0.849600,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-zero-1200,4,whole,FLYNN2013,277.00,370.00,276.50,369.50,1202.243024,48.863636,1202.865153,49.290498,0.622129,0.426862,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-0300,4,whole,FLYNN2013,160.00,198.00,160.06,197.72,297.371176,244.318182,301.278662,244.588966,3.907487,0.270784,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-0600,4,whole,FLYNN2013,199.00,207.00,198.70,206.20,598.995125,234.090909,600.465385,234.947966,1.470260,0.857057,2,3,geometric partial symbol read,three markers intersect; second read uses visible parts of each symbol
+FLYNN2013-F4-low-0900,4,whole,FLYNN2013,238.00,224.00,237.37,223.49,900.619075,214.772727,899.863853,215.291017,0.755221,0.518290,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-1200,4,whole,FLYNN2013,277.00,242.00,276.28,242.36,1202.243024,194.318182,1201.140243,193.841338,1.102781,0.476843,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-1500,4,whole,FLYNN2013,316.00,258.00,314.82,257.62,1503.866974,176.136364,1499.601467,176.490709,4.265507,0.354345,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-1800,4,whole,FLYNN2013,354.00,269.00,353.49,268.41,1797.756976,163.636364,1799.031473,164.216062,1.274497,0.579698,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-2100,4,whole,FLYNN2013,393.00,281.00,392.50,281.12,2099.380925,150.000000,2101.044756,149.773314,1.663830,0.226686,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-2400,4,whole,FLYNN2013,432.00,294.00,431.39,293.46,2401.004875,135.227273,2402.137312,135.746343,1.132437,0.519070,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-2700,4,whole,FLYNN2013,471.00,310.00,470.34,309.27,2702.628824,117.045455,2703.780833,117.763511,1.152008,0.718056,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-3000,4,whole,FLYNN2013,509.00,337.00,508.63,336.24,2996.518826,86.363636,3000.230939,87.104138,3.712112,0.740502,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-low-3300,4,whole,FLYNN2013,548.00,375.00,547.36,374.44,3298.142776,43.181818,3300.114525,43.674161,1.971749,0.492343,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-0000,4,whole,FLYNN2013,121.00,216.00,120.95,215.77,-4.252774,223.863636,-1.521909,224.071877,2.730865,0.208241,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-0300,4,whole,FLYNN2013,160.00,219.00,160.00,218.90,297.371176,220.454545,300.814087,220.503790,3.442911,0.049245,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-0600,4,whole,FLYNN2013,199.00,213.00,198.70,212.60,598.995125,227.272727,600.465385,227.671739,1.470260,0.399012,2,3,geometric partial symbol read,three markers intersect; second read uses visible parts of each symbol
+FLYNN2013-F4-control-0900,4,whole,FLYNN2013,238.00,201.00,237.53,201.00,900.619075,240.909091,901.154085,240.859900,0.535011,0.049191,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-1200,4,whole,FLYNN2013,277.00,193.00,276.31,192.76,1202.243024,250.000000,1201.408914,250.226373,0.834110,0.226373,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-1500,4,whole,FLYNN2013,316.00,185.00,315.20,184.82,1503.866974,259.090909,1502.546521,259.260188,1.320453,0.169279,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-1800,4,whole,FLYNN2013,354.00,191.00,353.50,191.02,1797.756976,252.272727,1799.106761,252.207753,1.349785,0.064974,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-2100,4,whole,FLYNN2013,393.00,195.00,392.50,194.85,2099.380925,247.727273,2101.044756,247.847162,1.663830,0.119889,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-2400,4,whole,FLYNN2013,432.00,204.00,431.17,203.93,2401.004875,237.500000,2400.490630,237.530377,0.514245,0.030377,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-2700,4,whole,FLYNN2013,470.00,200.00,470.31,199.76,2694.894877,242.045455,2703.536870,242.268000,8.641994,0.222546,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-3000,4,whole,FLYNN2013,509.00,197.00,508.67,196.95,2996.518826,245.454545,3000.539195,245.461169,4.020369,0.006624,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-3300,4,whole,FLYNN2013,548.00,188.00,547.38,188.05,3298.142776,255.681818,3300.239549,255.587583,2.096773,0.094235,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F4-control-3600,4,whole,FLYNN2013,587.00,190.00,586.50,189.85,3599.766725,253.409091,3603.172712,253.531714,3.405986,0.122623,1,1.5,grayscale mask centroid (pixel intensity <108),
+FLYNN2013-F5-control-mean,5,lower,FLYNN2013,209,385.50,209,385.00,,-0.00000463,,0.00000520,,0.00000983,,1,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-control-mean_plus_sd,5,lower,FLYNN2013,209,381.50,209,381.00,,0.00004172,,0.00005139,,0.00000967,,1.5,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-control-mean_minus_sd,5,lower,FLYNN2013,209,389.50,209,389.00,,-0.00005098,,-0.00004099,,0.00000999,,1.5,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-high-mean,5,lower,FLYNN2013,326,371.50,326,371.00,,0.00015759,,0.00016686,,0.00000927,,1,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-high-mean_plus_sd,5,lower,FLYNN2013,326,365.50,326,365.00,,0.00022712,,0.00023615,,0.00000903,,1.5,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-high-mean_minus_sd,5,lower,FLYNN2013,326,377.50,326,377.00,,0.00008807,,0.00009758,,0.00000951,,1.5,dark pixels along horizontal bar or cap,broken axis; lower scale only
+FLYNN2013-F5-low-mean,5,upper,FLYNN2013,443,194.50,443,194.00,,0.01867790,,0.01893204,,0.00025414,,1,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F5-low-mean_plus_sd,5,upper,FLYNN2013,443,183.50,443,183.00,,0.02509803,,0.02533981,,0.00024177,,1.5,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F5-low-mean_minus_sd,5,upper,FLYNN2013,443,205.50,443,205.00,,0.01225776,,0.01252427,,0.00026651,,1.5,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F5-zero-mean,5,upper,FLYNN2013,560,99.50,560,99.00,,0.07412453,,0.07427184,,0.00014732,,1,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F5-zero-mean_plus_sd,5,upper,FLYNN2013,560,35.50,560,35.00,,0.11147805,,0.11155340,,0.00007535,,1.5,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F5-zero-mean_minus_sd,5,upper,FLYNN2013,560,164.50,560,164.00,,0.03618736,,0.03640777,,0.00022041,,1.5,dark pixels along horizontal bar or cap,broken axis; upper scale only
+FLYNN2013-F3a-envelope-high-01,3,a,FLYNN2013,120.00,190.00,120.00,190.17,0.002758,0.185000,0.002785,0.181634,0.000027,0.003366,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-02,3,a,FLYNN2013,135.00,178.00,135.00,178.23,0.004331,0.245000,0.004356,0.241325,0.000025,0.003675,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-03,3,a,FLYNN2013,150.00,157.00,150.00,156.77,0.005904,0.350000,0.005927,0.348648,0.000023,0.001352,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-04,3,a,FLYNN2013,165.00,144.00,165.00,143.45,0.007477,0.415000,0.007497,0.415239,0.000020,0.000239,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-05,3,a,FLYNN2013,180.00,126.00,180.00,125.45,0.009050,0.505000,0.009068,0.505235,0.000018,0.000235,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-06,3,a,FLYNN2013,195.00,117.00,195.00,117.09,0.010623,0.550000,0.010639,0.547051,0.000016,0.002949,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-07,3,a,FLYNN2013,210.00,90.00,210.00,90.00,0.012196,0.685000,0.012209,0.682500,0.000013,0.002500,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-08,3,a,FLYNN2013,225.00,65.00,225.00,65.36,0.013769,0.810000,0.013780,0.805705,0.000011,0.004295,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-09,3,a,FLYNN2013,240.00,66.00,240.00,66.38,0.015342,0.805000,0.015351,0.800602,0.000008,0.004398,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-10,3,a,FLYNN2013,255.00,54.00,255.00,54.39,0.016915,0.865000,0.016921,0.860574,0.000006,0.004426,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-high-11,3,a,FLYNN2013,270.00,39.00,270.00,38.40,0.018488,0.940000,0.018492,0.940483,0.000004,0.000483,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-01,3,a,FLYNN2013,120.00,205.00,120.00,205.09,0.002758,0.110000,0.002785,0.107045,0.000027,0.002955,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-02,3,a,FLYNN2013,135.00,192.00,135.00,191.49,0.004331,0.175000,0.004356,0.175026,0.000025,0.000026,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-03,3,a,FLYNN2013,150.00,188.00,150.00,187.86,0.005904,0.195000,0.005927,0.193222,0.000023,0.001778,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-04,3,a,FLYNN2013,165.00,183.00,165.00,183.40,0.007477,0.220000,0.007497,0.215478,0.000020,0.004522,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-05,3,a,FLYNN2013,180.00,171.00,180.00,171.59,0.009050,0.280000,0.009068,0.274535,0.000018,0.005465,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-06,3,a,FLYNN2013,195.00,141.00,195.00,140.74,0.010623,0.430000,0.010639,0.428793,0.000016,0.001207,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-07,3,a,FLYNN2013,210.00,126.00,210.00,125.55,0.012196,0.505000,0.012209,0.504750,0.000013,0.000250,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-08,3,a,FLYNN2013,225.00,107.00,225.00,107.01,0.013769,0.600000,0.013780,0.597435,0.000011,0.002565,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-09,3,a,FLYNN2013,240.00,99.00,240.00,99.41,0.015342,0.640000,0.015351,0.635442,0.000008,0.004558,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-10,3,a,FLYNN2013,255.00,86.00,255.00,85.48,0.016915,0.705000,0.016921,0.705088,0.000006,0.000088,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3a-envelope-low-11,3,a,FLYNN2013,270.00,75.00,270.00,75.12,0.018488,0.760000,0.018492,0.756904,0.000004,0.003096,1,3,column darkness centroid within five pixels,cross-time envelope only
+FLYNN2013-F3b-300-01,3,b,FLYNN2013,120.00,469.00,120.00,469.06,0.015642,0.755053,0.015782,0.746835,0.000140,0.008218,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-300-02,3,b,FLYNN2013,130.00,442.00,130.00,441.77,0.021229,0.998000,0.021369,0.993515,0.000140,0.004486,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-300-03,3,b,FLYNN2013,138.00,416.00,138.00,415.80,0.025698,1.231950,0.025838,1.228387,0.000140,0.003563,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-300-04,3,b,FLYNN2013,145.00,388.00,145.00,387.98,0.029609,1.483895,0.029749,1.479843,0.000140,0.004053,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-600-01,3,b,FLYNN2013,120.00,485.00,120.00,485.33,0.015642,0.611084,0.015782,0.599687,0.000140,0.011397,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-600-02,3,b,FLYNN2013,145.00,398.00,145.00,397.84,0.029609,1.393915,0.029749,1.390701,0.000140,0.003214,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-600-03,3,b,FLYNN2013,152.00,379.00,152.00,379.22,0.033520,1.564878,0.033659,1.559117,0.000140,0.005761,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-01,3,b,FLYNN2013,130.00,463.00,130.00,462.98,0.021229,0.809041,0.021369,0.801728,0.000140,0.007313,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-02,3,b,FLYNN2013,138.00,444.00,138.00,443.90,0.025698,0.980004,0.025838,0.974262,0.000140,0.005743,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-03,3,b,FLYNN2013,145.00,428.00,145.00,427.79,0.029609,1.123973,0.029749,1.119902,0.000140,0.004071,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-04,3,b,FLYNN2013,152.00,414.00,152.00,413.76,0.033520,1.249946,0.033659,1.246814,0.000140,0.003132,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-05,3,b,FLYNN2013,160.00,399.00,160.00,398.95,0.037989,1.384917,0.038129,1.380730,0.000140,0.004187,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-900-06,3,b,FLYNN2013,170.00,375.00,170.00,375.01,0.043575,1.600870,0.043715,1.597109,0.000140,0.003761,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-01,3,b,FLYNN2013,145.00,462.00,145.00,461.78,0.029609,0.818039,0.029749,0.812584,0.000140,0.005455,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-02,3,b,FLYNN2013,152.00,448.00,152.00,448.39,0.033520,0.944012,0.033659,0.933712,0.000140,0.010300,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-03,3,b,FLYNN2013,160.00,434.00,160.00,433.89,0.037989,1.069985,0.038129,1.064743,0.000140,0.005241,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-04,3,b,FLYNN2013,170.00,415.00,170.00,415.00,0.043575,1.240948,0.043715,1.235565,0.000140,0.005383,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-05,3,b,FLYNN2013,180.00,397.00,180.00,397.42,0.049162,1.402913,0.049302,1.394554,0.000140,0.008359,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-06,3,b,FLYNN2013,190.00,387.00,190.00,387.02,0.054749,1.492894,0.054888,1.488594,0.000140,0.004300,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1200-07,3,b,FLYNN2013,200.00,376.00,200.00,375.98,0.060335,1.591872,0.060475,1.588390,0.000140,0.003482,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-01,3,b,FLYNN2013,152.00,458.00,152.00,457.88,0.033520,0.854032,0.033659,0.847908,0.000140,0.006124,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-02,3,b,FLYNN2013,160.00,447.00,160.00,447.16,0.037989,0.953010,0.038129,0.944844,0.000140,0.008166,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-03,3,b,FLYNN2013,170.00,432.00,170.00,432.14,0.043575,1.087981,0.043715,1.080600,0.000140,0.007381,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-04,3,b,FLYNN2013,180.00,408.00,180.00,408.86,0.049162,1.303934,0.049302,1.291092,0.000140,0.012842,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-05,3,b,FLYNN2013,200.00,381.00,200.00,380.94,0.060335,1.546882,0.060475,1.543543,0.000140,0.003339,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-06,3,b,FLYNN2013,210.00,365.00,210.00,365.14,0.065922,1.690851,0.066062,1.686366,0.000140,0.004485,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1500-07,3,b,FLYNN2013,220.00,351.00,220.00,351.39,0.071508,1.816824,0.071648,1.810704,0.000140,0.006120,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-01,3,b,FLYNN2013,160.00,462.00,160.00,461.87,0.037989,0.818039,0.038129,0.811780,0.000140,0.006259,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-02,3,b,FLYNN2013,180.00,441.00,180.00,441.22,0.049162,1.006998,0.049302,0.998523,0.000140,0.008475,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-03,3,b,FLYNN2013,200.00,414.00,200.00,413.86,0.060335,1.249946,0.060475,1.245879,0.000140,0.004067,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-04,3,b,FLYNN2013,220.00,380.00,220.00,379.61,0.071508,1.555880,0.071648,1.555518,0.000140,0.000362,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-05,3,b,FLYNN2013,240.00,354.00,240.00,354.20,0.082682,1.789829,0.082821,1.785348,0.000140,0.004482,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-1800-06,3,b,FLYNN2013,250.00,347.00,250.00,347.08,0.088268,1.852816,0.088408,1.849682,0.000140,0.003134,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-01,3,b,FLYNN2013,180.00,459.00,180.00,458.73,0.049162,0.845033,0.049302,0.840236,0.000140,0.004797,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-02,3,b,FLYNN2013,200.00,439.00,200.00,439.28,0.060335,1.024995,0.060475,1.016059,0.000140,0.008936,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-03,3,b,FLYNN2013,220.00,410.00,220.00,410.77,0.071508,1.285938,0.071648,1.273825,0.000140,0.012113,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-04,3,b,FLYNN2013,240.00,386.00,240.00,385.73,0.082682,1.501892,0.082821,1.500189,0.000140,0.001703,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-05,3,b,FLYNN2013,260.00,362.00,260.00,362.32,0.093855,1.717845,0.093994,1.711869,0.000140,0.005976,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2100-06,3,b,FLYNN2013,280.00,346.00,280.00,345.58,0.105028,1.861814,0.105167,1.863220,0.000139,0.001406,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-01,3,b,FLYNN2013,180.00,476.00,180.00,476.45,0.049162,0.692067,0.049302,0.679946,0.000140,0.012120,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-02,3,b,FLYNN2013,200.00,457.00,200.00,457.13,0.060335,0.863030,0.060475,0.854685,0.000140,0.008344,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-03,3,b,FLYNN2013,220.00,440.00,220.00,440.08,0.071508,1.015997,0.071648,1.008865,0.000140,0.007132,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-04,3,b,FLYNN2013,240.00,421.00,240.00,420.58,0.082682,1.186960,0.082821,1.185161,0.000140,0.001798,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-05,3,b,FLYNN2013,260.00,396.00,260.00,395.75,0.093855,1.411911,0.093994,1.409648,0.000140,0.002263,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-06,3,b,FLYNN2013,280.00,376.00,280.00,375.73,0.105028,1.591872,0.105167,1.590605,0.000139,0.001267,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-07,3,b,FLYNN2013,300.00,360.00,300.00,359.35,0.116201,1.735841,0.116341,1.738698,0.000139,0.002857,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2400-08,3,b,FLYNN2013,320.00,345.00,320.00,344.89,0.127374,1.870812,0.127514,1.869490,0.000139,0.001322,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-01,3,b,FLYNN2013,180.00,490.00,180.00,489.41,0.049162,0.566094,0.049302,0.562814,0.000140,0.003279,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-02,3,b,FLYNN2013,200.00,475.00,200.00,474.80,0.060335,0.701065,0.060475,0.694920,0.000140,0.006144,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-03,3,b,FLYNN2013,220.00,460.00,220.00,459.70,0.071508,0.836035,0.071648,0.831411,0.000140,0.004624,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-04,3,b,FLYNN2013,240.00,443.00,240.00,443.34,0.082682,0.989002,0.082821,0.979389,0.000140,0.009613,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-05,3,b,FLYNN2013,260.00,428.00,260.00,427.98,0.093855,1.123973,0.093994,1.118193,0.000140,0.005780,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-06,3,b,FLYNN2013,280.00,412.00,280.00,412.48,0.105028,1.267942,0.105167,1.258386,0.000139,0.009556,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-07,3,b,FLYNN2013,300.00,395.00,300.00,394.97,0.116201,1.420909,0.116341,1.416683,0.000139,0.004226,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-08,3,b,FLYNN2013,320.00,382.00,320.00,382.43,0.127374,1.537884,0.127514,1.530026,0.000139,0.007858,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-09,3,b,FLYNN2013,340.00,365.00,340.00,365.23,0.138547,1.690851,0.138687,1.685540,0.000139,0.005310,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-2700-10,3,b,FLYNN2013,350.00,359.00,350.00,358.97,0.144134,1.744839,0.144273,1.742186,0.000139,0.002653,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-01,3,b,FLYNN2013,170.00,522.00,170.00,521.33,0.043575,0.278156,0.043715,0.274225,0.000140,0.003930,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-02,3,b,FLYNN2013,200.00,505.00,200.00,504.88,0.060335,0.431123,0.060475,0.422893,0.000140,0.008230,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-03,3,b,FLYNN2013,220.00,492.00,220.00,492.59,0.071508,0.548098,0.071648,0.534031,0.000140,0.014067,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-04,3,b,FLYNN2013,240.00,483.00,240.00,483.33,0.082682,0.629080,0.082821,0.617813,0.000140,0.011267,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-05,3,b,FLYNN2013,260.00,473.00,260.00,473.16,0.093855,0.719061,0.093994,0.709746,0.000140,0.009315,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-06,3,b,FLYNN2013,280.00,463.00,280.00,463.12,0.105028,0.809041,0.105167,0.800507,0.000139,0.008534,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-07,3,b,FLYNN2013,300.00,453.00,300.00,452.54,0.116201,0.899022,0.116341,0.896143,0.000139,0.002879,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-08,3,b,FLYNN2013,320.00,442.00,320.00,442.14,0.127374,0.998000,0.127514,0.990207,0.000139,0.007793,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-09,3,b,FLYNN2013,340.00,434.00,340.00,434.12,0.138547,1.069985,0.138687,1.062737,0.000139,0.007248,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3000-10,3,b,FLYNN2013,350.00,430.00,350.00,430.18,0.144134,1.105977,0.144273,1.098318,0.000139,0.007659,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-01,3,b,FLYNN2013,190.00,542.00,190.00,541.81,0.054749,0.098195,0.054888,0.088983,0.000140,0.009211,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-02,3,b,FLYNN2013,220.00,539.00,220.00,538.96,0.071508,0.125189,0.071648,0.114840,0.000140,0.010349,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-03,3,b,FLYNN2013,250.00,536.00,250.00,536.03,0.088268,0.152183,0.088408,0.141330,0.000140,0.010853,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-04,3,b,FLYNN2013,280.00,533.00,280.00,533.06,0.105028,0.179177,0.105167,0.168184,0.000139,0.010993,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-05,3,b,FLYNN2013,310.00,530.00,310.00,530.11,0.121788,0.206171,0.121927,0.194846,0.000139,0.011325,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3b-3300-06,3,b,FLYNN2013,340.00,528.00,340.00,527.89,0.138547,0.224168,0.138687,0.214872,0.000139,0.009295,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-0-01,3,c,FLYNN2013,95.00,805.00,95.00,805.04,0.004055,0.596781,0.004141,0.592527,0.000086,0.004254,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-0-02,3,c,FLYNN2013,105.00,767.00,105.00,766.87,0.007663,0.979839,0.007757,0.978098,0.000093,0.001741,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-0-03,3,c,FLYNN2013,110.00,733.00,110.00,733.03,0.009467,1.322575,0.009564,1.319916,0.000097,0.002659,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-0-04,3,c,FLYNN2013,120.00,680.00,120.00,679.94,0.013076,1.856841,0.013180,1.856111,0.000104,0.000729,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-0-05,3,c,FLYNN2013,125.00,660.00,125.00,659.94,0.014880,2.058451,0.014988,2.058122,0.000108,0.000328,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-01,3,c,FLYNN2013,95.00,817.00,95.00,817.05,0.004055,0.475815,0.004141,0.471262,0.000086,0.004553,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-02,3,c,FLYNN2013,105.00,796.00,105.00,795.97,0.007663,0.687505,0.007757,0.684172,0.000093,0.003333,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-03,3,c,FLYNN2013,110.00,783.00,110.00,783.05,0.009467,0.818551,0.009564,0.814670,0.000097,0.003881,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-04,3,c,FLYNN2013,120.00,750.00,120.00,749.99,0.013076,1.151207,0.013180,1.148625,0.000104,0.002582,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-05,3,c,FLYNN2013,125.00,733.00,125.00,733.11,0.014880,1.322575,0.014988,1.319116,0.000108,0.003459,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-06,3,c,FLYNN2013,130.00,718.00,130.00,718.01,0.016684,1.473783,0.016796,1.471595,0.000112,0.002187,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-07,3,c,FLYNN2013,135.00,701.00,135.00,701.23,0.018488,1.645151,0.018604,1.641140,0.000116,0.004011,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-08,3,c,FLYNN2013,140.00,687.00,140.00,687.15,0.020292,1.786278,0.020412,1.783299,0.000119,0.002978,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-300-09,3,c,FLYNN2013,145.00,671.00,145.00,670.86,0.022096,1.947565,0.022219,1.947828,0.000123,0.000263,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-01,3,c,FLYNN2013,105.00,829.00,105.00,828.81,0.007663,0.354849,0.007757,0.352440,0.000093,0.002409,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-02,3,c,FLYNN2013,110.00,804.00,110.00,804.39,0.009467,0.606861,0.009564,0.599057,0.000097,0.007804,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-03,3,c,FLYNN2013,120.00,792.00,120.00,792.35,0.013076,0.727827,0.013180,0.720732,0.000104,0.007095,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-04,3,c,FLYNN2013,130.00,780.00,130.00,780.10,0.016684,0.848793,0.016796,0.844465,0.000112,0.004328,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-05,3,c,FLYNN2013,140.00,759.00,140.00,759.10,0.020292,1.060483,0.020412,1.056583,0.000119,0.003899,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-06,3,c,FLYNN2013,145.00,744.00,145.00,744.07,0.022096,1.211690,0.022219,1.208336,0.000123,0.003354,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-07,3,c,FLYNN2013,155.00,723.00,155.00,723.32,0.025705,1.423380,0.025835,1.418024,0.000131,0.005356,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-08,3,c,FLYNN2013,165.00,704.00,165.00,704.23,0.029313,1.614909,0.029451,1.610779,0.000138,0.004130,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-09,3,c,FLYNN2013,175.00,700.00,175.00,699.94,0.032921,1.655231,0.033066,1.654088,0.000145,0.001144,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-600-10,3,c,FLYNN2013,185.00,683.00,185.00,682.98,0.036529,1.826599,0.036682,1.825458,0.000153,0.001142,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-01,3,c,FLYNN2013,145.00,821.00,145.00,821.24,0.022096,0.435493,0.022219,0.428862,0.000123,0.006631,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-02,3,c,FLYNN2013,155.00,811.00,155.00,811.35,0.025705,0.536298,0.025835,0.528750,0.000131,0.007548,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-03,3,c,FLYNN2013,165.00,801.00,165.00,801.21,0.029313,0.637103,0.029451,0.631210,0.000138,0.005893,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-04,3,c,FLYNN2013,175.00,791.00,175.00,791.28,0.032921,0.737907,0.033066,0.731564,0.000145,0.006344,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-05,3,c,FLYNN2013,185.00,786.00,185.00,785.84,0.036529,0.788310,0.036682,0.786446,0.000153,0.001864,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-06,3,c,FLYNN2013,200.00,777.00,200.00,777.30,0.041942,0.879034,0.042106,0.872738,0.000164,0.006296,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-07,3,c,FLYNN2013,215.00,768.00,215.00,768.15,0.047354,0.969759,0.047529,0.965147,0.000175,0.004611,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-08,3,c,FLYNN2013,240.00,743.00,240.00,743.13,0.056375,1.221771,0.056569,1.217894,0.000194,0.003876,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-09,3,c,FLYNN2013,260.00,727.00,260.00,727.21,0.063591,1.383058,0.063800,1.378731,0.000209,0.004328,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-10,3,c,FLYNN2013,280.00,713.00,280.00,712.50,0.070808,1.524185,0.071031,1.527220,0.000224,0.003034,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-11,3,c,FLYNN2013,300.00,699.00,300.00,699.38,0.078024,1.665312,0.078263,1.659818,0.000239,0.005494,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-12,3,c,FLYNN2013,315.00,691.00,315.00,691.00,0.083436,1.745956,0.083686,1.744435,0.000250,0.001520,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-900-13,3,c,FLYNN2013,330.00,690.00,330.00,689.93,0.088849,1.756036,0.089110,1.755292,0.000261,0.000744,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-01,3,c,FLYNN2013,120.00,861.00,120.00,861.67,0.013076,0.032274,0.013180,0.020542,0.000104,0.011731,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-02,3,c,FLYNN2013,130.00,860.00,130.00,860.29,0.016684,0.042354,0.016796,0.034421,0.000112,0.007933,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-03,3,c,FLYNN2013,140.00,860.00,140.00,859.61,0.020292,0.042354,0.020412,0.041303,0.000119,0.001051,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-04,3,c,FLYNN2013,155.00,859.00,155.00,858.57,0.025705,0.052435,0.025835,0.051860,0.000131,0.000575,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-05,3,c,FLYNN2013,165.00,858.00,165.00,857.89,0.029313,0.062515,0.029451,0.058722,0.000138,0.003793,1,2.5,column darkness centroid within five pixels,sampled drawn line
+FLYNN2013-F3c-1200-06,3,c,FLYNN2013,175.00,857.00,175.00,857.16,0.032921,0.072596,0.033066,0.066093,0.000145,0.006502,1,2.5,column darkness centroid within five pixels,sampled drawn line

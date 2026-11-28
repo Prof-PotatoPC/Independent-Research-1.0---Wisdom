@@ -1,0 +1,8 @@
+observation_id,condition_id,series_id,source_locator,estimate_per_h,source_ci95_low_per_h,source_ci95_high_per_h,reading_bound_per_h,x_fig7_px,y_fig7_px,y_fig7_upper_cap_px,y_fig7_lower_cap_px,repeat_panel,repeat_x_px,repeat_y_px,repeat_upper_cap_px,repeat_lower_cap_px,repeat_estimate_per_h,repeat_ci95_low_per_h,repeat_ci95_high_per_h
+MANSOOR26-S3A-degradation-rate,MANSOOR26-S3A-enzyme,MANSOOR26-S3A-enzyme-fit,"Fig. 7, S3A loading condition",0.1758,0.1447,0.2254,0.00095,164,344,298,380,5F,829,213,190,231,0.1764,0.1449,0.2267
+MANSOOR26-S4A-degradation-rate,MANSOOR26-S4A-enzyme,MANSOOR26-S4A-enzyme-fit,"Fig. 7, S4A loading condition",0.2217,0.1917,0.2607,0.0012,343,301,271,328,6E,158,1014,991,1032,0.2215,0.1934,0.2634
+MANSOOR26-S3B-degradation-rate,MANSOOR26-S3B-enzyme,MANSOOR26-S3B-enzyme-fit,"Fig. 7, S3B loading condition",0.107,0.09,0.1313,0.00058,523,436,398,468,5F,969,259,240,275,0.1068,0.0897,0.1314
+MANSOOR26-S4B-degradation-rate,MANSOOR26-S4B-enzyme,MANSOOR26-S4B-enzyme-fit,"Fig. 7, S4B loading condition",0.2593,0.2254,0.3082,0.00211,702,272,240,298,6E,468,992,969,1012,0.2614,0.2248,0.3109
+MANSOOR26-S3C-degradation-rate,MANSOOR26-S3C-enzyme,MANSOOR26-S3C-enzyme-fit,"Fig. 7, S3C loading condition",0.0658,0.0551,0.0817,0.00036,881,526,486,559,5F,1109,303,283,320,0.0661,0.0549,0.0822
+MANSOOR26-S4C-degradation-rate,MANSOOR26-S4C-enzyme,MANSOOR26-S4C-enzyme-fit,"Fig. 7, S4C loading condition",0.1349,0.0966,0.2241,0.00073,1061,393,299,455,6E,778,1080,1012,1125,0.1347,0.0959,0.2248
+MANSOOR26-S3D-degradation-rate,MANSOOR26-S3D-enzyme,MANSOOR26-S3D-enzyme-fit,"Fig. 7, S3D loading condition",0.095,0.0786,0.1198,0.00051,1240,458,415,493,5F,1249,270,248,287,0.0947,0.0787,0.1204

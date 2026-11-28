@@ -1,6 +1,8 @@
 # Task 2 handoff · Build the evidence dataset
 
-**November 28, 2026 · Task 1 complete · Task 2 pending**
+**November 28, 2026 · Handoff prepared after Task 1**
+
+Task 2 is complete. See the [evidence dataset](evidence/v1.0.0/README.md) and the [Task 3 handoff](task-3-handoff.md).
 
 Use the [Task 1 protocol v1.0.0](study-protocol-v1.0.0.md) as the source of record for both virtual experiments, decision rules, and fitting and holdout assignments. The [Task 2 prompt](3d-study-prompts.md#task-2) defines the evidence-building deliverables. The [research inventory](simulation-research.md) is a starting point for retrieval.
 

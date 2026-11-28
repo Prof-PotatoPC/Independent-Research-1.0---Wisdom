@@ -1,0 +1,11 @@
+root,panel_pair,parent_x_px,parent_y_px,variant_x_px,variant_y_px,trace_note
+T1,P01,292,2034,447,2048,top isolated marker and connector above both boxes
+T3,P01,933,1783,1071,1818,top connector just above right whisker cap
+T3,P02,916,1789,1063,1834,sloped crossing above blue box and connects to upper marker below right cap
+T3,P03,925,1801,1055,1820,shallow connector enters leftmost marker on right whisker cap
+T3,P04,925,1828,1063,1844,isolated shallow path reaches the top edge of the red box
+T3,P05,925,1963,1063,2031,bottom isolated marker and line well below both boxes
+T4,P01,1240,1417,1379,1462,top isolated connector between whisker caps
+T4,P02,1240,1677,1379,1708,island marker in lower part of blue box and separated upper marker of red lower cluster
+T4,P03,1240,1719,1379,1741,separate dot just below left box linked to separate lower right dot
+T4,P04,1240,1742,1379,1755,second-lowest left dot linked to point at right box lower edge

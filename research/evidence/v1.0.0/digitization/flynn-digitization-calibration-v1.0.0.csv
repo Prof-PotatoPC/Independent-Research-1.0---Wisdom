@@ -1,0 +1,58 @@
+source_id,figure,panel,axis,known_value,unit,pass_a_pixel,pass_b_pixel,transform
+FLYNN2013,4,whole,x,0,s,121.5,121,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,x,1000,s,251,250.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,x,2000,s,380,379.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,x,3000,s,509.5,508.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,0,nm,413,413,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,50,nm,369,368.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,100,nm,325,325,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,150,nm,281,281,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,200,nm,237,237,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,250,nm,193,193,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,300,nm,149,149,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,350,nm,105,105,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,400,nm,61,61,linear fit of labelled tick values on pixel centers
+FLYNN2013,4,whole,y,450,nm,17,17,linear fit of labelled tick values on pixel centers
+FLYNN2013,5,lower,y,0,1/s,385,385.5,linear fit within one band of broken y-axis
+FLYNN2013,5,lower,y,0.0005,1/s,342,342,linear fit within one band of broken y-axis
+FLYNN2013,5,lower,y,0.001,1/s,299,299,linear fit within one band of broken y-axis
+FLYNN2013,5,lower,y,0.0015,1/s,255.5,255.5,linear fit within one band of broken y-axis
+FLYNN2013,5,upper,y,0.03,1/s,175,175,linear fit within one band of broken y-axis
+FLYNN2013,5,upper,y,0.06,1/s,124,123.5,linear fit within one band of broken y-axis
+FLYNN2013,5,upper,y,0.09,1/s,72,72,linear fit within one band of broken y-axis
+FLYNN2013,5,upper,y,0.12,1/s,21,20.5,linear fit within one band of broken y-axis
+FLYNN2013,3,a,x,0,strain fraction,93.5,93,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,x,0.007,strain fraction,160.5,160.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,x,0.014,strain fraction,227.5,227.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,x,0.021,strain fraction,294,294,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,x,0.028,strain fraction,360.5,360.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,0,µN,227,226.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,0.2,µN,187,186.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,0.4,µN,147,146.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,0.6,µN,107,106.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,0.8,µN,67,66.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,a,y,1,µN,27,26.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,x,0,strain fraction,92,91.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,x,0.05,strain fraction,181.5,181.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,x,0.1,strain fraction,271,271,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,x,0.15,strain fraction,360.5,360,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,0,µN,553,552,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,0.25,µN,525,524,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,0.5,µN,497,496,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,0.75,µN,470,468.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,1,µN,442,441,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,1.25,µN,414,413.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,1.5,µN,386,386,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,1.75,µN,358,358,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,b,y,2,µN,331,330.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0,strain fraction,84,83.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0.02,strain fraction,139,139,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0.04,strain fraction,194.5,194,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0.06,strain fraction,250,249.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0.08,strain fraction,305.5,305,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,x,0.1,strain fraction,361,360,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,y,0,µN,864,864,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,y,0.5,µN,815,814,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,y,1,µN,765,764.5,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,y,1.5,µN,715,715,linear fit of labelled tick values on pixel centers
+FLYNN2013,3,c,y,2,µN,666,666,linear fit of labelled tick values on pixel centers

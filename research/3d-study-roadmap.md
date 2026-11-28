@@ -60,8 +60,8 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | Order | Task | Deliverable and decision |
 | --- | --- | --- |
 | [1](3d-study-prompts.md#task-1) | Specify both experiments in plain language | Complete. [Study protocol v1.0.0](study-protocol-v1.0.0.md) |
-| [2](3d-study-prompts.md#task-2) | Assemble primary measurements | Use the [Task 2 handoff](task-2-handoff.md) to build the source ledger, digitization records, and inventory of missing dental data. |
-| [3](3d-study-prompts.md#task-3) | Estimate and compare cleavage laws | Within-assay rate ratios, uncertainty and held-out comparisons. The conclusion can be “the target PDL law is unidentified.” |
+| [2](3d-study-prompts.md#task-2) | Assemble primary measurements | Complete. [Evidence dataset v1.0.0](evidence/v1.0.0/README.md) |
+| [3](3d-study-prompts.md#task-3) | Estimate and compare cleavage laws | The [Task 3 handoff](task-3-handoff.md) describes the available within-assay comparisons and limits. |
 | [4](3d-study-prompts.md#task-4) | Test load sharing on paper | Analytical predictions for force hold, displacement hold, and a compliant actuator retreat. An independent reviewer can check the signs and limits. |
 | [5](3d-study-prompts.md#task-5) | Build a traceable anatomical reference | A licensed tooth, ligament and bone mesh with named regions, defined fiber directions and documented missing anatomy. |
 | [6](3d-study-prompts.md#task-6) | Establish intact socket mechanics | A converged 3D finite element model tested against intact loading curves or distributions, with the species and loading rate recorded. |
