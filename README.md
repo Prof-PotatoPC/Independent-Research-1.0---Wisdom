@@ -9,7 +9,7 @@ An independent computational dentistry study using public data. The periodontal 
 | 1. Design the comparisons | Complete | [Study protocol](research/study-protocol-v1.0.0.md) |
 | 2. Build the public evidence dataset | Complete | [Evidence release](research/evidence/v1.0.0/README.md) |
 | 3. Compare cleavage rules | Complete | [Figure 1 and results](research/cleavage-rules/v1.0.0/README.md) |
-| 4. Derive load redistribution after a cut | Next | [Task 4 handoff](research/task-4-handoff.md) |
+| 4. Derive load redistribution after a cut | Complete | [Mathematical note and solver benchmark](research/load-sharing/v1.0.0/README.md) · [Handoff](research/task-4-handoff.md) |
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
 
