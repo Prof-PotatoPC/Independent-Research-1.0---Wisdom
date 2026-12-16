@@ -61,8 +61,8 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | --- | --- | --- |
 | [1](3d-study-prompts.md#task-1) | Specify both experiments in plain language | Complete. [Study protocol v1.0.0](study-protocol-v1.0.0.md) |
 | [2](3d-study-prompts.md#task-2) | Assemble primary measurements | Complete. [Evidence dataset v1.0.0](evidence/v1.0.0/README.md) |
-| [3](3d-study-prompts.md#task-3) | Estimate and compare cleavage laws | The [Task 3 handoff](task-3-handoff.md) describes the available within-assay comparisons and limits. |
-| [4](3d-study-prompts.md#task-4) | Test load sharing on paper | Analytical predictions for force hold, displacement hold, and a compliant actuator retreat. An independent reviewer can check the signs and limits. |
+| [3](3d-study-prompts.md#task-3) | Estimate and compare cleavage laws | Complete. [Cleavage-rule comparisons and Figure 1](cleavage-rules/v1.0.0/README.md) |
+| [4](3d-study-prompts.md#task-4) | Test load sharing on paper | The [Task 4 handoff](task-4-handoff.md) links the equilibrium derivation and benchmark requirements. |
 | [5](3d-study-prompts.md#task-5) | Build a traceable anatomical reference | A licensed tooth, ligament and bone mesh with named regions, defined fiber directions and documented missing anatomy. |
 | [6](3d-study-prompts.md#task-6) | Establish intact socket mechanics | A converged 3D finite element model tested against intact loading curves or distributions, with the species and loading rate recorded. |
 | [7](3d-study-prompts.md#task-7) | Couple cleavage, fiber damage and loading | Local histories of strain, enzyme exposure, collagen integrity and mechanical failure. Reproduce the fixed-strain experiment before activating feedback. |

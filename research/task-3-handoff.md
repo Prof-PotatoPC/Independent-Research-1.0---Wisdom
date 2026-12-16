@@ -1,6 +1,8 @@
 # Task 3 handoff · Compare cleavage rules
 
-**November 28, 2026 · Task 2 complete · Task 3 pending**
+**Prepared after Task 2**
+
+Task 3 is complete. See the [analysis and research figure](cleavage-rules/v1.0.0/README.md) and the [Task 4 handoff](task-4-handoff.md).
 
 Start with the [evidence release v1.0.0](evidence/v1.0.0/README.md), the [Task 1 protocol](study-protocol-v1.0.0.md), and the [Task 3 prompt](3d-study-prompts.md#task-3). The inputs are public observations at their original assay scales. No model fitting was performed in Task 2.
 
