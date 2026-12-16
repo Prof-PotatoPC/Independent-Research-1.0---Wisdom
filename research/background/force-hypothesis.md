@@ -20,7 +20,7 @@ The two extraction papers come from the same group, use different comparators an
 
 Two groups of synthetic connectors share an external load. Each group contributes a triangular force pulse as displacement increases. Its force rises from zero to one and falls back to zero over two displacement units. This simple force law is a modeling choice. The groups can carry different fractions of the initial load and can engage at different displacements. A delay of one unit means that one group starts taking load when the first reaches its peak. All quantities are dimensionless.
 
-We ran the model in [release_model.py](release_model.py). It sums the two force curves, finds the peak at their corners, and integrates total work exactly by trapezoids. Run it with `python3 release_model.py` from the repository directory.
+We ran the model in [release_model.py](release_model.py). It sums the two force curves, finds the peak at their corners, and integrates total work exactly by trapezoids. Run it from the repository root with `python3 research/background/release_model.py`.
 
 | Case | Peak force relative to control | Work relative to control | Displacement to full release |
 | --- | ---: | ---: | ---: |

@@ -18,6 +18,14 @@ This analysis uses [Task 1 protocol v1.0.0](../../study-protocol-v1.0.0.md) and 
 | Force-law extrapolation and transfer | [Camp two-load check](results/camp-roadmap-check.csv) · [Proxy contrasts](results/transfer-proxy-contrasts.csv) · [Transfer scenarios](results/transfer-scenarios.csv) |
 | Next task | [Task 4 handoff](../../task-4-handoff.md) |
 
+## How to read Figure 1
+
+- **A–B show what happened and what the models predicted.** The dots are published measurements of how many beads stayed attached as the enzyme acted on collagen. We fitted the models at the lower forces and saved the highest force in each study to test the predictions. The lines and purple band show those predictions. The band spans several assumed saturation scales. In Camp, the signed Bell line stays high and predicts too many attached beads. In Adhikari, the constant-rate line follows the highest-force observations most closely. [Camp et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4) · [Adhikari et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2)
+- **C–D show the prediction errors.** Near zero means the prediction is close to the observation or within its plotted upper bound. Negative values mean the model predicted too many beads remaining. Camp's constant and rapid-saturation models change rank with the scoring method and observation model. The full [analysis](analysis.md) reports that uncertainty.
+- **E–F show different measurements on fibers and tendon.** In E, loaded bovine scleral fibrils showed less inferred erosion than relaxed fibrils. In F, the reported tendon degradation proxy was lowest near the strain where the tendon begins to stiffen more rapidly. The model with that minimum fit the observed points well and struggled when asked to predict an omitted condition. [Flynn et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3773243/) · [Mansoor et al.](https://doi.org/10.1016/j.actbio.2026.01.056)
+
+The experiments help narrow the models within each assay. How native tooth ligament responds to stretch during exposure to the dental enzyme remains open. [Evidence search](../../evidence/v1.0.0/search-log.md)
+
 ## Reproduction
 
 Use Python 3.12 and install [the numerical dependencies](requirements.txt). Run `python run.py` from this directory to rebuild the CSVs and figure. The runner also accepts `--data-dir` and `--output-dir` for alternate input and output directories. Run `python verify.py` to check the released residuals, frozen holdouts, and predictions after perturbing held-out outcomes in a temporary copy of the evidence. [Verification script](verify.py)
