@@ -1,0 +1,38 @@
+{
+  "sha256": {
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/Teeth/STL/D31.stl": "cfbcfddc8745a7ae82866031c798b64d5036caff15d634fa9cd172d53f2a6086",
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/PDL/STL/L31.stl": "04e4e4285515954a2b8b083d104b1e150412f1090aa299e597e08bc32cfa0337",
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/Bones/Cortical/Cortical bone lower jaw with boolean.stl": "2f753c65ed60d617cd2fe9fd7a83b4f94352f83c72261ed1c3ce23695e2f7519",
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/Bones/Cancellous/Alveolar bone lower jaw with boolean.stl": "364333624174fd1079f256fce59cb3cd22d02f2a5751e52ca5d9035a3b923001",
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/Teeth/IGES/D31.igs": "a96f5eb3d93ca23e474dee5cb840e4b16dea8864bd166f598275b0d14bc2443e",
+    "Data of 3D models of human jaw with teeth, ligaments, and bone structures/PDL/IGES/L31.igs": "acd92ad355dbda6044431586d83966a9b67773f7ccb9106dd3de7dc10b148519"
+  },
+  "origin_mm": [
+    -243.66559660937736,
+    -276.911819164055,
+    2.5679663165416238
+  ],
+  "rotation": [
+    [
+      0.9998211536476289,
+      -0.0,
+      0.01891192001686432
+    ],
+    [
+      -0.01385788558588902,
+      0.6804879014602113,
+      0.7326282652023236
+    ],
+    [
+      -0.012869332764859368,
+      -0.7327593165332515,
+      0.6803661986812026
+    ]
+  ],
+  "region_planes_mm": [
+    -10.122023484207858,
+    -6.640110600345208,
+    -3.158197716482559,
+    0.32371516738009043
+  ]
+}

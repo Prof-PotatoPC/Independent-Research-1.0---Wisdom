@@ -9,12 +9,12 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 1. Study design | [Protocol v1.0.0](study-protocol-v1.0.0.md) | [Handoff to evidence collection](task-2-handoff.md) |
 | 2. Evidence dataset | [Evidence v1.0.0](evidence/v1.0.0/README.md) | [Source ledger](evidence/v1.0.0/source-ledger.csv) · [Search log](evidence/v1.0.0/search-log.md) · [Data dictionary](evidence/v1.0.0/data-dictionary.md) |
 | 3. Cleavage-rule analysis | [Figure 1 and results v1.0.0](cleavage-rules/v1.0.0/README.md) | [Analysis](cleavage-rules/v1.0.0/analysis.md) · [Figure PDF](cleavage-rules/v1.0.0/results/figure-1.pdf) · [Handoff into fitting](task-3-handoff.md) |
-
 | 4. Load redistribution | [Mathematical note v1.0.0](load-sharing/v1.0.0/README.md) | [Solver benchmark](load-sharing/v1.0.0/benchmarks.md) · [Task 4 handoff](task-4-handoff.md) |
+| 5. Anatomical reference | [FDI 31 meshes and orientation fields v1.0.0](anatomy/v1.0.0/README.md) | [Provenance](anatomy/v1.0.0/provenance.csv) · [Quality report](anatomy/v1.0.0/quality.md) · [Task 5 handoff](task-5-handoff.md) |
 
 ## Next task
 
-Task 5 prepares a traceable anatomical reference. Start with the [Task 4 handoff](task-4-handoff.md) and the [geometry requirements](3d-study-prompts.md#task-5).
+Task 6 tests intact socket mechanics. Start with the [Task 5 handoff](task-5-handoff.md) and the [mechanics requirements](3d-study-prompts.md#task-6).
 
 ## Background and prototype
 

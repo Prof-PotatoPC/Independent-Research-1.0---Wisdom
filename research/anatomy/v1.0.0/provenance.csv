@@ -1,0 +1,25 @@
+input,class,preparation_or_scope,value,unit,uncertainty_or_limit,source_locator,source_url
+D31,M,Human mandible FDI 31,Teeth/STL/D31.stl,source coordinates,Segmented root and merged crown surface. Root reconstruction error unknown,Díaz et al. v1 CC BY 4.0 archive and Steps to reproduce,https://doi.org/10.17632/97c3pf8h2h.1
+L31,A,Matched modeled PDL,PDL/STL/L31.stl,source coordinates,Derived from radial extrusion. Individual ligament anatomy unresolved,Díaz et al. v1 CC BY 4.0 archive and Steps to reproduce,https://doi.org/10.17632/97c3pf8h2h.1
+Extrusion,A,Author-specified model setting,0.25,mm,Nominal geometric setting. Physical variability unknown,Díaz et al. v1 Steps to reproduce,https://data.mendeley.com/datasets/97c3pf8h2h/1
+Bone cortical,M,Same human mandible,Bones/Cortical/Cortical bone lower jaw with boolean.stl,source coordinates,Segmented and boolean-processed. Accuracy unknown,Díaz et al. v1 CC BY 4.0 archive,https://doi.org/10.17632/97c3pf8h2h.1
+Bone cancellous,M,Same human mandible,Bones/Cancellous/Alveolar bone lower jaw with boolean.stl,source coordinates,Non-watertight STL. Local pseudonormal sign uncertain,Díaz et al. v1 CC BY 4.0 archive,https://doi.org/10.17632/97c3pf8h2h.1
+IGES units,M,Paired D31.igs and L31.igs global sections,1.000 MM,mm,File metadata only. Exact header values,meshes/frame.json member hashes,https://doi.org/10.17632/97c3pf8h2h.1
+STL scale,A,All surfaces,1,mm per coordinate unit,Inferred from companion IGES and shell settings. STL lacks unit tag,README.md coordinate frame,https://doi.org/10.17632/97c3pf8h2h.1
+Frame and pull axis,A,D31 uniform-volume centroid and vertex PCA,Right handed crown-positive z,mm and unit vectors,Axis depends on tessellation. Fixture pose unresolved,build.py source,meshes/frame.json
+Regional planes,A,Equal thirds of L31 axial bounds,-6.640111 and -3.158198,mm,Root face centroid determines region. Abrupt transitions,build.py attachments,meshes/frame.json
+Mesh design,A,Coarse through refined,0.32/0.21/0.15,mm,Target surface edges. See quality report for numerical changes,build.py LEVELS,quality.md
+Layer counts,A,PDL and local bone,2/3/4 and 3/4/5,layers,Exact discretization choice. Mechanical convergence pending,build.py LEVELS,quality.md
+Surface reconstruction,A,PDL patch and interface,0.12 probe and 0.16 to 0.34 clamp,mm,Regularization can shift margins. Bounds are computational,build.py support,quality.md
+Normal and field smoothing,A,Neighbor kernel,0.35 sigma and 0.85 cutoff,mm,65 percent neighbor weighting for width and depth. Smooths sharp features,build.py support,quality.md
+Bone collar,A,Both source bones combined,0.15 to 1.00,mm,Depth regularized at crest and truncated elsewhere. Outer support uncertain,build.py support,quality.md
+Regional evidence,M,Human maxillary anterior cadaver PDL,Middle highest fiber area fraction,qualitative ranking,Abstract reports regional differences. No D31 angular distribution,Liu et al. 2024 abstract,https://pubmed.ncbi.nlm.nih.gov/39299626/
+Cervical fiber content,M,Human maxillary premolar study neck sections,60.007|51.991|53.889|67.895|67.780,percent,Section range 51.991 to 67.895. Stain-inferred. Donor variance unknown,Wu et al. 2023 Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC10573969/#materials-16-06582-t003
+Middle fiber content,M,Same study middle sections,58.249|65.771|65.650|61.369|64.669,percent,Section range 58.249 to 65.771. Stain-inferred. Donor variance unknown,Wu et al. 2023 Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC10573969/#materials-16-06582-t003
+Apical fiber content,M,Same study apex sections,62.198|59.010|41.200|51.417|46.116,percent,Section range 41.200 to 62.198. Stain-inferred. Donor variance unknown,Wu et al. 2023 Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC10573969/#materials-16-06582-t003
+Duplicate content audit,M,Incisor methods in later paper,15 identical entries,section values,Inconsistent preparation descriptions. Counted once,Wu et al. 2025 Methods and Table 2,https://pmc.ncbi.nlm.nih.gov/articles/PMC11819989/
+Optional content transfer,E,Other human PDL preparation to D31,60.31|63.14|51.99,percent,Regional means for sensitivity only. No density field assigned or donor interval,Wu et al. 2023 Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC10573969/#materials-16-06582-t003
+Orientation,A,Cervical middle apical,0|45|0,deg from outward column toward crown,Illustrative axis per seed. Angle and directional sign uncertain,Wu et al. 2023 Discussion and build.py attachments,https://pmc.ncbi.nlm.nih.gov/articles/PMC10573969/
+Dispersion,A,Each seed,0,deg within seed,Single preferred direction. True distribution unknown,README.md field assumptions,build.py
+Geometric crimp,A,Each straight attachment,1,path length divided by chord,Slack strain and stress-free lengths unknown. No preload assigned,README.md field assumptions,build.py
+Acceptance settings,A,Reference arrays and geometry,Positive determinant and endpoint residual below 1e-6,mm3 and mm,Numerical checks only. No clinical tolerance,verify.py,quality.md

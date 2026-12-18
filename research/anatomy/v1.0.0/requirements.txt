@@ -1,0 +1,12 @@
+numpy==2.3.5
+scipy==1.17.0
+trimesh==5.2.5
+networkx==3.7
+rtree==1.4.1
+libigl==2.6.3
+pymeshlab==2025.7.post1
+tetgen==0.8.4
+meshio==5.3.5
+embreex==4.4.0.post1
+cgal==6.2.1.post202612162330
+matplotlib==3.10.8
