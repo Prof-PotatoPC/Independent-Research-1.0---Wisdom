@@ -12,10 +12,13 @@ An independent computational dentistry study using public data. The periodontal 
 | 4. Derive load redistribution after a cut | Complete | [Mathematical note and solver benchmark](research/load-sharing/v1.0.0/README.md) · [Handoff](research/task-4-handoff.md) |
 | 5. Prepare the 3D anatomical reference | Complete | [FDI 31 geometry and fiber fields](research/anatomy/v1.0.0/README.md) · [Mesh checks](research/anatomy/v1.0.0/quality.md) · [Handoff](research/task-5-handoff.md) |
 | 6. Test intact mechanics | Numerical checks passed, validation limited | [Solver and results](research/intact/v1.0.0/README.md) · [Handoff](research/task-6-handoff.md) |
+| 7. Couple cleavage to the 3D ligament | Conditional scenarios verified | [Results and figure](research/coupling/v1.0.0/README.md) · [ParaView playback](research/coupling/v1.0.0/results/Task7-ParaView.zip) · [Handoff](research/task-7-handoff.md) |
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
 
 ## Latest finding
+
+The 3D model produced the same cleavage and tooth-force histories under two different assumptions. In one, stretch slowed the reaction. In the other, less active enzyme reached stretched tissue. The simulations show why local enzyme access matters when interpreting a stretch experiment. [Task 7 results](research/coupling/v1.0.0/README.md)
 
 The model that best predicted a new load depended on the experiment. A constant rate predicted the Adhikari bead data best. In Camp's bead experiment, a rate that kept slowing with force predicted too many beads remaining at the highest load. The response of native PDL to the dental enzyme remains unresolved. [Figure 1 reading guide](research/cleavage-rules/v1.0.0/README.md#how-to-read-figure-1) · [Camp et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4) · [Adhikari et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2)
 

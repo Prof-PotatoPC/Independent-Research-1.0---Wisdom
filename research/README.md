@@ -12,10 +12,11 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 4. Load redistribution | [Mathematical note v1.0.0](load-sharing/v1.0.0/README.md) | [Solver benchmark](load-sharing/v1.0.0/benchmarks.md) · [Task 4 handoff](task-4-handoff.md) |
 | 5. Anatomical reference | [FDI 31 meshes and orientation fields v1.0.0](anatomy/v1.0.0/README.md) | [Provenance](anatomy/v1.0.0/provenance.csv) · [Quality report](anatomy/v1.0.0/quality.md) · [Task 5 handoff](task-5-handoff.md) |
 | 6. Intact mechanics | [Offline FEM and convergence](intact/v1.0.0/README.md) | [Calibration and validation failures](intact/v1.0.0/calibration.md) · [Task 6 handoff](task-6-handoff.md) |
+| 7. Spatial cleavage and weakening | [Coupling and fixed-strain assays](coupling/v1.0.0/README.md) | [Time series](coupling/v1.0.0/results/regional.csv) · [ParaView](coupling/v1.0.0/results/Task7-ParaView.zip) · [Task 7 handoff](task-7-handoff.md) |
 
 ## Next task
 
-The [Task 6 handoff](task-6-handoff.md) limits [Task 7 coupling](3d-study-prompts.md#task-7) to conditional scenarios while physical validation remains open.
+The [Task 7 handoff](task-7-handoff.md) identifies the event, failure and contact assumptions still needed for [Task 8](3d-study-prompts.md#task-8).
 
 ## Background and prototype
 

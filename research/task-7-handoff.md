@@ -1,0 +1,25 @@
+# Task 7 handoff · Spatial cleavage and weakening
+
+**Task 7 is complete as a conditional computational study. The human cleavage law, calibrated failure and extraction response remain open.** The starting point was the [Task 6 handoff](task-6-handoff.md) at commit 26699a2. No motor comparison was run.
+
+## Deliverable
+
+[Report and figure](coupling/v1.0.0/README.md) · [Equations and verification](coupling/v1.0.0/model.md) · [Input ledger](coupling/v1.0.0/inputs.csv) · [Early cleavage](coupling/v1.0.0/results/endpoints.csv) · [Regional time series](coupling/v1.0.0/results/regional.csv) · [ParaView download](coupling/v1.0.0/results/Task7-ParaView.zip)
+
+The paired fixed-length assays use 0%, 2%, 4% and 8% stretch with matched exposure and same-strain vehicle. At 4%, the assumed initial rate ratio is 0.499 under protection or its plateau, 1 under independence, 0.612 under an intermediate minimum and 1.575 under acceleration. These are consequences of transferred proxy contrasts and assumed mappings. Public assays measure bead survival, radial change, force decay or modulus. The target-system initial ratio remains unidentified. [Task 3 transfer limitations](cleavage-rules/v1.0.0/transfer-notes.md) · [Evidence search](evidence/v1.0.0/search-log.md)
+
+The 3D FDI 31 solve updates site survival and tensile stiffness while the matrix relaxes. After a 0.024 mm ramp, a 10 s exposure under the protective assumption gives 0.603% cleaved at the apex versus 0.995% in the middle. The accelerating assumption gives 1.459% at the apex. A constructed flat-chemistry, strain-dependent access case exactly matches the protective history. Local activity information is needed to distinguish them.
+
+## Checks passed and failed
+
+- **Passed numerical checks.** Homogeneous survival matches the analytic solution to less than 10⁻¹⁵ absolute error. Nonnegative hazards, no cleavage in vehicle, no healing after exposure stops, separate prescribed mechanical loss, tangent, force balance, mesh/time comparisons and the Task 6 starting field were checked. Rebuilding reproduced the tables, figure and VTU byte for byte. [Release checks](coupling/v1.0.0/verify.py) · [Paired resolution comparisons](coupling/v1.0.0/results/paired_changes.csv)
+- **Passed playback.** The five reference-coordinate snapshots recover the regional means independently. ParaView 5.13 read all 46,152 ligament tetrahedra at each frame. Unzip, open ligament.pvd, Apply and color by cleaved_percent from 0 to 1. The CSV uses fractions. [Reader check](coupling/v1.0.0/check_playback.py)
+- **Mixed empirical results.** The Task 3 frozen holdout and perturbation checks passed. The single signed exponential missed the high-load bead curves, with RMSE 0.691 and 0.398 fraction. The same functional shape with a different observation model came close to the withheld scleral radial mean, conditional on sham drift. [Scores](coupling/v1.0.0/results/bead_scores.csv) · [Camp](https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4) · [Adhikari](https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2) · [Flynn](https://pmc.ncbi.nlm.nih.gov/articles/PMC3773243/)
+- **Unresolved empirical checks.** There is no matched native human PDL–parent ColG onset series, reliable blank floor or independent donor interval. Task 6 high-rate and creep failures still apply. The vehicle alone lost about 0.221 N during the guided hold. Force loss is an ambiguous event signal. [Task 6 calibration](intact/v1.0.0/calibration.md)
+
+## Effects on Task 8
+
+1. Carry the intrinsic laws, access rival, exposure and stiffness alternatives separately. Clone the same geometry, displacement, matrix history, integrity S, rupture flag B and any later random thresholds before comparing policies. CSV means and the five visualization frames are summaries. Rebuild from [spatial.py](coupling/v1.0.0/spatial.py) for a stateful continuation.
+2. Define an event mechanism before testing a detector. Continuous expected first-cut fractions give smooth changes, and rupture was disabled. A prescribed partial loss can test the controller in a virtual benchmark. A physical claim requires a calibrated failure and load-transfer model. Keep the event truth log separate from measured force and include no-break relaxation controls. [Task 4](load-sharing/v1.0.0/README.md) · [Protocol](study-protocol-v1.0.0.md)
+3. Resolve or vary sensor resolution, latency, actuator stiffness, access history and loading path. A fixed-length static law leaves cyclic history effects unknown. The 10 s exposure here is a numerical example. It supplies no clinical dose, dwell or retreat setting.
+4. Verify finite motion, separation, contact, friction and clearance, then quantify numerical and measurement uncertainty on the paired final peak itself. The small hold contrast of −0.000233 N is specific to this assumed protective case. Neither it nor the Task 6 ramp error screen can establish a lower extraction peak. Keep signs inside uncertainty or varying across plausible models unresolved. [Next prompt](3d-study-prompts.md#task-8)

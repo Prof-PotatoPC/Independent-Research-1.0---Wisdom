@@ -1,0 +1,31 @@
+input,class,value,unit,uncertainty_or_role,source
+Tooth,M,FDI 31,human mandible,Reconstructed surface error unknown,https://doi.org/10.17632/97c3pf8h2h.1
+PDL geometry,A,0.25,mm,Modeled shell with uncertain local thickness,../../anatomy/v1.0.0/provenance.csv
+Axes and crimp,A,0|45|0,deg,One axis per element with zero preload and unresolved dispersion,../../anatomy/v1.0.0/provenance.csv
+Apparent slopes,M,1 and 3,N/min,Maxillary summaries and SDs carried through Task 6,https://pmc.ncbi.nlm.nih.gov/articles/PMC6251174/#Tab2
+D31 elastic parameters,E,0.40453718|2.84685549|0.1005,MPa|MPa|fraction,Transferred human maxillary fit with high-rate error,../../intact/v1.0.0/calibration.md
+D31 matrix time branch,E,0.541|20.75,ratio|s,Mean of two swine inverse fits with failed prolonged creep challenge,https://pmc.ncbi.nlm.nih.gov/articles/PMC11745890/
+Matrix share and Poisson ratio,A,0.7|0.35,1,Fixed split conditional on Task 6,../../intact/v1.0.0/README.md
+Socket ramp,A,0.024|6,mm|s,Rigid axial guide with fixed outer face,../../intact/v1.0.0/README.md
+Target identity,M,parent ColG 119–1118,residues,Reported construct only. Target active concentration unknown,https://pmc.ncbi.nlm.nih.gov/articles/PMC9225053/
+Site pool,A,1,normalized starting count per pair,Uniform type I accessible units per reference volume. Absolute count unknown,../../study-protocol-v1.0.0.md
+Uniform gauge,A,1|1|1,mm length|mm width|mm thickness,Ideal aligned bar. No physical measurement,kinetics.py
+Uniform ramp,A,0|0.02|0.04|0.08,fraction,6 s linear ramp before identical 10 s holds. Nondamaging range unknown,../../study-protocol-v1.0.0.md
+Camp loads,M,0|3.6|9.4,pN,Nominal zero and loaded SDs 1.1 and 1.3 pN. Last withheld,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+Camp beads,D,Fig. 4,fraction,Digitized fractions and time uncertainty in Task 2. Last condition withheld,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+Adhikari loads,M,0.25|5.2|15,pN,Unknown pointwise uncertainty. Last withheld,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+Adhikari beads,D,Fig. 2b,fraction,Digitized fractions and time uncertainty in Task 2. Last condition withheld,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+Bead background and rate models,A,Task 3 frozen values,1/s,Derived from D aggregates. Graphical bounds and phase sensitivity,../../cleavage-rules/v1.0.0/molecular-notes.md
+Flynn radial drift,M,-0.116|-0.027|0.0025|0.0023,nm/s,Source-inferred means in slack low sham and withheld high groups. SDs in evidence,https://pmc.ncbi.nlm.nih.gov/articles/PMC3773243/
+Mansoor force proxy,D,0.1758|0.0658|0.095,1/h,Static slack heel and 1.5 times heel. Source-derived and digitized,https://doi.org/10.1016/j.actbio.2026.01.056
+Deng modulus proxy,D,0.675|0.194,remaining fraction,60 min unloaded and 600 kPa. Whisker type unknown,https://pmc.ncbi.nlm.nih.gov/articles/PMC11584708/#Fig4
+Transferred ratios,E,Flynn|Mansoor C and D|Deng linear loss,1,Use source point and low or high descriptive corners separately,../../cleavage-rules/v1.0.0/results/transfer-proxy-contrasts.csv
+Log contrast transfer,A,0.1|0.5|1,1,Equal design weights in each law. No population weights,../../cleavage-rules/v1.0.0/transfer-notes.md
+Relaxed hazard,A,0.0005|0.001|0.002,1/s,Equal design weights. Center chosen for about 1 percent change over 10 s,kinetics.py
+Mapping and caps,A,affine|recruited|energy,1,Equal design weights. Tension only. Recruitment lag 0.01 and 0.04 anchor. Drive capped at 2,kinetics.py
+Plateau scale,A,0.25,normalized drive,Fixed steep saturation shape. PDL scale unknown,kinetics.py
+Exposure,A,0|1|low|high|mimic,relative activity,Identical external history in active arms. Absolute activity and access unknown,kinetics.py
+Fiber scaling,A,1|2,power,Linear baseline and separate quadratic test. Matrix remains intact,spatial.py
+Rupture,A,disabled,indicator,Only prescribed 0.02 threshold in verification. Failure law unresolved,verify.py
+Windows,A,0.0001|0.0005|0.001,fraction,Illustrative detection floors only. Less than 5 percent depletion,windows.py
+Numerics,A,0.5|0.25|1,s,Assay grid and refinement plus spatial hold step halved to 0.5 s,README.md
