@@ -11,6 +11,7 @@ An independent computational dentistry study using public data. The periodontal 
 | 3. Compare cleavage rules | Complete | [Figure 1 and results](research/cleavage-rules/v1.0.0/README.md) |
 | 4. Derive load redistribution after a cut | Complete | [Mathematical note and solver benchmark](research/load-sharing/v1.0.0/README.md) · [Handoff](research/task-4-handoff.md) |
 | 5. Prepare the 3D anatomical reference | Complete | [FDI 31 geometry and fiber fields](research/anatomy/v1.0.0/README.md) · [Mesh checks](research/anatomy/v1.0.0/quality.md) · [Handoff](research/task-5-handoff.md) |
+| 6. Test intact mechanics | Numerical checks passed, validation limited | [Solver and results](research/intact/v1.0.0/README.md) · [Handoff](research/task-6-handoff.md) |
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
 

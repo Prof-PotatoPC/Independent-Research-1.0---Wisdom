@@ -11,10 +11,11 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 3. Cleavage-rule analysis | [Figure 1 and results v1.0.0](cleavage-rules/v1.0.0/README.md) | [Analysis](cleavage-rules/v1.0.0/analysis.md) · [Figure PDF](cleavage-rules/v1.0.0/results/figure-1.pdf) · [Handoff into fitting](task-3-handoff.md) |
 | 4. Load redistribution | [Mathematical note v1.0.0](load-sharing/v1.0.0/README.md) | [Solver benchmark](load-sharing/v1.0.0/benchmarks.md) · [Task 4 handoff](task-4-handoff.md) |
 | 5. Anatomical reference | [FDI 31 meshes and orientation fields v1.0.0](anatomy/v1.0.0/README.md) | [Provenance](anatomy/v1.0.0/provenance.csv) · [Quality report](anatomy/v1.0.0/quality.md) · [Task 5 handoff](task-5-handoff.md) |
+| 6. Intact mechanics | [Offline FEM and convergence](intact/v1.0.0/README.md) | [Calibration and validation failures](intact/v1.0.0/calibration.md) · [Task 6 handoff](task-6-handoff.md) |
 
 ## Next task
 
-Task 6 tests intact socket mechanics. Start with the [Task 5 handoff](task-5-handoff.md) and the [mechanics requirements](3d-study-prompts.md#task-6).
+The [Task 6 handoff](task-6-handoff.md) limits [Task 7 coupling](3d-study-prompts.md#task-7) to conditional scenarios while physical validation remains open.
 
 ## Background and prototype
 
