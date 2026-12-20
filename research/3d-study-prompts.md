@@ -1,10 +1,19 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9 and [9B · Prolonged conditioning](task-9b-handoff.md) have [archived outputs and handoffs](README.md). Continue with [9C · Independent checks](#task-9c) → [10 · 3D playback](#task-10) → [11 · Paper and release](#task-11). The supplements extend the original study after the [Task 9 findings](task-9-handoff.md). Keep the [original protocol](study-protocol-v1.0.0.md) and reported results intact. [Roadmap and rationale](3d-study-roadmap.md)
+Use one prompt at a time. Tasks 1–9 and [9B · Prolonged conditioning](task-9b-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9C](#task-9c).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
+
+| Order | Question to answer |
+|---|---|
+| [9C · Independent checks](#task-9c) | Which observations and calculations can we trust? |
+| [9D · Residual tension](#task-9d) | How much would relaxing the ligament during a soak change the later pull? |
+| [9E · Mechanical feasibility](#task-9e) | How much of that relaxation can tooth motion actually produce? |
+| [9F · Biological evidence](#task-9f) | Can independent data distinguish the competing explanations? |
+| [10 · 3D playback](#task-10) | Can a reviewer inspect matched cases and verify the values? |
+| [11 · Paper and release](#task-11) | What can we conclude and reproduce? |
 
 **Paste this context with each prompt.**
 
-> I am a college student doing a computational study with public data and no wet lab. My questions are whether stretch changes cleavage by the dental collagenase G in native periodontal ligament (PDL), and whether briefly unloading surviving fibers after a cut changes the peak of a later tooth pull. The supplemental question is whether unloading during a prolonged soak adds benefit over passive enzyme exposure before a separate extraction. Use the study roadmap and completed task outputs in this repository. Carry out only the numbered task I provide. Cite primary sources at the claim, record units and uncertainty, and mark each input as measured, digitized, estimated from another tissue, or assumed. Existing prototype outputs are synthetic. End with the deliverable, checks passed or failed, unresolved decisions and their effect on the next task.
+> I am a college student doing a computational study with public data and no wet lab. My questions are whether stretch changes cleavage by the dental collagenase G in native periodontal ligament (PDL), and whether briefly unloading surviving fibers after a cut changes the peak of a later tooth pull. The supplemental question is how residual ligament tension affects degradation during a prolonged enzyme soak and how much of any benefit mechanical unloading can achieve before a separate extraction. Use the study roadmap and completed task outputs in this repository. Carry out only the numbered task I provide. Cite primary sources at the claim, record units and uncertainty, and mark each input as measured, digitized, estimated from another tissue, or assumed. Existing prototype outputs are synthetic. End with the deliverable, checks passed or failed, unresolved decisions and their effect on the next task.
 
 ### Task 1
 
@@ -94,32 +103,74 @@ Use one prompt at a time. Tasks 1–9 and [9B · Prolonged conditioning](task-9b
 
 ### Task 9C
 
-**Challenge the explanation and the size of the effect.** Use the Task 9B handoff, the [Task 9 claim register](sign-map/v1.0.0/claims.md) and the [Task 6 validation failures](intact/v1.0.0/calibration.md). Deliver an updated evidence ledger, independent checks, a claim-by-claim assessment and a Task 9C handoff.
+**Challenge the explanation and the size of the effect.** Use the [Task 9B handoff](task-9b-handoff.md), the [Task 9 claim register](sign-map/v1.0.0/claims.md) and the [Task 6 validation failures](intact/v1.0.0/calibration.md). Deliver an updated evidence ledger, independent checks, a claim-by-claim assessment and a Task 9C handoff.
 
 > Refresh the public evidence search and record exclusions, overlap with prior fits and which outcomes were already inspected. Separate living-cell remodeling, externally added ColG and proxy assays. Freeze predictions and tolerances before scoring any genuinely new data. Compare compatible measurements at their original scale. Keep the pig ColG–vehicle endpoint separate from motor efficacy and preserve unresolved sample counts.
 >
-> Independently check a limiting case and reproduce representative positive, near-zero and negative contrasts where available using fresh matched seeds. Test whether conclusions survive changes in resting tension, enzyme access and persistence, failure law, sensor timing, time step, mesh and attachment size. Separate numerical error, Monte Carlo precision, model disagreement and donor variability. Challenge the same force traces with flat chemistry, mechanical damage and altered access. Identify the measurement that would best distinguish the surviving explanations.
+> Independently check a limiting case and reproduce representative positive, near-zero and negative contrasts where available using fresh matched seeds from the 94000–94999 range reserved for 9C. Record the seeds used. Flag the [9B starting-strain comparison](3d-study-roadmap.md#after-task-9b) as already inspected. Test whether conclusions survive changes in resting tension, enzyme access and persistence, failure law, sensor timing, time step, mesh and attachment size. Separate numerical error, Monte Carlo precision, model disagreement and donor variability. Challenge the same force traces with flat chemistry, mechanical damage and altered access. Identify the measurement that would best distinguish the surviving explanations.
 >
-> Classify each proposed paper claim as observed, analytical, conditional, contradicted or unresolved. Record the evidence and failure conditions. Select representative cases, including nulls and failures where present, by a disclosed rule. Record their IDs and limitations in `research/task-9c-handoff.md`.
+> Classify each proposed paper claim as observed, analytical, conditional, contradicted or unresolved. Record the evidence and failure conditions. Select representative cases, including nulls and failures where present, by a disclosed rule. In `research/task-9c-handoff.md`, record their IDs, limitations, reproduction commands, defensible parameter ranges for 9D–9E and which observations, if any, remain untouched for 9F. Separate independent measurements from new simulation draws.
 
 **Review check.** A reader can tell which predictions received independent empirical tests, which only passed computational checks and which remain untestable with available data. If there is no independent dataset, document the gap and narrow the claims.
 
+### Task 9D
+
+**Estimate the maximum benefit of relaxing the ligament under each assumed law.** Use the Task 9C handoff, the [9B runs](conditioning/v1.0.0/results/runs.csv), [model](conditioning/v1.0.0/methods.md) and [comparison rules](3d-study-roadmap.md#after-task-9). Deliver a dated analysis plan, matched runs, a figure of cleavage, remaining support and later peak versus relaxation, and a Task 9D handoff.
+
+> Before new runs, define how to measure residual tension and the fraction relieved over time. Specify a meaningful force reduction, its rationale, numerical resolution and paired uncertainty rule. If no empirical threshold exists, show a range of assumed targets. Reserve separate seeds for checking the results.
+>
+> First reproduce the exploratory comparison of **different starting states**. Compare the archived peak initial fiber strains of 0%, 1%, 2% and 4%, then add 0.5% and 3%. Include higher levels only with a stated rationale. Balance internal forces under the fixture, report local tensions and compare passive ColG with vehicle at every level. Check the original 0% versus 2% result by seed and show how much of the change also occurs with vehicle.
+>
+> Then ask what happens when **identical starting states** receive different amounts of relief. Clone each loaded equilibrium and compare passive relaxation with partial and ideal complete relief during 1, 4 and 16 h soaks. Define when relief starts, how it is imposed, how long it lasts and what happens at shutoff. Track the work or energy change. Label ideal interventions as hypothetical. Apply no progressive pull during the soak. Stop enzyme action before a common return, recovery and separate pull. Preserve mechanical history and damage. Use passive vehicle (A), passive ColG (B), ColG with relief (C) and vehicle with relief (D). Match external exposure in B and C. If paths differ, replay both ColG trajectories in vehicle. Report C−B, B−A, D−A and (C−B)−(D−A). Keep early releases and missing pulls visible.
+>
+> Test protection, strain independence and acceleration at matched local exposure, then test strain-dependent access alone. Vary enzyme persistence, natural stress relaxation and how cuts affect stiffness, strength and connected area. Find the least relief meeting each target, or report where no tested level succeeds. Check for reversals and saturation. Call a result an upper bound only if justified over the stated domain. Report the best tested value otherwise. Archive regional histories and paired uncertainty. Write `research/task-9d-handoff.md` with paths, case IDs, reproduction commands and targets for 9E.
+
+**Review check.** Show the no-enzyme, zero-tension and zero-added-relief limits. Trace whether extra cuts removed support and lowered the peak. A reader can distinguish a different starting condition from an intervention applied to the same tooth.
+
+### Task 9E
+
+**Test whether tooth motion can achieve the required relaxation.** Use the Task 9D handoff, [Task 4 mechanics](load-sharing/v1.0.0/README.md), [Task 5 anatomy](anatomy/v1.0.0/README.md), [Task 6 limits](intact/v1.0.0/calibration.md) and [9B controller](conditioning/v1.0.0/methods.md). Deliver a mechanical feasibility analysis, reproducible motion search, regional maps, matched pull results and a Task 9E handoff.
+
+> Start with opposing taut fibers. Derive which translations or rotations can shorten every loaded attachment at once. Distinguish a local small-motion result from a bound on a finite path. Check the derivation against a simple geometry where the answer is known. For FDI 31, use the actual attachment coordinates and orientations. Verify force and moment balance at rest. Recheck socket clearance, contact and nonpenetration throughout each path. The guided axial clearance check alone cannot certify lateral motion or rotation.
+>
+> Compare passive waiting, the 9B axial controller, multidirectional translation, rotation about specified centers and combined motion. Use the same starting states, exposure windows and relaxation measure as 9D. Predeclare credible bounds on displacement, angle, speed, force and torque. Minimize time-integrated tension on intact attachments. Prevent the search from counting disconnection or rupture as successful relief. Follow the same survivors across each correction. Report total tension, how much tissue relaxes, which regions tighten and the worst local strain. Exclude progressive extraction during the soak.
+>
+> Compare the best path found using full knowledge of simulated states with a controller limited to measurable signals, realistic noise and delay. Test multiple starting points for the search, check numerical convergence and re-evaluate fixed policies on unused realizations. Carry viable paths through the 9B vehicle, enzyme and replay controls, common final pull and early-release rules. For timing claims include a differently timed equal-motion replay. Archive paths, constraints, sensor readings, work, losses and playback IDs. Write `research/task-9e-handoff.md` with reproduction commands and any gap to the 9D targets.
+
+**Review check.** Demonstrate the best feasible case and one failure or limiting case. Separate a proven mechanical limit from a search that found no solution. State whether relief survives comparison with passive relaxation and whether it changes the later peak.
+
+### Task 9F
+
+**Determine which biological explanations the evidence can distinguish.** Use the Task 9C evidence ledger and handoff, the 9D and 9E handoffs, the [Task 3 assay comparisons](cleavage-rules/v1.0.0/analysis.md) and [dental audit](evidence/v1.0.0/source-notes/dental.md). Deliver a model comparison, evidence table, updated claim register and Task 9F handoff.
+
+> Compare protection, strain independence, acceleration, altered local access and mechanical damage. Include nonmonotone responses where data support them. For each source record enzyme identity, species, tissue, loading history, observable, units, uncertainty, donor dependence and prior use. Distinguish cell-mediated remodeling from externally supplied ColG. State which findings directly test native PDL and which depend on transfer from other preparations.
+>
+> Before scoring untouched measurements, specify predictions, a comparison metric and how tissue, enzyme and assay similarity affect transfer. Compare observations at their original scale. Where possible hold out whole donors or studies. Use Bayesian model comparison when the data support defensible likelihoods and priors. Otherwise report predictive errors or qualitative constraints and explain the limitation. Show sensitivity to priors, transfer assumptions, evidence weights and influential studies. Count each experimental dataset once. Keep analyses using previously inspected outcomes explicitly exploratory. Simulations under an assumed law cannot independently validate that law.
+>
+> Check whether competing mechanisms predict indistinguishable cuts or force histories. Report any ranking separately for each assay and for the dental question, including ties or insufficient evidence. Identify the most informative missing measurement and show how the surviving models would differ on it. Record which 9D and 9E conclusions survive across plausible laws. Write `research/task-9f-handoff.md` with reproduction commands, claim limits and representative case IDs for Tasks 10 and 11.
+
+**Review check.** A reviewer can trace each preference to independent evidence and see what would reverse it. If rival explanations remain indistinguishable, state the strongest conditional conclusion and the evidence needed to separate them.
+
 ### Task 10
 
-**Build a synchronized 3D viewer of the verified records.** Use Tasks 5–9C, the [Task 9 playback notes](task-9-handoff.md#implications-for-task-10) and the Task 9C handoff. Deliver a browser viewer, versioned reference cases, a playback verification report and a Task 10 handoff.
+**Build a synchronized 3D viewer of the verified records.** Use Tasks 5–9F, the [Task 9 playback notes](task-9-handoff.md#implications-for-task-10) and the representative cases from the Task 9F handoff. Deliver a browser viewer, versioned reference cases, a playback verification report and a Task 10 handoff.
 
 > Inventory the archived fields and export missing fields from reproducible offline runs where feasible. Keep the fixed-strain assay, guided advance, passive soak and final pull identifiable by case, seed, arm, stage and physical clock. Show separate labels for 3D finite elements, reduced attachment models, measured traces and interpolation. Where only regional values exist, display regional summaries. Never join unrelated runs or invent fracture frames.
 >
+> Give separate views to the 9D starting-state comparison, ideal relief from a common start and the 9E feasible motion search. Label the starting strain, achieved relief, regions that tighten, remaining connected area and later peak. Show the relevant 9F evidence limits. Use plots for hypothetical targets without spatial records.
+>
 > Compare matched arms with a shared camera, anatomical cutaway, section plane and probe. Show fiber direction, strain, local exposure, cleavage and mechanical loss where available. Synchronize force–time and force–displacement plots with sensor calls, true simulated losses, unloading, enzyme shutoff, recovery and release or censoring. Distinguish assumed laws, uncertainty bands and units. Use common color limits, label exaggerated motion and show missing fields explicitly. Provide real-time and accelerated playback, frame stepping, keyboard navigation and CSV export. Measure laptop performance and loading cost. Document archive paths, units and verification tolerances in `research/task-10-handoff.md`.
 
-**Review check.** Reproduce an event and a no-action case from the archive. Check timestamps, probe values, both sides of a jump, the peak and the paired difference against source data within stated tolerances. A reviewer can distinguish a 3D conditioning field from a reduced pull estimate.
+**Review check.** Reproduce an event and a no-action case from the archive. Verify that an ideal relaxation target cannot be mistaken for an achieved motor trajectory. Check timestamps, probe values, both sides of a jump, the peak and the paired difference against source data within stated tolerances. A reviewer can distinguish a 3D conditioning field from a reduced pull estimate.
 
 ### Task 11
 
-**Write the computational paper and assemble a reproducible release.** Use the original protocol, Task 9B addendum, Task 9C claim assessment and Task 10 handoff. Deliver a manuscript, figures, limitations, data and code manifest, archived example and final handoff.
+**Write the computational paper and assemble a reproducible release.** Use the original protocol, Task 9B addendum, Task 9C evidence audit, Task 9D and 9E comparisons, Task 9F claim register and Task 10 handoff. Deliver a manuscript, figures, limitations, data and code manifest, archived example and final handoff.
 
 > Organize the paper around whether stretch affects cleavage, whether unloading during conditioning adds to passive enzyme exposure, and whether timing adds to equal motion. Distinguish the original questions from later exploratory analyses. For every principal claim identify the comparator, units, sample or virtual ensemble, source, uncertainty, validation status and analysis that could overturn it. Include discordant studies, failed rate and creep checks, null controls, early releases, sensitivity to model choice and the limits of a single guided incisor. Explain which results apply to the measured tissues and which are conditional predictions. Address clinical relevance only where supported.
 >
-> Trace each figure and headline number to data, code and a revision. Include reuse terms, geometry and mesh identifiers, parameter provenance, seeds, dependency versions, checksums, hardware and runtime. Provide a small offline reproduction and full run instructions. Test the small run in a clean environment. State which missing measurement would reduce uncertainty most. Keep new formulations and clinical recommendations outside the study.
+> Report the effect of starting tension separately from relief imposed after a common start. Compare ideal relief, mechanically attainable relief and passive waiting. Explain which differences persist with vehicle and which depend on the assumed biological law. Identify the exploratory comparison that motivated 9D–9F. Keep independent validation and simulation reproducibility separate.
+>
+> Trace each figure and headline number to data, code and a revision. Include reuse terms, geometry and mesh identifiers, parameter provenance, seeds, dependency versions, checksums, hardware and runtime. Provide a small offline reproduction and full run instructions. Test the small run in a clean environment and record the commands and results in `research/task-11-handoff.md`. State which missing measurement would reduce uncertainty most. Keep new formulations and clinical recommendations outside the study.
 
 **Review check.** Reproduce one published curve, one matched conditioning comparison and one principal paper figure from the release. Reconcile manuscript values with the archived tables and viewer. A reader can identify the strongest supported claim even if the motor shows no detectable advantage.

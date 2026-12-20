@@ -19,11 +19,14 @@ The study uses public data to investigate collagen cleavage and load redistribut
 
 ## Remaining work
 
-Start with the [Task 9B handoff](task-9b-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
+Start with the [Task 9B handoff](task-9b-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
 
 1. [Task 9C · Independent checks](3d-study-prompts.md#task-9c) tests rival explanations and identifies claims the data can support.
-2. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays the archived spatial fields and paired outcomes.
-3. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
+2. [Task 9D · Residual tension](3d-study-prompts.md#task-9d) separates starting conditions from the effect of relaxing a loaded ligament.
+3. [Task 9E · Mechanical feasibility](3d-study-prompts.md#task-9e) tests which relaxation targets tooth motion can reach.
+4. [Task 9F · Biological evidence](3d-study-prompts.md#task-9f) compares explanations and records which claims remain conditional.
+5. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays archived spatial fields and distinguishes ideal relief from feasible motion.
+6. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
 
 ## Background and prototype
 

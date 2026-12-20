@@ -6,9 +6,11 @@
 
 **Question 2.** After an attachment gives way, does briefly moving the tooth back toward the socket reduce the peak force required in a later, standardized pull?
 
+**Supplemental question after Task 9B.** How does residual tension in the periodontal ligament affect collagen degradation and the force needed for a later pull? How much of any benefit can mechanical unloading achieve during a passive soak? [Rationale and comparisons](#after-task-9b)
+
 For a first hypothesis, test whether **moderate, sustained stretch protects an intact collagen fibril**. Give the tension-independent hypothesis equal scrutiny. A tooth ligament contains fibers at different stretches and orientations, and a motor retreat changes the loading history. Experiments on other tissues suggest the direction could change with loading regime. This makes the 3D spatial prediction scientifically interesting even if the dental cleavage law remains unresolved.
 
-**How to use this plan.** Tasks 1–9 and [9B](task-9b-handoff.md) have [archived results](README.md). See [why the plan changed](#after-task-9) before Task 9C. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
+**How to use this plan.** Tasks 1–9 and [9B](task-9b-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9) and [new questions](#after-task-9b) before Task 9C. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
 
 In this plan, **strain** is fractional change in length, **tension** is pulling force, and **cleavage** is an enzyme cutting collagen. The target ligament is the thin tissue connecting a tooth root to the socket wall.
 
@@ -70,12 +72,15 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [9](3d-study-prompts.md#task-9) | Quantify robustness and external agreement | [Sign map and uncertainty](sign-map/v1.0.0/README.md) · [Claims](sign-map/v1.0.0/claims.md) · [Task 9 handoff](task-9-handoff.md) |
 | [9B](3d-study-prompts.md#task-9b) | Test unloading during prolonged enzymatic conditioning | [Matched runs, support and final pulls](conditioning/v1.0.0/README.md) · [Handoff](task-9b-handoff.md) |
 | [9C](3d-study-prompts.md#task-9c) | Challenge the explanation and effect size | Updated evidence search, independent checks and a table of defensible claims. |
-| [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | Matched views with explicit model stages, synchronized plots, local probes and archive checks. |
+| [9D](3d-study-prompts.md#task-9d) | Estimate how much relaxation would matter | Starting-strain comparisons, ideal relief from a common start and conditional targets. |
+| [9E](3d-study-prompts.md#task-9e) | Test what motion can achieve | Mechanical constraints, best feasible paths and comparison with passive relaxation. |
+| [9F](3d-study-prompts.md#task-9f) | Weigh competing biological explanations | Evidence by assay, sensitivity to transfer assumptions and a revised claim register. |
+| [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | Matched views of starting states, ideal relief and feasible motions with synchronized plots, probes and archive checks. |
 | [11](3d-study-prompts.md#task-11) | Prepare the paper and release | Manuscript, evidence and code provenance, failures, and a tested reproduction package. |
 
 ## After Task 9
 
-**Why add a comparison?** [Task 8](motor/v1.0.0/README.md) used ten seconds of gradual advance with sensing holds. [Task 9](sign-map/v1.0.0/README.md) found no detectable mean benefit from timing a retreat to a loss over equal travel in those scenarios. Neither comparison answers whether unloading during a long, otherwise passive exposure increases cleavage over soaking alone. Tasks 9B and 9C are prospective additions made after seeing those results. Preserve the [original protocol](study-protocol-v1.0.0.md) and distinguish the added hypotheses in the paper.
+**Why add a comparison?** [Task 8](motor/v1.0.0/README.md) used ten seconds of gradual advance with sensing holds. [Task 9](sign-map/v1.0.0/README.md) found no detectable mean benefit from timing a retreat to a loss over equal travel in those scenarios. Neither comparison answers whether unloading during a long, otherwise passive exposure increases cleavage over soaking alone. Tasks 9B and 9C were added after seeing those results. Preserve the [original protocol](study-protocol-v1.0.0.md) and distinguish the added hypotheses in the paper.
 
 **Start with the resting tooth.** Zero external force can coexist with balanced internal tension. Demonstrate any assumed residual tension in equilibrium and quantify how much remains over time. If every accessible fiber already has zero tensile strain and the rate is maximal there, further unloading cannot increase that rate at matched exposure. Treat compression as a separate assumption. In a resting fixture a break may produce no detectable force drop. Keep those cases in the comparison.
 
@@ -90,3 +95,18 @@ For the socket question, define the primary outcome for each matched pair as $\D
 **Scope for the anatomy.** Start with a human single-rooted tooth to isolate the mechanism. A public CC BY 4.0 mandibular dataset includes teeth 37–47 and ligament shells generated by 0.25 mm radial extrusion. It omits the third molars. Human anterior-tooth measurements support regional variation in ligament fiber content and strength. A wisdom-tooth extension would need a verified third-molar root and matching socket geometry, with eruption or impaction status specified. [Mandibular geometry and license](https://doi.org/10.17632/97c3pf8h2h.1) · [Human PDL architecture study, abstract](https://pubmed.ncbi.nlm.nih.gov/39299626/) · [Human incisor PDL tensile data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6251174/)
 
 **What earns a claim in the eventual paper.** Published cleavage curves can support an assay-specific rate law. A verified, mechanically validated socket can predict how retreat affects extraction under that law. Agreement with independent cleavage measurements in the target PDL/ColG system would support transferring the biological conclusion to that tissue. The practical outcome with today's public evidence may be a bounded dental prediction plus a precise description of what measurement would distinguish the remaining possibilities. [Swine extraction and force-hold validation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745890/) · [Human vertical extraction measurements, abstract](https://pubmed.ncbi.nlm.nih.gov/32279853/)
+
+## After Task 9B
+
+**Why look at starting tension?** An exploratory comparison of the [archived 16 h runs](conditioning/v1.0.0/results/runs.csv) motivated Tasks 9D–9F. Under the [assumed protective law](conditioning/v1.0.0/methods.md), the simulated mean peak after passive ColG exposure was 7.78 N when the ligament started stress-free and 9.96 N at 2% maximum initial fiber strain. The difference was about 22% of the latter mean. With vehicle the corresponding peaks were 19.48 N and 19.18 N. These are different initial states on one incisor geometry. In the [actual simulated motor comparison](conditioning/v1.0.0/README.md), both arms began at the same 2% setting and the added motor effect was below numerical resolution.
+
+To check the exploratory numbers, pair seeds 93000–93063 within arms A and B across `p_0.0` and `primary` in [the design grid](conditioning/v1.0.0/results/designs.csv). Average `final_N` separately by design and arm. All 64 pairs completed each comparison. Keep this analysis separate from the [prespecified 9B endpoints](conditioning/v1.0.0/protocol.md). The new questions arose after inspecting the results.
+
+| Comparison | What it can establish |
+|---|---|
+| Different balanced starting strains, passive soak with ColG and vehicle | Sensitivity to assumed resting tension and whether its effect differs by medium. |
+| Same starting state, passive waiting versus imposed relief | How much relief would matter under each modeled law, even if the ideal change requires an external constraint. |
+| Same starting state, passive waiting versus feasible movement | What translation, rotation or a controller can achieve within verified limits, including any regions that tighten. |
+| Independent observations versus competing predictions | Which laws the measured system can distinguish and what uncertainty remains for native PDL. |
+
+[9C](3d-study-prompts.md#task-9c) audits the evidence first. [9D](3d-study-prompts.md#task-9d) defines conditional targets and [9E](3d-study-prompts.md#task-9e) checks whether motion can reach them. [9F](3d-study-prompts.md#task-9f) assesses biological support. Carry nulls, reversals, failed checks and indistinguishable mechanisms into [playback](3d-study-prompts.md#task-10) and [the paper](3d-study-prompts.md#task-11).

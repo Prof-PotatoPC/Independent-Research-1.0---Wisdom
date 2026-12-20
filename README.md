@@ -17,7 +17,9 @@ An independent computational dentistry study using public data. The periodontal 
 | 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
 | 9B. Test passive conditioning | No resolved motor advantage | [Report and figure](research/conditioning/v1.0.0/README.md) · [Protocol addendum](research/conditioning/v1.0.0/protocol.md) · [Handoff](research/task-9b-handoff.md) |
 
-**Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. [Task 9C](research/3d-study-prompts.md#task-9c) checks the evidence before 3D playback and manuscript preparation.
+**Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
+
+**Next steps** begin with [9C · Independent checks](research/3d-study-prompts.md#task-9c). Then [9D](research/3d-study-prompts.md#task-9d) asks how much relaxation would matter, [9E](research/3d-study-prompts.md#task-9e) tests what movement can achieve and [9F](research/3d-study-prompts.md#task-9f) compares the biological explanations before 3D playback and manuscript preparation.
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
 
