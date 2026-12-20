@@ -1,0 +1,41 @@
+# Supplement 9B · Protocol addendum v1.0.0
+
+**2026-12-20 UTC, before simulation.** Planning base `1b64202`. This exploratory extension follows the [Task 9 handoff](../../task-9-handoff.md) and [comparison rules](../../3d-study-roadmap.md#after-task-9). Preserve the [original protocol](../../study-protocol-v1.0.0.md). No new wet-lab work. All new numerical choices below are assumptions (A). This is a prospective computational plan following inspection of earlier studies and simulations, without external preregistration.
+
+## Question and populations
+
+Does relieving an increase in local tension during an otherwise passive exposure increase the fraction of initially accessible collagen sites cut and lower the peak of a later pull? Use one guided FDI 31 reference, Task 8's 48 patches and 64 matched draws, seeds 93000–93063. Clone geometry, stiffness, reference strength, thresholds, regional accessibility, sensor errors and initial state. These are virtual realizations, with no donor sampling. Freeze comparisons before seeing results.
+
+| Arm | Medium | During soak |
+|---|---|---|
+| A | vehicle | passive |
+| B | ColG | passive |
+| C | ColG | feedback |
+| D | vehicle | same feedback |
+| E | vehicle | replay C's actual axial trajectory including the return to center when triggered |
+
+No progressive advance during exposure. B and C have identical external activity. If C and D act differently use E for a matched-motion control. Passive B already matches the inactive command when D remains passive. Replay tests mechanical history. No claim about optimal timing or superiority over equal travel is planned. Such a claim would require a separate differently timed equal-motion schedule.
+
+## Prespecified contrasts and endpoints
+
+Primary setting is 16 h, 2% balanced initial peak prestrain, protection, persistent residual reference, common activity, relaxed hazard 0.05 per hour, activity half-life 8 h, discrete loss of support, 2 s recovery. Also test 1 and 4 h with the same draws. Compute C−B (added unloading), B−A (enzyme alone), D−A (motor alone), (C−B)−(D−A) (policy interaction), E−A and (C−B)−(E−A) (motion control). A positive change in cumulative cleavage favors extra cutting. Negative final tensile peak change favors easier pulling. Use paired differences, not separate-arm significance tests.
+
+Report fraction cut on the fixed initial area-weighted pool, regional values and live area at shutoff, stiffness, strength, chemical disconnection and mechanical rupture separately. Measure actual local unloading at intervention on the same still-live patches. Report dose, sensor calls, missed changes, inactivity, whole-procedure peak, positive and net work, release stage and time. Compare live-area loss with additional cuts. A mechanism requires evidence at each step, including motion controls. A lower peak alone is insufficient.
+
+## Assumed design and limits
+
+- Rest at zero external force with zero tensile prestrain or 1%, 2%, 4% peak prestrain balanced between opposing axial projections. Local passive drift is permitted against a common 10 N/mm centered spring. Check force balance and the Task 8 clearance bound. Reject excursions beyond 0.015 mm during conditioning. No rotation. Test sustained reference tension versus decay with 0.5 and 8 h half-lives. Retain the Task 6 transferred matrix memory and test alternative time scales.
+- Sense actual axial drift every 300 s using a hypothetical encoder (0.02 µm increments, bounded uniform ±0.01 µm error). At the first absolute reading ≥0.10 µm, return to the initial position and hold there until shutoff. Treat the fast correction as a quasistatic jump with frozen memory. Use monitoring before shutoff only. A signed drift predicts which fiber orientations lengthen. Verify that prediction from local strain and tension. Audit noiseless threshold crossings separately from measured calls. Vary threshold to 0.02 and 1 µm. Do not feed simulated loss labels into the controller. Prescribe a patch break only in an isolated detector test.
+- Use Task 3 proxy shapes and Task 7 transfer (α = 0.5) for protection and acceleration. Include intrinsic independence at equal activity and a constructed flat rate with protective strain-dependent access. Bracket regional access, including reduced local activity. Integrate finite-pool survival. Vary the relaxed rate independently of Task 7 over 0.001, 0.01, 0.05, 0.2 and 0.5 per hour. Vary active half-life over 0.5, 8 h and constant activity. The range spans negligible to nearly exhaustive cutting over 16 h under full access. These are stress tests without a calibrated conversion from applied concentration. Report saturation.
+- Compare stiffness loss alone, additional strength loss and loss of entire attachment patches. In the primary model intact fibers scale by survival S, reference separation energy by max(0.20,S)², and a patch disconnects chemically when its cut fraction crosses its own uniform 0.15–0.85 threshold. Test alternative thresholds. These assumed links are independent of mechanical rupture at a critical opening. Track cuts on disconnected sites with zero tensile strain.
+- Change one factor at a time around the reference. Cross the four rate/access hypotheses with the three coupling models at 16 h. Include an exhaustion challenge with persistent high activity and a mixed-release challenge. Repeat the primary contrast at finer time and spatial resolution and with a higher cadence for the solver alone, keeping the sensor clock fixed. Report changes to membership and counts alongside effects.
+- At shutoff stop chemistry. Return retained roots linearly to zero over 1 s, recover 2 s (also 60 s) and pull at 0.1 mm/s under root control. Preserve all state through transfer. Use the same rupture convention and two-sided force sampling. Stop after complete disconnection and clearance sustained for 0.1 s, or censor at the administrative limit. Use the verified guided corridor, with a separate retained-contact fixture. Confirm stopped-arm logic with full loss, early discordance, retained contact and truncated pull tests **before** production. Never assign a final peak to a released or unresolved root. Keep observed lower bounds.
+- Report final peaks for pairs with both pulls complete and use a common fully observed set for each interaction. Also compare pair results on complete A–D sets. Report scheduled soak outcomes on pairs reaching that time. Keep terminal values, early-release risks, discordance, observed work and whole peaks across all assignments. Flag differing exposure times, censoring and survivor selection. Do not infer efficacy from an empty or selected subset.
+
+## Uncertainty, external evidence and reservations
+
+Report synthetic dispersion, Monte Carlo precision and paired percentile intervals (5,000 seed-block resamples, 95% with 90% and 99% sensitivity). Report numerical shifts separately. For the primary C−B peak and cleavage require the entire interval to exceed the sum of absolute time and mesh shifts (use the larger of mean absolute common-pair change and change in eligible means per axis), adding the Task 9 assumed 1 mN floor for peaks. Check maximum individual errors and missing pairs. No empirical cleavage floor is available. Secondary slices are exploratory. No probability weights for model forms. Label effects unresolved when interpretation changes with assumptions, selection or errors.
+
+Use [Tohar et al., Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225053/#jfb-13-00076-f004) descriptively for B versus A only. Preserve the [46 plotted versus 44 reported discrepancy](../../evidence/v1.0.0/source-notes/dental.md), digitization bounds and unknown jaw clustering. Do not fit study parameters to that endpoint. Reserve seeds 94000–94999, new independent measurements, and any new literature or raw-data recovery for Task 9C. The previously inspected pig results and Task 3 holdouts cannot serve as fresh confirmations.
+
+Archive seeds, event IDs, regional histories, an example including the separate final pull and reproduction commands. Illustrate the first primary seed with an active C and completed arms, else the first inactive seed. Report all cases, including nulls and failed checks. Amendments after this commit must be identified.
