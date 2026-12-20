@@ -8,7 +8,7 @@
 
 For a first hypothesis, test whether **moderate, sustained stretch protects an intact collagen fibril**. Give the tension-independent hypothesis equal scrutiny. A tooth ligament contains fibers at different stretches and orientations, and a motor retreat changes the loading history. Experiments on other tissues suggest the direction could change with loading regime. This makes the 3D spatial prediction scientifically interesting even if the dental cleavage law remains unresolved.
 
-**How to use this plan.** Tasks 1–9 have [archived results](README.md). The [remaining work](#after-task-9) extends the original plan with Tasks 9B and 9C. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
+**How to use this plan.** Tasks 1–9 and [9B](task-9b-handoff.md) have [archived results](README.md). See [why the plan changed](#after-task-9) before Task 9C. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
 
 In this plan, **strain** is fractional change in length, **tension** is pulling force, and **cleavage** is an enzyme cutting collagen. The target ligament is the thin tissue connecting a tooth root to the socket wall.
 
@@ -68,7 +68,7 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [7](3d-study-prompts.md#task-7) | Couple cleavage, fiber damage and loading | [Conditional coupling and fixed-strain results](coupling/v1.0.0/README.md) · [3D playback](coupling/v1.0.0/results/Task7-ParaView.zip) · [Task 7 handoff](task-7-handoff.md) |
 | [8](3d-study-prompts.md#task-8) | Compare continuing and backing off | [Matched extractions and control comparisons](motor/v1.0.0/README.md) · [Event trace](motor/v1.0.0/results/event.png) · [Task 8 handoff](task-8-handoff.md) |
 | [9](3d-study-prompts.md#task-9) | Quantify robustness and external agreement | [Sign map and uncertainty](sign-map/v1.0.0/README.md) · [Claims](sign-map/v1.0.0/claims.md) · [Task 9 handoff](task-9-handoff.md) |
-| [9B](3d-study-prompts.md#task-9b) | Test unloading during prolonged enzymatic conditioning | Four matched arms, a separate final pull, a record of remaining support and a handoff. |
+| [9B](3d-study-prompts.md#task-9b) | Test unloading during prolonged enzymatic conditioning | [Matched runs, support and final pulls](conditioning/v1.0.0/README.md) · [Handoff](task-9b-handoff.md) |
 | [9C](3d-study-prompts.md#task-9c) | Challenge the explanation and effect size | Updated evidence search, independent checks and a table of defensible claims. |
 | [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | Matched views with explicit model stages, synchronized plots, local probes and archive checks. |
 | [11](3d-study-prompts.md#task-11) | Prepare the paper and release | Manuscript, evidence and code provenance, failures, and a tested reproduction package. |

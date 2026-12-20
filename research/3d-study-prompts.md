@@ -1,6 +1,6 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9 have [archived outputs and handoffs](README.md). Continue with [9B · Prolonged conditioning](#task-9b) → [9C · Independent checks](#task-9c) → [10 · 3D playback](#task-10) → [11 · Paper and release](#task-11). The supplements extend the original study after the [Task 9 findings](task-9-handoff.md). Keep the [original protocol](study-protocol-v1.0.0.md) and reported results intact. [Roadmap and rationale](3d-study-roadmap.md)
+Use one prompt at a time. Tasks 1–9 and [9B · Prolonged conditioning](task-9b-handoff.md) have [archived outputs and handoffs](README.md). Continue with [9C · Independent checks](#task-9c) → [10 · 3D playback](#task-10) → [11 · Paper and release](#task-11). The supplements extend the original study after the [Task 9 findings](task-9-handoff.md). Keep the [original protocol](study-protocol-v1.0.0.md) and reported results intact. [Roadmap and rationale](3d-study-roadmap.md)
 
 **Paste this context with each prompt.**
 
