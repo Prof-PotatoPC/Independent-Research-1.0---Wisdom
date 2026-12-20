@@ -67,7 +67,7 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [6](3d-study-prompts.md#task-6) | Establish intact socket mechanics | [3D intact solver and convergence](intact/v1.0.0/README.md) · [Failed sustained-creep check and calibration limits](intact/v1.0.0/calibration.md) · [Task 6 handoff](task-6-handoff.md) |
 | [7](3d-study-prompts.md#task-7) | Couple cleavage, fiber damage and loading | [Conditional coupling and fixed-strain results](coupling/v1.0.0/README.md) · [3D playback](coupling/v1.0.0/results/Task7-ParaView.zip) · [Task 7 handoff](task-7-handoff.md) |
 | [8](3d-study-prompts.md#task-8) | Compare continuing and backing off | [Matched extractions and control comparisons](motor/v1.0.0/README.md) · [Event trace](motor/v1.0.0/results/event.png) · [Task 8 handoff](task-8-handoff.md) |
-| [9](3d-study-prompts.md#task-9) | Quantify robustness and external agreement | A map of where each prediction holds, changes sign, or cannot be distinguished from numerical or measurement uncertainty. |
+| [9](3d-study-prompts.md#task-9) | Quantify robustness and external agreement | [Sign map and uncertainty](sign-map/v1.0.0/README.md) · [Claims](sign-map/v1.0.0/claims.md) · [Task 9 handoff](task-9-handoff.md) |
 | [10](3d-study-prompts.md#task-10) | Make the 3D visual simulation | A synchronized interactive view of the actual solver data, including cutaway anatomy, local strain and damage, force traces, and event replay. |
 | [11](3d-study-prompts.md#task-11) | Prepare an expert-reviewable release | A reproducible computational paper with evidence provenance, equations, validation failures, and one-click access to archived examples. |
 

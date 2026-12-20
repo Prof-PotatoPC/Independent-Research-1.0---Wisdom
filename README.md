@@ -14,10 +14,13 @@ An independent computational dentistry study using public data. The periodontal 
 | 6. Test intact mechanics | Numerical checks passed, validation limited | [Solver and results](research/intact/v1.0.0/README.md) · [Handoff](research/task-6-handoff.md) |
 | 7. Couple cleavage to the 3D ligament | Conditional scenarios verified | [Results and figure](research/coupling/v1.0.0/README.md) · [ParaView playback](research/coupling/v1.0.0/results/Task7-ParaView.zip) · [Handoff](research/task-7-handoff.md) |
 | 8. Test motor retreat | Conditional benchmark complete | [Matched extractions](research/motor/v1.0.0/README.md) · [Event trace](research/motor/v1.0.0/results/event.png) · [Handoff](research/task-8-handoff.md) |
+| 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
 
 ## Latest finding
+
+Backing off lowered the simulated peak under some combinations of recovery, fiber angle and cleavage assumptions. No detectable mean advantage came from timing that motion to a break across 160 settings. [Task 9 sign map and uncertainty](research/sign-map/v1.0.0/README.md)
 
 In the guided virtual incisor, backing off briefly unloaded stretched bundles. The later pull required about 0.022% more force in the main comparison. Retiming the same motion made no detectable difference. The model has no validated human extraction prediction. [Task 8 results](research/motor/v1.0.0/README.md)
 

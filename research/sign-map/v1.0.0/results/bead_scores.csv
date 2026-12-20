@@ -1,0 +1,26 @@
+assay,model,observation_model,rate_source,condition,force_pN,scored_times,weighted_RMSE_fraction,source_url
+adhikari,bell,mixture,Task 3 fit from D,adhi2b_15,15.0,18,0.41576339892332026,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,bell,single,Task 3 fit from D,adhi2b_15,15.0,18,0.3976982476425281,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,constant,mixture,Task 3 fit from D,adhi2b_15,15.0,18,0.029969722533817078,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,constant,single,Task 3 fit from D,adhi2b_15,15.0,18,0.03710409701644773,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_0p25,mixture,Task 3 fit from D,adhi2b_15,15.0,18,0.06496105648221157,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_0p25,single,Task 3 fit from D,adhi2b_15,15.0,18,0.06439559271777508,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_1p0,mixture,Task 3 fit from D,adhi2b_15,15.0,18,0.13495044348153168,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_1p0,single,Task 3 fit from D,adhi2b_15,15.0,18,0.13122291006511722,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_4p0,mixture,Task 3 fit from D,adhi2b_15,15.0,18,0.29436371981607995,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+adhikari,saturation_fc_4p0,single,Task 3 fit from D,adhi2b_15,15.0,18,0.2823450645630475,https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2
+camp,bell,mixture,Task 3 fit from D,camp4_9p4,9.4,33,0.5991465006643968,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,bell,single,Task 3 fit from D,camp4_9p4,9.4,33,0.6909035636044727,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,bell,two_tether,Task 3 fit from D,camp4_9p4,9.4,33,0.6909035043465754,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,constant,mixture,Task 3 fit from D,camp4_9p4,9.4,33,0.054069027807506165,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,constant,single,Task 3 fit from D,camp4_9p4,9.4,33,0.06494008452023023,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,constant,two_tether,Task 3 fit from D,camp4_9p4,9.4,33,0.06494051760940496,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_0p25,mixture,Task 3 fit from D,camp4_9p4,9.4,33,0.05529567887536259,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_0p25,single,Task 3 fit from D,camp4_9p4,9.4,33,0.054553175297521184,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_0p25,two_tether,Task 3 fit from D,camp4_9p4,9.4,33,0.0545531869369371,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_1p0,mixture,Task 3 fit from D,camp4_9p4,9.4,33,0.28452272730390765,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_1p0,single,Task 3 fit from D,camp4_9p4,9.4,33,0.29907598114943634,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_1p0,two_tether,Task 3 fit from D,camp4_9p4,9.4,33,0.2990761669790223,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_4p0,mixture,Task 3 fit from D,camp4_9p4,9.4,33,0.506485184683523,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_4p0,single,Task 3 fit from D,camp4_9p4,9.4,33,0.6115636667730164,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4
+camp,saturation_fc_4p0,two_tether,Task 3 fit from D,camp4_9p4,9.4,33,0.6115637902595771,https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4

@@ -14,10 +14,11 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 6. Intact mechanics | [Offline FEM and convergence](intact/v1.0.0/README.md) | [Calibration and validation failures](intact/v1.0.0/calibration.md) · [Task 6 handoff](task-6-handoff.md) |
 | 7. Spatial cleavage and weakening | [Coupling and fixed-strain assays](coupling/v1.0.0/README.md) | [Time series](coupling/v1.0.0/results/regional.csv) · [ParaView](coupling/v1.0.0/results/Task7-ParaView.zip) · [Task 7 handoff](task-7-handoff.md) |
 | 8. Matched virtual extractions | [Motor benchmark and figures](motor/v1.0.0/README.md) | [Extraction analysis](motor/v1.0.0/results/analysis.csv) · [Methods](motor/v1.0.0/methods.md) · [Task 8 handoff](task-8-handoff.md) |
+| 9. Sensitivity and identifiable claims | [Sign map and uncertainty](sign-map/v1.0.0/README.md) | [Claim register](sign-map/v1.0.0/claims.md) · [Effects](sign-map/v1.0.0/results/effects.csv) · [Task 9 handoff](task-9-handoff.md) |
 
 ## Next task
 
-The [Task 8 handoff](task-8-handoff.md) identifies the uncertain inputs and numerical limits for [Task 9](3d-study-prompts.md#task-9).
+The [Task 9 handoff](task-9-handoff.md) explains which trajectories and uncertainty labels are available for [Task 10](3d-study-prompts.md#task-10).
 
 ## Background and prototype
 
