@@ -16,7 +16,9 @@ An independent computational dentistry study using public data. The periodontal 
 | 8. Test motor retreat | Conditional benchmark complete | [Matched extractions](research/motor/v1.0.0/README.md) · [Event trace](research/motor/v1.0.0/results/event.png) · [Handoff](research/task-8-handoff.md) |
 | 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
 
-[Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
+**Next planned study** · [Task 9B](research/3d-study-prompts.md#task-9b) asks whether unloading during a prolonged enzyme soak adds any benefit over soaking alone before a separate extraction. [Task 9C](research/3d-study-prompts.md#task-9c) checks the evidence before 3D playback and manuscript preparation.
+
+[Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
 
 ## Latest finding
 

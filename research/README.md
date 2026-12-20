@@ -16,9 +16,14 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 8. Matched virtual extractions | [Motor benchmark and figures](motor/v1.0.0/README.md) | [Extraction analysis](motor/v1.0.0/results/analysis.csv) · [Methods](motor/v1.0.0/methods.md) · [Task 8 handoff](task-8-handoff.md) |
 | 9. Sensitivity and identifiable claims | [Sign map and uncertainty](sign-map/v1.0.0/README.md) | [Claim register](sign-map/v1.0.0/claims.md) · [Effects](sign-map/v1.0.0/results/effects.csv) · [Task 9 handoff](task-9-handoff.md) |
 
-## Next task
+## Remaining work
 
-The [Task 9 handoff](task-9-handoff.md) explains which trajectories and uncertainty labels are available for [Task 10](3d-study-prompts.md#task-10).
+Start with the [Task 9 handoff](task-9-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
+
+1. [Task 9B · Prolonged enzymatic conditioning](3d-study-prompts.md#task-9b) compares passive exposure with unloading before extraction.
+2. [Task 9C · Independent checks](3d-study-prompts.md#task-9c) tests rival explanations and identifies claims the data can support.
+3. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays the archived spatial fields and paired outcomes.
+4. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
 
 ## Background and prototype
 
