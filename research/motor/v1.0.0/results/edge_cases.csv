@@ -1,0 +1,3 @@
+test,stage,release_s,exposure_s,reached_pull,final_peak_N,censored,observed_lower_N
+complete_loss,conditioning,3.7999999999999945,3.7999999999999945,False,,False,
+short_limit,pull,,10.0,True,,True,5.201838234361934

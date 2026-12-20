@@ -13,10 +13,11 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 5. Anatomical reference | [FDI 31 meshes and orientation fields v1.0.0](anatomy/v1.0.0/README.md) | [Provenance](anatomy/v1.0.0/provenance.csv) · [Quality report](anatomy/v1.0.0/quality.md) · [Task 5 handoff](task-5-handoff.md) |
 | 6. Intact mechanics | [Offline FEM and convergence](intact/v1.0.0/README.md) | [Calibration and validation failures](intact/v1.0.0/calibration.md) · [Task 6 handoff](task-6-handoff.md) |
 | 7. Spatial cleavage and weakening | [Coupling and fixed-strain assays](coupling/v1.0.0/README.md) | [Time series](coupling/v1.0.0/results/regional.csv) · [ParaView](coupling/v1.0.0/results/Task7-ParaView.zip) · [Task 7 handoff](task-7-handoff.md) |
+| 8. Matched virtual extractions | [Motor benchmark and figures](motor/v1.0.0/README.md) | [Extraction analysis](motor/v1.0.0/results/analysis.csv) · [Methods](motor/v1.0.0/methods.md) · [Task 8 handoff](task-8-handoff.md) |
 
 ## Next task
 
-The [Task 7 handoff](task-7-handoff.md) identifies the event, failure and contact assumptions still needed for [Task 8](3d-study-prompts.md#task-8).
+The [Task 8 handoff](task-8-handoff.md) identifies the uncertain inputs and numerical limits for [Task 9](3d-study-prompts.md#task-9).
 
 ## Background and prototype
 

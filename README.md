@@ -13,10 +13,13 @@ An independent computational dentistry study using public data. The periodontal 
 | 5. Prepare the 3D anatomical reference | Complete | [FDI 31 geometry and fiber fields](research/anatomy/v1.0.0/README.md) · [Mesh checks](research/anatomy/v1.0.0/quality.md) · [Handoff](research/task-5-handoff.md) |
 | 6. Test intact mechanics | Numerical checks passed, validation limited | [Solver and results](research/intact/v1.0.0/README.md) · [Handoff](research/task-6-handoff.md) |
 | 7. Couple cleavage to the 3D ligament | Conditional scenarios verified | [Results and figure](research/coupling/v1.0.0/README.md) · [ParaView playback](research/coupling/v1.0.0/results/Task7-ParaView.zip) · [Handoff](research/task-7-handoff.md) |
+| 8. Test motor retreat | Conditional benchmark complete | [Matched extractions](research/motor/v1.0.0/README.md) · [Event trace](research/motor/v1.0.0/results/event.png) · [Handoff](research/task-8-handoff.md) |
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md)
 
 ## Latest finding
+
+In the guided virtual incisor, backing off briefly unloaded stretched bundles. The later pull required about 0.022% more force in the main comparison. Retiming the same motion made no detectable difference. The model has no validated human extraction prediction. [Task 8 results](research/motor/v1.0.0/README.md)
 
 The 3D model produced the same cleavage and tooth-force histories under two different assumptions. In one, stretch slowed the reaction. In the other, less active enzyme reached stretched tissue. The simulations show why local enzyme access matters when interpreting a stretch experiment. [Task 7 results](research/coupling/v1.0.0/README.md)
 
