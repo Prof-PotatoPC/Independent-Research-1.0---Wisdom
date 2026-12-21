@@ -1,0 +1,389 @@
+case,target_pct,status,main_first,check_first,least_r,strict_r,main_best_r,main_best_gain,check_best_r,check_best_gain
+protect-20-1,1,met,0.75,0.75,0.75,1,1,2.153674368,1,2.163796351
+protect-20-1,5,no qualifying level,,,,,1,2.153674368,1,2.163796351
+protect-20-1,10,no qualifying level,,,,,1,2.153674368,1,2.163796351
+protect-20-1,20,no qualifying level,,,,,1,2.153674368,1,2.163796351
+flat-20-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-20-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-20-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-20-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-1,20,no qualifying level,,,,,0,-0,0,-0
+access-20-1,1,met,0.75,0.75,0.75,1,1,2.153674368,1,2.163796351
+access-20-1,5,no qualifying level,,,,,1,2.153674368,1,2.163796351
+access-20-1,10,no qualifying level,,,,,1,2.153674368,1,2.163796351
+access-20-1,20,no qualifying level,,,,,1,2.153674368,1,2.163796351
+protect-20-4,1,met,0.25,0.25,0.25,0.5,1,7.488444455,1,8.072523506
+protect-20-4,5,met,1,1,1,1,1,7.488444455,1,8.072523506
+protect-20-4,10,no qualifying level,,,,,1,7.488444455,1,8.072523506
+protect-20-4,20,no qualifying level,,,,,1,7.488444455,1,8.072523506
+flat-20-4,1,no qualifying level,,,,,1,2.883661261e-05,0,-0
+flat-20-4,5,no qualifying level,,,,,1,2.883661261e-05,0,-0
+flat-20-4,10,no qualifying level,,,,,1,2.883661261e-05,0,-0
+flat-20-4,20,no qualifying level,,,,,1,2.883661261e-05,0,-0
+accelerate-20-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-4,20,no qualifying level,,,,,0,-0,0,-0
+access-20-4,1,met,0.25,0.25,0.25,0.5,1,7.488444455,1,8.072523506
+access-20-4,5,met,1,1,1,1,1,7.488444455,1,8.072523506
+access-20-4,10,no qualifying level,,,,,1,7.488444455,1,8.072523506
+access-20-4,20,no qualifying level,,,,,1,7.488444455,1,8.072523506
+protect-20-16,1,met,0.25,0.25,0.25,0.5,1,24.53120238,1,23.49280546
+protect-20-16,5,met,0.5,0.5,0.5,0.75,1,24.53120238,1,23.49280546
+protect-20-16,10,met,0.5,0.75,0.75,0.75,1,24.53120238,1,23.49280546
+protect-20-16,20,met,1,1,1,,1,24.53120238,1,23.49280546
+flat-20-16,1,no qualifying level,,,,,0,-0,0,-0
+flat-20-16,5,no qualifying level,,,,,0,-0,0,-0
+flat-20-16,10,no qualifying level,,,,,0,-0,0,-0
+flat-20-16,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-20-16,20,no qualifying level,,,,,0,-0,0,-0
+access-20-16,1,met,0.25,0.25,0.25,0.5,1,24.53120238,1,23.49280546
+access-20-16,5,met,0.5,0.5,0.5,0.75,1,24.53120238,1,23.49280546
+access-20-16,10,met,0.5,0.75,0.75,0.75,1,24.53120238,1,23.49280546
+access-20-16,20,met,1,1,1,,1,24.53120238,1,23.49280546
+protect-00-1,1,no qualifying level,,,,,0,-0,0,-0
+protect-00-1,5,no qualifying level,,,,,0,-0,0,-0
+protect-00-1,10,no qualifying level,,,,,0,-0,0,-0
+protect-00-1,20,no qualifying level,,,,,0,-0,0,-0
+flat-00-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-00-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-00-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-00-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-1,20,no qualifying level,,,,,0,-0,0,-0
+access-00-1,1,no qualifying level,,,,,0,-0,0,-0
+access-00-1,5,no qualifying level,,,,,0,-0,0,-0
+access-00-1,10,no qualifying level,,,,,0,-0,0,-0
+access-00-1,20,no qualifying level,,,,,0,-0,0,-0
+protect-00-4,1,no qualifying level,,,,,0,-0,0,-0
+protect-00-4,5,no qualifying level,,,,,0,-0,0,-0
+protect-00-4,10,no qualifying level,,,,,0,-0,0,-0
+protect-00-4,20,no qualifying level,,,,,0,-0,0,-0
+flat-00-4,1,no qualifying level,,,,,0,-0,0,-0
+flat-00-4,5,no qualifying level,,,,,0,-0,0,-0
+flat-00-4,10,no qualifying level,,,,,0,-0,0,-0
+flat-00-4,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-4,20,no qualifying level,,,,,0,-0,0,-0
+access-00-4,1,no qualifying level,,,,,0,-0,0,-0
+access-00-4,5,no qualifying level,,,,,0,-0,0,-0
+access-00-4,10,no qualifying level,,,,,0,-0,0,-0
+access-00-4,20,no qualifying level,,,,,0,-0,0,-0
+protect-00-16,1,no qualifying level,,,,,0,-0,0,-0
+protect-00-16,5,no qualifying level,,,,,0,-0,0,-0
+protect-00-16,10,no qualifying level,,,,,0,-0,0,-0
+protect-00-16,20,no qualifying level,,,,,0,-0,0,-0
+flat-00-16,1,no qualifying level,,,,,0,-0,0,-0
+flat-00-16,5,no qualifying level,,,,,0,-0,0,-0
+flat-00-16,10,no qualifying level,,,,,0,-0,0,-0
+flat-00-16,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-00-16,20,no qualifying level,,,,,0,-0,0,-0
+access-00-16,1,no qualifying level,,,,,0,-0,0,-0
+access-00-16,5,no qualifying level,,,,,0,-0,0,-0
+access-00-16,10,no qualifying level,,,,,0,-0,0,-0
+access-00-16,20,no qualifying level,,,,,0,-0,0,-0
+protect-05-1,1,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+protect-05-1,5,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+protect-05-1,10,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+protect-05-1,20,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+flat-05-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-05-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-05-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-05-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-1,20,no qualifying level,,,,,0,-0,0,-0
+access-05-1,1,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+access-05-1,5,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+access-05-1,10,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+access-05-1,20,no qualifying level,,,,,1,0.5967435097,1,0.5969301153
+protect-05-4,1,met,0.75,0.75,0.75,,1,2.600772518,1,3.288039139
+protect-05-4,5,no qualifying level,,,,,1,2.600772518,1,3.288039139
+protect-05-4,10,no qualifying level,,,,,1,2.600772518,1,3.288039139
+protect-05-4,20,no qualifying level,,,,,1,2.600772518,1,3.288039139
+flat-05-4,1,no qualifying level,,,,,0,-0,0,-0
+flat-05-4,5,no qualifying level,,,,,0,-0,0,-0
+flat-05-4,10,no qualifying level,,,,,0,-0,0,-0
+flat-05-4,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-4,20,no qualifying level,,,,,0,-0,0,-0
+access-05-4,1,met,0.75,0.75,0.75,,1,2.600772518,1,3.288039139
+access-05-4,5,no qualifying level,,,,,1,2.600772518,1,3.288039139
+access-05-4,10,no qualifying level,,,,,1,2.600772518,1,3.288039139
+access-05-4,20,no qualifying level,,,,,1,2.600772518,1,3.288039139
+protect-05-16,1,met,0.5,0.5,0.5,,1,7.581603535,1,7.700086758
+protect-05-16,5,met,1,1,1,,1,7.581603535,1,7.700086758
+protect-05-16,10,no qualifying level,,,,,1,7.581603535,1,7.700086758
+protect-05-16,20,no qualifying level,,,,,1,7.581603535,1,7.700086758
+flat-05-16,1,no qualifying level,,,,,1,0.0001651592608,0,-0
+flat-05-16,5,no qualifying level,,,,,1,0.0001651592608,0,-0
+flat-05-16,10,no qualifying level,,,,,1,0.0001651592608,0,-0
+flat-05-16,20,no qualifying level,,,,,1,0.0001651592608,0,-0
+accelerate-05-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-05-16,20,no qualifying level,,,,,0,-0,0,-0
+access-05-16,1,met,0.5,0.5,0.5,,1,7.581603535,1,7.700086758
+access-05-16,5,met,1,1,1,,1,7.581603535,1,7.700086758
+access-05-16,10,no qualifying level,,,,,1,7.581603535,1,7.700086758
+access-05-16,20,no qualifying level,,,,,1,7.581603535,1,7.700086758
+protect-10-1,1,met,1,1,1,,1,1.145564234,1,1.146446612
+protect-10-1,5,no qualifying level,,,,,1,1.145564234,1,1.146446612
+protect-10-1,10,no qualifying level,,,,,1,1.145564234,1,1.146446612
+protect-10-1,20,no qualifying level,,,,,1,1.145564234,1,1.146446612
+flat-10-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-10-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-10-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-10-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-1,20,no qualifying level,,,,,0,-0,0,-0
+access-10-1,1,met,1,1,1,,1,1.145564234,1,1.146446612
+access-10-1,5,no qualifying level,,,,,1,1.145564234,1,1.146446612
+access-10-1,10,no qualifying level,,,,,1,1.145564234,1,1.146446612
+access-10-1,20,no qualifying level,,,,,1,1.145564234,1,1.146446612
+protect-10-4,1,met,0.5,0.5,0.5,1,1,4.358199968,1,5.199688656
+protect-10-4,5,no qualifying level,,,,,1,4.358199968,1,5.199688656
+protect-10-4,10,no qualifying level,,,,,1,4.358199968,1,5.199688656
+protect-10-4,20,no qualifying level,,,,,1,4.358199968,1,5.199688656
+flat-10-4,1,no qualifying level,,,,,0,-0,0,-0
+flat-10-4,5,no qualifying level,,,,,0,-0,0,-0
+flat-10-4,10,no qualifying level,,,,,0,-0,0,-0
+flat-10-4,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-4,20,no qualifying level,,,,,0,-0,0,-0
+access-10-4,1,met,0.5,0.5,0.5,1,1,4.358199968,1,5.199688656
+access-10-4,5,no qualifying level,,,,,1,4.358199968,1,5.199688656
+access-10-4,10,no qualifying level,,,,,1,4.358199968,1,5.199688656
+access-10-4,20,no qualifying level,,,,,1,4.358199968,1,5.199688656
+protect-10-16,1,met,0.25,0.5,0.5,0.75,1,14.46278547,1,13.78687275
+protect-10-16,5,met,0.5,0.75,0.75,1,1,14.46278547,1,13.78687275
+protect-10-16,10,met,1,1,1,,1,14.46278547,1,13.78687275
+protect-10-16,20,no qualifying level,,,,,1,14.46278547,1,13.78687275
+flat-10-16,1,no qualifying level,,,,,1,0.0003280551615,0,-0
+flat-10-16,5,no qualifying level,,,,,1,0.0003280551615,0,-0
+flat-10-16,10,no qualifying level,,,,,1,0.0003280551615,0,-0
+flat-10-16,20,no qualifying level,,,,,1,0.0003280551615,0,-0
+accelerate-10-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-10-16,20,no qualifying level,,,,,0,-0,0,-0
+access-10-16,1,met,0.25,0.5,0.5,0.75,1,14.46278547,1,13.78687275
+access-10-16,5,met,0.5,0.75,0.75,1,1,14.46278547,1,13.78687275
+access-10-16,10,met,1,1,1,,1,14.46278547,1,13.78687275
+access-10-16,20,no qualifying level,,,,,1,14.46278547,1,13.78687275
+protect-30-1,1,met,0.5,0.5,0.5,0.5,1,3.000662196,1,3.034398198
+protect-30-1,5,no qualifying level,,,,,1,3.000662196,1,3.034398198
+protect-30-1,10,no qualifying level,,,,,1,3.000662196,1,3.034398198
+protect-30-1,20,no qualifying level,,,,,1,3.000662196,1,3.034398198
+flat-30-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-30-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-30-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-30-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-1,20,no qualifying level,,,,,0,-0,0,-0
+access-30-1,1,met,0.5,0.5,0.5,0.5,1,3.000662196,1,3.034398198
+access-30-1,5,no qualifying level,,,,,1,3.000662196,1,3.034398198
+access-30-1,10,no qualifying level,,,,,1,3.000662196,1,3.034398198
+access-30-1,20,no qualifying level,,,,,1,3.000662196,1,3.034398198
+protect-30-4,1,met,0.25,0.25,0.25,0.5,1,10.24214256,1,11.04805441
+protect-30-4,5,met,0.75,0.75,0.75,0.75,1,10.24214256,1,11.04805441
+protect-30-4,10,no qualifying level,,1,,,1,10.24214256,1,11.04805441
+protect-30-4,20,no qualifying level,,,,,1,10.24214256,1,11.04805441
+flat-30-4,1,no qualifying level,,,,,0,-0,0,-0
+flat-30-4,5,no qualifying level,,,,,0,-0,0,-0
+flat-30-4,10,no qualifying level,,,,,0,-0,0,-0
+flat-30-4,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-4,20,no qualifying level,,,,,0,-0,0,-0
+access-30-4,1,met,0.25,0.25,0.25,0.5,1,10.24214256,1,11.04805441
+access-30-4,5,met,0.75,0.75,0.75,0.75,1,10.24214256,1,11.04805441
+access-30-4,10,no qualifying level,,1,,,1,10.24214256,1,11.04805441
+access-30-4,20,no qualifying level,,,,,1,10.24214256,1,11.04805441
+protect-30-16,1,met,0.25,0.25,0.25,0.25,1,33.22767344,1,31.928037
+protect-30-16,5,met,0.25,0.25,0.25,0.5,1,33.22767344,1,31.928037
+protect-30-16,10,met,0.5,0.5,0.5,0.75,1,33.22767344,1,31.928037
+protect-30-16,20,met,0.75,1,1,1,1,33.22767344,1,31.928037
+flat-30-16,1,no qualifying level,,,,,1,0.001055228338,0,-0
+flat-30-16,5,no qualifying level,,,,,1,0.001055228338,0,-0
+flat-30-16,10,no qualifying level,,,,,1,0.001055228338,0,-0
+flat-30-16,20,no qualifying level,,,,,1,0.001055228338,0,-0
+accelerate-30-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-30-16,20,no qualifying level,,,,,0,-0,0,-0
+access-30-16,1,met,0.25,0.25,0.25,0.25,1,33.22767344,1,31.928037
+access-30-16,5,met,0.25,0.25,0.25,0.5,1,33.22767344,1,31.928037
+access-30-16,10,met,0.5,0.5,0.5,0.75,1,33.22767344,1,31.928037
+access-30-16,20,met,0.75,1,1,1,1,33.22767344,1,31.928037
+protect-40-1,1,met,0.5,0.5,0.5,0.5,1,3.712486985,1,3.77027191
+protect-40-1,5,no qualifying level,,,,,1,3.712486985,1,3.77027191
+protect-40-1,10,no qualifying level,,,,,1,3.712486985,1,3.77027191
+protect-40-1,20,no qualifying level,,,,,1,3.712486985,1,3.77027191
+flat-40-1,1,no qualifying level,,,,,0,-0,0,-0
+flat-40-1,5,no qualifying level,,,,,0,-0,0,-0
+flat-40-1,10,no qualifying level,,,,,0,-0,0,-0
+flat-40-1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-1,20,no qualifying level,,,,,0,-0,0,-0
+access-40-1,1,met,0.5,0.5,0.5,0.5,1,3.712486985,1,3.77027191
+access-40-1,5,no qualifying level,,,,,1,3.712486985,1,3.77027191
+access-40-1,10,no qualifying level,,,,,1,3.712486985,1,3.77027191
+access-40-1,20,no qualifying level,,,,,1,3.712486985,1,3.77027191
+protect-40-4,1,met,0.25,0.25,0.25,0.25,1,12.45927041,1,13.32974148
+protect-40-4,5,met,0.75,0.75,0.75,0.75,1,12.45927041,1,13.32974148
+protect-40-4,10,met,1,1,1,1,1,12.45927041,1,13.32974148
+protect-40-4,20,no qualifying level,,,,,1,12.45927041,1,13.32974148
+flat-40-4,1,no qualifying level,,,,,0,-0,0,-0
+flat-40-4,5,no qualifying level,,,,,0,-0,0,-0
+flat-40-4,10,no qualifying level,,,,,0,-0,0,-0
+flat-40-4,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-4,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-4,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-4,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-4,20,no qualifying level,,,,,0,-0,0,-0
+access-40-4,1,met,0.25,0.25,0.25,0.25,1,12.45927041,1,13.32974148
+access-40-4,5,met,0.75,0.75,0.75,0.75,1,12.45927041,1,13.32974148
+access-40-4,10,met,1,1,1,1,1,12.45927041,1,13.32974148
+access-40-4,20,no qualifying level,,,,,1,12.45927041,1,13.32974148
+protect-40-16,1,met,0.25,0.25,0.25,0.25,1,39.8917634,1,37.97851557
+protect-40-16,5,met,0.25,0.25,0.25,0.5,1,39.8917634,1,37.97851557
+protect-40-16,10,met,0.5,0.5,0.5,0.5,1,39.8917634,1,37.97851557
+protect-40-16,20,met,0.75,0.75,0.75,0.75,1,39.8917634,1,37.97851557
+flat-40-16,1,no qualifying level,,,,,1,0.001419434075,0,-0
+flat-40-16,5,no qualifying level,,,,,1,0.001419434075,0,-0
+flat-40-16,10,no qualifying level,,,,,1,0.001419434075,0,-0
+flat-40-16,20,no qualifying level,,,,,1,0.001419434075,0,-0
+accelerate-40-16,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-16,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-16,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-40-16,20,no qualifying level,,,,,0,-0,0,-0
+access-40-16,1,met,0.25,0.25,0.25,0.25,1,39.8917634,1,37.97851557
+access-40-16,5,met,0.25,0.25,0.25,0.5,1,39.8917634,1,37.97851557
+access-40-16,10,met,0.5,0.5,0.5,0.5,1,39.8917634,1,37.97851557
+access-40-16,20,met,0.75,0.75,0.75,0.75,1,39.8917634,1,37.97851557
+short,1,met,0.75,0.75,0.75,,1,1.643988604,1,1.635377468
+short,5,no qualifying level,,,,,1,1.643988604,1,1.635377468
+short,10,no qualifying level,,,,,1,1.643988604,1,1.635377468
+short,20,no qualifying level,,,,,1,1.643988604,1,1.635377468
+persistent,1,met,0.25,0.25,0.25,0.25,1,36.18379409,1,37.43069611
+persistent,5,met,0.25,0.25,0.25,0.5,1,36.18379409,1,37.43069611
+persistent,10,met,0.5,0.5,0.5,0.75,1,36.18379409,1,37.43069611
+persistent,20,met,0.75,0.75,0.75,1,1,36.18379409,1,37.43069611
+low,1,no qualifying level,,,,,1,0.4043359706,1,0.399704991
+low,5,no qualifying level,,,,,1,0.4043359706,1,0.399704991
+low,10,no qualifying level,,,,,1,0.4043359706,1,0.399704991
+low,20,no qualifying level,,,,,1,0.4043359706,1,0.399704991
+moderate,1,met,0.5,0.5,0.5,0.75,1,3.791421533,1,3.77176925
+moderate,5,no qualifying level,,,,,1,3.791421533,1,3.77176925
+moderate,10,no qualifying level,,,,,1,3.791421533,1,3.77176925
+moderate,20,no qualifying level,,,,,1,3.791421533,1,3.77176925
+high,1,met,0.25,0.25,0.25,0.25,0.75,66.26640929,0.75,61.37881621
+high,5,met,0.25,0.25,0.25,0.5,0.75,66.26640929,0.75,61.37881621
+high,10,met,0.25,0.25,0.25,0.5,0.75,66.26640929,0.75,61.37881621
+high,20,met,0.5,0.5,0.5,0.5,0.75,66.26640929,0.75,61.37881621
+mixed,1,no complete level,,,,,,,,
+mixed,5,no complete level,,,,,,,,
+mixed,10,no complete level,,,,,,,,
+mixed,20,no complete level,,,,,,,,
+exhaust,1,no complete level,,,,,,,,
+exhaust,5,no complete level,,,,,,,,
+exhaust,10,no complete level,,,,,,,,
+exhaust,20,no complete level,,,,,,,,
+cervical,1,met,0.25,0.25,0.25,0.75,1,12.03159544,1,12.62249517
+cervical,5,met,0.75,0.75,0.75,1,1,12.03159544,1,12.62249517
+cervical,10,no qualifying level,,1,,,1,12.03159544,1,12.62249517
+cervical,20,no qualifying level,,,,,1,12.03159544,1,12.62249517
+apical,1,met,0.5,0.5,0.5,1,1,4.866641005,1,4.957806005
+apical,5,no qualifying level,,,,,1,4.866641005,1,4.957806005
+apical,10,no qualifying level,,,,,1,4.866641005,1,4.957806005
+apical,20,no qualifying level,,,,,1,4.866641005,1,4.957806005
+attenuated,1,met,0.5,0.5,0.5,0.5,1,4.656647567,1,4.646312058
+attenuated,5,no qualifying level,,,,,1,4.656647567,1,4.646312058
+attenuated,10,no qualifying level,,,,,1,4.656647567,1,4.646312058
+attenuated,20,no qualifying level,,,,,1,4.656647567,1,4.646312058
+decay,1,met,0.25,0.25,0.25,0.75,1,16.58034673,1,16.57118253
+decay,5,met,0.5,0.5,0.5,1,1,16.58034673,1,16.57118253
+decay,10,met,0.75,0.75,0.75,,1,16.58034673,1,16.57118253
+decay,20,no qualifying level,,,,,1,16.58034673,1,16.57118253
+fast_decay,1,met,1,0.75,1,,1,2.048051783,1,2.641512268
+fast_decay,5,no qualifying level,,,,,1,2.048051783,1,2.641512268
+fast_decay,10,no qualifying level,,,,,1,2.048051783,1,2.641512268
+fast_decay,20,no qualifying level,,,,,1,2.048051783,1,2.641512268
+fragile,1,met,0.25,0.25,0.25,0.5,1,33.5624652,1,34.31278464
+fragile,5,met,0.5,0.5,0.5,0.5,1,33.5624652,1,34.31278464
+fragile,10,met,0.5,0.5,0.5,0.75,1,33.5624652,1,34.31278464
+fragile,20,met,1,0.75,1,1,1,33.5624652,1,34.31278464
+resistant,1,met,0.25,0.25,0.25,0.25,1,14.430295,1,14.42774294
+resistant,5,met,0.5,0.5,0.5,0.75,1,14.430295,1,14.42774294
+resistant,10,met,0.75,1,1,1,1,14.430295,1,14.42774294
+resistant,20,no qualifying level,,,,,1,14.430295,1,14.42774294
+fast_matrix,1,met,0.25,0.25,0.25,0.5,1,25.33414539,1,24.28147262
+fast_matrix,5,met,0.5,0.5,0.5,0.5,1,25.33414539,1,24.28147262
+fast_matrix,10,met,0.75,0.75,0.75,0.75,1,25.33414539,1,24.28147262
+fast_matrix,20,met,1,1,1,,1,25.33414539,1,24.28147262
+slow_matrix,1,met,0.25,0.25,0.25,0.5,1,25.25478739,1,24.2279025
+slow_matrix,5,met,0.5,0.5,0.5,0.5,1,25.25478739,1,24.2279025
+slow_matrix,10,met,0.75,0.75,0.75,0.75,1,25.25478739,1,24.2279025
+slow_matrix,20,met,1,1,1,,1,25.25478739,1,24.2279025
+long_recovery,1,met,0.25,0.25,0.25,0.5,1,25.26757628,1,24.23738474
+long_recovery,5,met,0.5,0.5,0.5,0.5,1,25.26757628,1,24.23738474
+long_recovery,10,met,0.75,0.75,0.75,0.75,1,25.26757628,1,24.23738474
+long_recovery,20,met,1,1,1,,1,25.26757628,1,24.23738474
+protect-link0,1,met,0.5,0.5,0.5,0.5,1,4.201718218,1,4.190864382
+protect-link0,5,no qualifying level,,,,,1,4.201718218,1,4.190864382
+protect-link0,10,no qualifying level,,,,,1,4.201718218,1,4.190864382
+protect-link0,20,no qualifying level,,,,,1,4.201718218,1,4.190864382
+protect-link1,1,met,0.25,0.25,0.25,0.25,1,14.430295,1,14.42774294
+protect-link1,5,met,0.5,0.5,0.5,0.75,1,14.430295,1,14.42774294
+protect-link1,10,met,0.75,1,1,1,1,14.430295,1,14.42774294
+protect-link1,20,no qualifying level,,,,,1,14.430295,1,14.42774294
+flat-link0,1,no qualifying level,,,,,0,-0,0,-0
+flat-link0,5,no qualifying level,,,,,0,-0,0,-0
+flat-link0,10,no qualifying level,,,,,0,-0,0,-0
+flat-link0,20,no qualifying level,,,,,0,-0,0,-0
+flat-link1,1,no qualifying level,,,,,0,-0,0,-0
+flat-link1,5,no qualifying level,,,,,0,-0,0,-0
+flat-link1,10,no qualifying level,,,,,0,-0,0,-0
+flat-link1,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-link0,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-link0,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-link0,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-link0,20,no qualifying level,,,,,0,-0,0,-0
+accelerate-link1,1,no qualifying level,,,,,0,-0,0,-0
+accelerate-link1,5,no qualifying level,,,,,0,-0,0,-0
+accelerate-link1,10,no qualifying level,,,,,0,-0,0,-0
+accelerate-link1,20,no qualifying level,,,,,0,-0,0,-0
+split,1,structural only,,,,,1,24.53590066,1,23.35662281
+split,5,structural only,,,,,1,24.53590066,1,23.35662281
+split,10,structural only,,,,,1,24.53590066,1,23.35662281
+split,20,structural only,,,,,1,24.53590066,1,23.35662281
+split_independent,1,structural only,,,,,1,23.49662268,1,23.31329084
+split_independent,5,structural only,,,,,1,23.49662268,1,23.31329084
+split_independent,10,structural only,,,,,1,23.49662268,1,23.31329084
+split_independent,20,structural only,,,,,1,23.49662268,1,23.31329084

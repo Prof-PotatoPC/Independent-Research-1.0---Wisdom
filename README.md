@@ -17,14 +17,17 @@ An independent computational dentistry study using public data. The periodontal 
 | 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
 | 9B. Test passive conditioning | No resolved motor advantage | [Report and figure](research/conditioning/v1.0.0/README.md) · [Protocol addendum](research/conditioning/v1.0.0/protocol.md) · [Handoff](research/task-9b-handoff.md) |
 | 9C. Challenge the explanation and size | No resolved added benefit in 128 reference pairs | [Report and figure](research/independent-checks/v1.0.0/README.md) · [Evidence](research/independent-checks/v1.0.0/evidence.md) · [Claims](research/independent-checks/v1.0.0/claims.md) · [Handoff](research/task-9c-handoff.md) |
+| 9D. Test temporary relief | Benefit depends on the biological rule and support loss | [Report and figure](research/relaxation/v1.0.0/README.md) · [Plan](research/relaxation/v1.0.0/plan.md) · [Handoff](research/task-9d-handoff.md) |
 
 **Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
 
-**Next steps** begin with the [Task 9C handoff](research/task-9c-handoff.md). [9D](research/3d-study-prompts.md#task-9d) asks how much relaxation would matter, [9E](research/3d-study-prompts.md#task-9e) tests what movement can achieve and [9F](research/3d-study-prompts.md#task-9f) compares the biological explanations before 3D playback and manuscript preparation.
+**Next steps** begin with the [Task 9D handoff](research/task-9d-handoff.md). [9E](research/3d-study-prompts.md#task-9e) tests how much relief tooth motion can achieve and [9F](research/3d-study-prompts.md#task-9f) compares the biological explanations before 3D playback and manuscript preparation.
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
 
 ## Latest findings
+
+[Task 9D](research/relaxation/v1.0.0/README.md) tested hypothetical temporary relief from identical starting states. With 2% peak starting strain and 16 h exposure, complete relief lowered the simulated later peak by 24.5% under assumed stretch protection and by 23.5% on fresh draws. Relief had negligible effect under strain independence and raised the peak under acceleration. Whether any tooth movement can deliver comparable relief remains open.
 
 In [Task 9C](research/independent-checks/v1.0.0/README.md) the simulated motor relaxed some attachments while tightening others. The small increase in cleavage left the same attachments connected in all 128 reference pairs. The effect at higher resting tension depended on how the model represented attachment failures. The [evidence update](research/independent-checks/v1.0.0/evidence.md) found experimental support for residual stretch in ligament specimens. The amount of tension a motor can relieve remains open.
 

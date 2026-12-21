@@ -1,10 +1,9 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md) and [9C · Independent checks](task-9c-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9D](#task-9d).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
+Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md), [9C · Independent checks](task-9c-handoff.md) and [9D · Temporary relaxation](task-9d-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9E](#task-9e).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
 
 | Order | Question to answer |
 |---|---|
-| [9D · Residual tension](#task-9d) | How much would relaxing the ligament during a soak change the later pull? |
 | [9E · Mechanical feasibility](#task-9e) | How much of that relaxation can tooth motion actually produce? |
 | [9F · Biological evidence](#task-9f) | Can independent data distinguish the competing explanations? |
 | [10 · 3D playback](#task-10) | Can a reviewer inspect matched cases and verify the values? |
@@ -128,11 +127,11 @@ Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-ha
 
 ### Task 9E
 
-**Test whether tooth motion can achieve the required relaxation.** Use the Task 9D handoff, [Task 4 mechanics](load-sharing/v1.0.0/README.md), [Task 5 anatomy](anatomy/v1.0.0/README.md), [Task 6 limits](intact/v1.0.0/calibration.md) and [9B controller](conditioning/v1.0.0/methods.md). Deliver a mechanical feasibility analysis, reproducible motion search, regional maps, matched pull results and a Task 9E handoff.
+**Test whether tooth motion can achieve the required relaxation.** Use the [Task 9D handoff](task-9d-handoff.md), [Task 4 mechanics](load-sharing/v1.0.0/README.md), [Task 5 anatomy](anatomy/v1.0.0/README.md), [Task 6 limits](intact/v1.0.0/calibration.md) and [9B controller](conditioning/v1.0.0/methods.md). Deliver a mechanical feasibility analysis, reproducible motion search, regional maps, matched pull results and a Task 9E handoff.
 
 > Start with opposing taut fibers. Derive which translations or rotations can shorten every loaded attachment at once. Distinguish a local small-motion result from a bound on a finite path. Check the derivation against a simple geometry where the answer is known. For FDI 31, use the actual attachment coordinates and orientations. Verify force and moment balance at rest. Recheck socket clearance, contact and nonpenetration throughout each path. The guided axial clearance check alone cannot certify lateral motion or rotation.
 >
-> Compare passive waiting, the 9B axial controller, multidirectional translation, rotation about specified centers and combined motion. Use the same starting states, exposure windows and relaxation measure as 9D. Predeclare credible bounds on displacement, angle, speed, force and torque. Minimize time-integrated tension on intact attachments. Prevent the search from counting disconnection or rupture as successful relief. Follow the same survivors across each correction. Report total tension, how much tissue relaxes, which regions tighten and the worst local strain. Exclude progressive extraction during the soak.
+> Compare passive waiting, the 9B axial controller, multidirectional translation, rotation about specified centers and combined motion. Use the same starting states, exposure windows and relaxation measure as 9D. Compare the 16 h reference with [50% and 75% relief benchmarks](3d-study-roadmap.md#after-task-9d) on common survivors using passive survival weights. Recheck rapid natural relaxation and stiffness-only weakening. Predeclare credible bounds on displacement, angle, speed, force and torque. Minimize time-integrated tension on intact attachments. Prevent the search from counting disconnection or rupture as successful relief. Follow the same survivors across each correction. Report total tension, how much tissue relaxes, which regions tighten and the worst local strain. Exclude progressive extraction during the soak.
 >
 > Compare the best path found using full knowledge of simulated states with a controller limited to measurable signals, realistic noise and delay. Test multiple starting points for the search, check numerical convergence and re-evaluate fixed policies on unused realizations. Carry viable paths through the 9B vehicle, enzyme and replay controls, common final pull and early-release rules. For timing claims include a differently timed equal-motion replay. Archive paths, constraints, sensor readings, work, losses and playback IDs. Write `research/task-9e-handoff.md` with reproduction commands and any gap to the 9D targets.
 
