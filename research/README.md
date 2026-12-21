@@ -20,13 +20,13 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 9D. Temporary relaxation | [Report and figure](relaxation/v1.0.0/README.md) | [Dated plan](relaxation/v1.0.0/plan.md) · [Targets](relaxation/v1.0.0/results/targets.csv) · [Handoff](task-9d-handoff.md) |
 | 9E. Mechanical feasibility | [Motion search and maps](motion/v1.0.0/README.md) | [Finite bounds](motion/v1.0.0/methods.md) · [Paired simulations](motion/v1.0.0/results/effects.csv) · [Handoff](task-9e-handoff.md) |
 | 9F. Biological evidence | [Model comparison](biology/v1.0.0/README.md) | [Evidence](biology/v1.0.0/results/evidence.csv) · [Claims](biology/v1.0.0/claims.md) · [Handoff](task-9f-handoff.md) |
+| 10. Synchronized playback | [Viewer](../docs/viewer/index.html) | [Versioned cases](playback/v1.0.0/cases.json) · [Checks](playback/v1.0.0/verification.md) · [Handoff](task-10-handoff.md) |
 
 ## Remaining work
 
-Start with the [Task 9F handoff](task-9f-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
+Start with the [Task 10 handoff](task-10-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
 
-1. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays archived spatial fields and distinguishes ideal relief from feasible motion.
-2. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
+[Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
 
 ## Background and prototype
 

@@ -1,0 +1,31 @@
+{
+  "browser": "156.0.8078.79",
+  "sha256": "21d1c3667af8c78c20215c9a308cf2a215bad9f0883506e8e510ca8e6aa7ecd7",
+  "bytes": 14773737,
+  "ready_ms": 1644,
+  "first_screenshot_ms": 1773,
+  "gl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "step_ms": [
+    16.6,
+    116.7,
+    16.6,
+    16.7,
+    16.7,
+    166.7,
+    16.7,
+    16.7,
+    16.7,
+    116.7,
+    16.6,
+    16.6,
+    16.6,
+    166.7,
+    16.6,
+    166.6,
+    16.7,
+    133.4,
+    16.6,
+    16.7
+  ],
+  "cases": 52
+}

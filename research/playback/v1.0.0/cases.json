@@ -1,0 +1,380 @@
+{
+  "version": "1.0.0",
+  "cases": {
+    "anatomy": {
+      "bytes": 652181,
+      "sha256_json": "19d6bb244c2dc9065c25603ad0fa616400bb7e6793ea7b49965e54e4491dcab3",
+      "ids": []
+    },
+    "ref96100": {
+      "bytes": 1617315,
+      "sha256_json": "d9d34d74878950ec3dc2c6464447ea27079d0de860db3906f9380c30c2930cc0",
+      "ids": [
+        "ref/base/96100/wait/B",
+        "ref/base/96100/joint/C",
+        "ref/base/96100/encoder/C",
+        "ref/base/96100/wait/A",
+        "ref/base/96100/wait/F",
+        "ref/base/96100/joint/D",
+        "ref/base/96100/joint/E",
+        "ref/base/96100/encoder/D",
+        "ref/base/96100/encoder/E",
+        "ref/base/96100/axial/C",
+        "ref/base/96100/shift/C",
+        "ref/base/96100/spin/C",
+        "ref/base/96100/pivot/C",
+        "ref/base/96100/reverse/C"
+      ]
+    },
+    "access96100": {
+      "bytes": 932737,
+      "sha256_json": "a419e8e725fb287dd8d58c24c38354f4effb82f25fd26458748c245f75fcb551",
+      "ids": [
+        "access/base/96100/wait/B",
+        "access/base/96100/joint/C",
+        "access/base/96100/encoder/C",
+        "access/base/96100/wait/A",
+        "access/base/96100/wait/F",
+        "access/base/96100/joint/D",
+        "access/base/96100/joint/E",
+        "access/base/96100/encoder/D",
+        "access/base/96100/encoder/E"
+      ]
+    },
+    "fast96100": {
+      "bytes": 419673,
+      "sha256_json": "9d462c8c94d9cbe9b3f345165c6103bfcc6abf8ac714ee7faa4a79383e06d1c0",
+      "ids": [
+        "fast/base/96100/wait/B",
+        "fast/base/96100/joint/C",
+        "fast/base/96100/encoder/C"
+      ]
+    },
+    "soft96100": {
+      "bytes": 538560,
+      "sha256_json": "1ac02011d3b4aa33a71bbfc453e4a6a13f4b3888c984a6eebd4b736ec57acdd9",
+      "ids": [
+        "soft/base/96100/wait/B",
+        "soft/base/96100/joint/C",
+        "soft/base/96100/encoder/C"
+      ]
+    },
+    "flat96100": {
+      "bytes": 328271,
+      "sha256_json": "21016e29644cf9d23844994b04d5d7931c2c0197e38fddcdf28e2040dc56f17d",
+      "ids": [
+        "flat/base/96100/wait/B",
+        "flat/base/96100/joint/C",
+        "flat/base/96100/encoder/C"
+      ]
+    },
+    "accel96100": {
+      "bytes": 515540,
+      "sha256_json": "b34e9c8cf64e48c22921964bb62b5a60927c76ee6721427de1e1f1d769947b85",
+      "ids": [
+        "accel/base/96100/wait/B",
+        "accel/base/96100/joint/C",
+        "accel/base/96100/encoder/C"
+      ]
+    },
+    "ref96113": {
+      "bytes": 377796,
+      "sha256_json": "ead5d007836f04980e4e330f1ea00ecceb8f54f026b79121c963b1b38cce29eb",
+      "ids": [
+        "ref/base/96113/wait/B",
+        "ref/base/96113/joint/C"
+      ]
+    },
+    "ref96200": {
+      "bytes": 1586949,
+      "sha256_json": "01f5e6183afb03c17d0f1fbf8319ca43b0ff88c4119c070369d9b6f7d777d3d6",
+      "ids": [
+        "ref/base/96200/wait/B",
+        "ref/base/96200/joint/C",
+        "ref/base/96200/encoder/C",
+        "ref/base/96200/wait/A",
+        "ref/base/96200/wait/F",
+        "ref/base/96200/joint/D",
+        "ref/base/96200/joint/E",
+        "ref/base/96200/encoder/D",
+        "ref/base/96200/encoder/E",
+        "ref/base/96200/axial/C",
+        "ref/base/96200/shift/C",
+        "ref/base/96200/spin/C",
+        "ref/base/96200/pivot/C",
+        "ref/base/96200/reverse/C"
+      ]
+    },
+    "access96200": {
+      "bytes": 915457,
+      "sha256_json": "345819ae86035e64daee72127020324320bce5cf1125a89b3bd2b1a0af3d1ffc",
+      "ids": [
+        "access/base/96200/wait/B",
+        "access/base/96200/joint/C",
+        "access/base/96200/encoder/C",
+        "access/base/96200/wait/A",
+        "access/base/96200/wait/F",
+        "access/base/96200/joint/D",
+        "access/base/96200/joint/E",
+        "access/base/96200/encoder/D",
+        "access/base/96200/encoder/E"
+      ]
+    },
+    "ref96217": {
+      "bytes": 383723,
+      "sha256_json": "c0da2dd690425d8e5fad20cb45e7ebb7eba32c96658d8ac2b5ab4e47424b760f",
+      "ids": [
+        "ref/base/96217/wait/B",
+        "ref/base/96217/joint/C"
+      ]
+    },
+    "guide93000": {
+      "bytes": 307161,
+      "sha256_json": "7d5b29ccd1b9d7eb4c865013677eda6633558315a2cf4d17afba561c38916648",
+      "ids": [
+        "primary/93000/guide/B",
+        "primary/93000/guide/C"
+      ]
+    },
+    "guide94000": {
+      "bytes": 310117,
+      "sha256_json": "e186ce5801bd2403130c36a0b81a4c3ee0ce6a96d1225c23a3beba5d363e4b58",
+      "ids": [
+        "base/94000/guide/B",
+        "base/94000/guide/C"
+      ]
+    },
+    "guide94089": {
+      "bytes": 309571,
+      "sha256_json": "faee4a697a0345ecbc2102edbac786b25eaeca8b12471ab086bafd71d6cf8f48",
+      "ids": [
+        "base/94089/guide/B",
+        "base/94089/guide/C"
+      ]
+    },
+    "guide94002": {
+      "bytes": 264341,
+      "sha256_json": "0a00e007db512472587c389372d984d04832036b4d205f302d7bc07698a1d7cf",
+      "ids": [
+        "mixed/94002/guide/B",
+        "mixed/94002/guide/C"
+      ]
+    },
+    "idealprotect": {
+      "bytes": 66514,
+      "sha256_json": "c6e2d2baabf91b41421255f1bf1722a7fbb325e7348ef58f6778cbfd97ca4012",
+      "ids": [
+        "protect-20-16/base/95000/enzyme/0",
+        "protect-20-16/base/95000/enzyme/0.5",
+        "protect-20-16/base/95000/enzyme/0.75",
+        "protect-20-16/base/95000/enzyme/1"
+      ]
+    },
+    "idealflat": {
+      "bytes": 60068,
+      "sha256_json": "06c4bc2f8aabfe6d0d1fb8039f802e76cc841e7eeb8b510f381ee87e36d40f89",
+      "ids": [
+        "flat-20-16/base/95000/enzyme/0",
+        "flat-20-16/base/95000/enzyme/0.5",
+        "flat-20-16/base/95000/enzyme/0.75",
+        "flat-20-16/base/95000/enzyme/1"
+      ]
+    },
+    "idealaccelerate": {
+      "bytes": 66733,
+      "sha256_json": "bf9bdf55ff5e9e81e56c468b1120dc6886dcb4966ef43d41b1118f74c8143c60",
+      "ids": [
+        "accelerate-20-16/base/95000/enzyme/0",
+        "accelerate-20-16/base/95000/enzyme/0.5",
+        "accelerate-20-16/base/95000/enzyme/0.75",
+        "accelerate-20-16/base/95000/enzyme/1"
+      ]
+    },
+    "idealaccess": {
+      "bytes": 70739,
+      "sha256_json": "4475e0bea5f50bc065ca3510414ca80fafcffe18d5fd4ec9aee50761bc9f4f45",
+      "ids": [
+        "access-20-16/base/95000/enzyme/0",
+        "access-20-16/base/95000/enzyme/0.5",
+        "access-20-16/base/95000/enzyme/0.75",
+        "access-20-16/base/95000/enzyme/1"
+      ]
+    },
+    "start": {
+      "bytes": 275,
+      "sha256_json": "0622e8f11c64406fd5319a4ad3f565a63d1ba8047c4ab96b29b563cb4cf6361e",
+      "ids": []
+    },
+    "laws": {
+      "bytes": 771,
+      "sha256_json": "d8c1542d9e8a5ecc475a90f1d8f0f67326aea61e66377800c3c5b31356ea3973",
+      "ids": []
+    },
+    "fixed": {
+      "bytes": 1565,
+      "sha256_json": "f65f6ca8c4196d870748923834b0b8091ec941ebc0dd05ced700467d826af096",
+      "ids": [
+        "fixed/flat/matched/0.04",
+        "fixed/protect/matched/0.04",
+        "fixed/accelerate/matched/0.04"
+      ]
+    },
+    "camp4_9p4": {
+      "bytes": 1969,
+      "sha256_json": "922c17986a45ccf1a34c74631a256ea0fb7b9435df80df6f2f02bfc53ccf8af6",
+      "ids": []
+    },
+    "adhi2b_15": {
+      "bytes": 1155,
+      "sha256_json": "15cd91f8492089d2d81228ef0ff124cf7f297ad21590c23898a0c94ac0e4fd22",
+      "ids": []
+    },
+    "motor": {
+      "bytes": 66032,
+      "sha256_json": "9fcfbd658359e346df6915aa5359ad7b96c2bac2cb383264170d56257bd9dfc9",
+      "ids": [
+        "protect/31000/continue",
+        "protect/31000/retreat",
+        "protect/31000/pause",
+        "protect/31000/replay"
+      ]
+    },
+    "brief90": {
+      "bytes": 17545,
+      "sha256_json": "1dc5f961df85f1bfebdb962dbc6b41ad68b87dfdf5e459e3bbfbedddad0372b7",
+      "ids": [
+        "base/94000/90/advance",
+        "base/94000/90/retreat",
+        "base/94000/90/replay"
+      ]
+    },
+    "brief91": {
+      "bytes": 14876,
+      "sha256_json": "90d43a5e535e20277d181a7704538de59c2eac89b9d7bfc4066761b2b2e6b9c8",
+      "ids": [
+        "base/94000/91/advance",
+        "base/94000/91/retreat",
+        "base/94000/91/replay"
+      ]
+    },
+    "brief92": {
+      "bytes": 17532,
+      "sha256_json": "c3cadbff78abbeb75878925f779bff95de65dd109ac8fc0f0d7bd4096fb971b7",
+      "ids": [
+        "base/94000/92/advance",
+        "base/94000/92/retreat",
+        "base/94000/92/replay"
+      ]
+    },
+    "rivals0": {
+      "bytes": 17168,
+      "sha256_json": "404a46486c57c27b0be655023edec073e3df9ab4d1bda9dfb88a839ddc7fb6d3",
+      "ids": [
+        "short/94000/protection/0",
+        "short/94000/access/0",
+        "short/94000/flat/0",
+        "short/94000/damage_only/0"
+      ]
+    },
+    "rivals1": {
+      "bytes": 17101,
+      "sha256_json": "09149cb464362c69a481aadbe9185f7a081cb8291d4f1c7cd439d1fb39fdd097",
+      "ids": [
+        "short/94000/protection/1",
+        "short/94000/access/1",
+        "short/94000/flat/1",
+        "short/94000/damage_only/1"
+      ]
+    },
+    "surface": {
+      "bytes": 221654,
+      "sha256_json": "83a43f9f439e66ad983f032d8f99019320c4194688605e9bf1fd7f13a05e49be",
+      "ids": []
+    },
+    "hold": {
+      "bytes": 151352,
+      "sha256_json": "937733d8972929920b5207c6a3d6d328edf82b6fd5fd6cd361a33f648fd7c0f8",
+      "ids": [
+        "protect/intermediate/matched/hold"
+      ]
+    },
+    "spatial": {
+      "bytes": 357072,
+      "sha256_json": "e8abefc6345f8dfbacf240b2c0e5feb630c261e86b6af02524aea5b56ec6d0b5",
+      "ids": [
+        "intermediate/92002/protect/0",
+        "intermediate/92002/protect/1"
+      ]
+    },
+    "signs": {
+      "bytes": 410,
+      "sha256_json": "f9e7064daf008b302c1816cb04eec9ec671896be3fe9464e40db33d7b1512d42",
+      "ids": []
+    }
+  },
+  "inputs": {
+    "anatomy/v1.0.0/meshes/intermediate.vtu": "1346a901e37d4431a6dc83f317c7128c0658fed1845f96e74d03f463f2421323",
+    "motion/v1.0.0/results/sites.csv.gz": "b4d3c79036b0bef139512cf0fec95a7bae5e588eb1fa614486731d46c83bd680",
+    "motion/v1.0.0/results/runs_main.csv": "430d1c4fd5c4d801e7abfbdc8998326e0902daca34a298dcb4dfe48228520285",
+    "motion/v1.0.0/results/pairs_main.csv": "0d80a98dee62e3e55344eb1e612165f91624bb86fbfcf96037eaa29ebb5ba933",
+    "motion/v1.0.0/results/motions_main.csv.gz": "bac4a5c5d1a12a551ad77d27e66922e07c6b4c4e0083a8c21eb49cdc010ee3cf",
+    "motion/v1.0.0/results/pulls_main.csv.gz": "1f4e5edeb2e937d8b443521439edb02aa4cbb2018df29531997ec2df5cd1a9d1",
+    "motion/v1.0.0/results/readings_main.csv.gz": "cbc7214f79bdc7bd6198734824bd10a0450c13b534f9049e7cf2f2cad6f8e631",
+    "motion/v1.0.0/results/example_paths.csv.gz": "dbad51960ffd997c29eda9d5d4f115e239b3f33d65a6c27abddca0bef1975cd0",
+    "motion/v1.0.0/results/example_pulls.csv.gz": "e60911f9a9db0fb88ee7462ac58a7d51459d1566fd67eea4c387f0ab4cb664b3",
+    "motion/v1.0.0/results/effects.csv": "1e9ca6cc60e25ec4d170b602415ea2349307864740f43db0624118c08b985f19",
+    "motion/v1.0.0/results/runs_check.csv": "dd4cf628f064188b03ea19926a51e4b1186fb9fbf734ba407b8a3228363a86f7",
+    "motion/v1.0.0/results/pairs_check.csv": "f9de71c8382a92ab27c7b93017dcc1ce9c567422655d72300f85b797c020a852",
+    "motion/v1.0.0/results/motions_check.csv.gz": "67ce1489eca57bf2d614e0c8ba0951fcb649e9248dd516008c50b091095e89b4",
+    "motion/v1.0.0/results/pulls_check.csv.gz": "1aaa25a7976a69067c6d24e5c8bd757163e39c30207fa6ed6eada363905798ff",
+    "motion/v1.0.0/results/readings_check.csv.gz": "e748dd84ec721dd32e702aa7a353821db04908b9ebd8e3b8f90e63d1af061aa6",
+    "conditioning/v1.0.0/results/runs.csv": "6909bde7f35ca6f7636c2a4381ed76f9aa0034b849bb68867d6336bfd5c29e0f",
+    "independent-checks/v1.0.0/results/soak.csv": "ae40e64964ad94a0a0953b6be6c124809f4a820af4445150b13e265f95b31675",
+    "relaxation/v1.0.0/results/events_main.csv.gz": "b7fd99f731c73ad9c843dde9407b3f33f76e6de63535fd17b801e4fc8bf84244",
+    "relaxation/v1.0.0/results/pulls_main.csv.gz": "b98827161ffb4c7277fada06e4d81e39c5fb90187817cb2a9d13514b922eca1d",
+    "relaxation/v1.0.0/results/runs_main.csv.gz": "df6d1d2bc4d3fd3caa0a01fd7040b7b147e08dc49c53a35fc553e539053ecc58",
+    "relaxation/v1.0.0/results/curves.csv": "98f20700262d33e4c6da5ebb60cb0dc561166994a6d602845392de7db93524f9",
+    "relaxation/v1.0.0/results/starts.csv": "7ceaeca1cf3e25a08d398457f892c578977faf5013f94e7a9b94156d6809c0fe",
+    "biology/v1.0.0/results/history_checks.csv": "8ac1bb827151731f1c4b24a46bfb8114e5ae310dcbbbbd37986b540bbd3a84e2",
+    "biology/v1.0.0/results/predictions.csv": "a93a79b942fb8df4b4839dc6f4b059ff941d2afb4ab4868c81543357c389cbf8",
+    "coupling/v1.0.0/results/fixed.csv": "407732369ce67569ba4be28811de74b83530878426be57a9a106182a1bf78cfe",
+    "cleavage-rules/v1.0.0/results/molecular-predictions.csv": "11136b6ff99253de48447b9e58228df9519ab04cf9b8e9cb11f995c907c78aed",
+    "cleavage-rules/v1.0.0/results/molecular-background.csv": "dd35d7bb0a6bb4752c3434e73575d6c7dd46c1521a83843a9bccfae5f26867ca",
+    "motor/v1.0.0/results/aligned.csv.gz": "a2fe138ad1a2a385a4ba91237b4e971d30a0a00ca14bd7e8562b15180be59f19",
+    "motor/v1.0.0/results/extractions.csv": "6ecb9eb2fb12cc9c4f09416886d2e9dfe54368edbc7eb69425b45ef60a26432f",
+    "motor/v1.0.0/results/detections.csv.gz": "e95689e9c1b7a7721865c5c6b0cd3df1ddac68b7901a916a31273766fef5c33c",
+    "motor/v1.0.0/results/losses.csv.gz": "b06770bf98c75d586e415865da0ef2fd0c1c1f21313bc566bbead6103056429b",
+    "independent-checks/v1.0.0/results/guided.csv": "d55d95b6c6ca1690f65a1195e10ace69d0141a34fa770b9d230c070653c786eb",
+    "sign-map/v1.0.0/results/cases.csv": "9f3038f75a82eb532e48d204d243aef0a11b35dab29dcaf65f48152a63828869",
+    "independent-checks/v1.0.0/results/traces.csv": "f39e49bf51d22aed7896a60355a60bba8d46fa8cb03d3d1f7650ed8e3bcfb90f",
+    "coupling/v1.0.0/results/protect.vtu": "1cdcb236b6b44996996511215b9fcabc07b0077e7e3fbb29b230ec544c30e0a4",
+    "coupling/v1.0.0/results/regional.csv": "a6c4db8d21ec84168b73883c5707a7cc17a2507154f70e76b3d41809b172e1ee",
+    "sign-map/v1.0.0/results/spatial_history.csv": "07b6a98e48fda3a4cda2afa8f8095e6f2e285d216470f212da6f2564514ae74d",
+    "sign-map/v1.0.0/results/spatial.csv": "263acf5861ccec49dd3251a02ad6c2816e3fe1af5bc6ccf47773f3ab6bfe590a",
+    "sign-map/v1.0.0/results/effects.csv": "d0327d1ae714bcacbad7a6afdeaff5168d32db830f762330cf443ce98791b398"
+  },
+  "max_errors": {
+    "tick s": 0,
+    "9E cut": 4.951594689828198e-13,
+    "9E area": 4.867217739956686e-13,
+    "9E dose_h": 3.774758283725532e-12,
+    "9E peak_N": 4.809663778360118e-11,
+    "9E gap_mm": 4.9644316435504265e-14,
+    "9E motion all columns": 5.241806988465214e-12,
+    "9E pull all columns": 4.997127689421177e-08,
+    "shutoff activity h": 3.774758283725532e-12,
+    "final peak N": 1.7763568394002505e-15,
+    "9E paired N": 6.980037381421056e-11,
+    "9BC action_s": 0,
+    "9BC area": 0,
+    "9BC release_s": 0,
+    "9BC cleavage": 5.551115123125783e-17,
+    "9BC duration_s": 0,
+    "9BC truth_s": 0,
+    "9BC samples": 0,
+    "guided peak N": 3.552713678800501e-15,
+    "guided terminal cut": 6.245004513516506e-17,
+    "FE history": 2.220446049250313e-16,
+    "FE hybrid peaks": 7.105427357601002e-15
+  }
+}

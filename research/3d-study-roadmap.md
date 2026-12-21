@@ -10,7 +10,7 @@
 
 For a first hypothesis, test whether **moderate, sustained stretch protects an intact collagen fibril**. Give the tension-independent hypothesis equal scrutiny. A tooth ligament contains fibers at different stretches and orientations, and a motor retreat changes the loading history. Experiments on other tissues suggest the direction could change with loading regime. This makes the 3D spatial prediction scientifically interesting even if the dental cleavage law remains unresolved.
 
-**How to use this plan.** Tasks 1–9, [9B](task-9b-handoff.md), [9C](task-9c-handoff.md), [9D](task-9d-handoff.md), [9E](task-9e-handoff.md) and [9F](task-9f-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9), [new questions](#after-task-9b), [mechanical limits](#after-task-9e) and [biological limits](#after-task-9f) before Task 10. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
+**How to use this plan.** Tasks 1–9, [9B](task-9b-handoff.md), [9C](task-9c-handoff.md), [9D](task-9d-handoff.md), [9E](task-9e-handoff.md), [9F](task-9f-handoff.md) and [10](task-10-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9), [new questions](#after-task-9b), [mechanical limits](#after-task-9e), [biological limits](#after-task-9f) and [playback limits](task-10-handoff.md) before Task 11. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
 
 In this plan, **strain** is fractional change in length, **tension** is pulling force, and **cleavage** is an enzyme cutting collagen. The target ligament is the thin tissue connecting a tooth root to the socket wall.
 
@@ -75,7 +75,7 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [9D](3d-study-prompts.md#task-9d) | Estimate how much relaxation would matter | [Results](relaxation/v1.0.0/README.md) · [Targets](relaxation/v1.0.0/results/targets.csv) · [Handoff](task-9d-handoff.md) |
 | [9E](3d-study-prompts.md#task-9e) | Test what motion can achieve | [Motion search and maps](motion/v1.0.0/README.md) · [Mechanical bounds](motion/v1.0.0/methods.md) · [Handoff](task-9e-handoff.md) |
 | [9F](3d-study-prompts.md#task-9f) | Weigh competing biological explanations | [Assays](biology/v1.0.0/assays.md) · [Claims](biology/v1.0.0/claims.md) · [Handoff](task-9f-handoff.md) |
-| [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | Matched views of starting states, ideal relief and feasible motions with synchronized plots, probes and archive checks. |
+| [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | [Viewer](../docs/viewer/index.html) · [Verification](playback/v1.0.0/verification.md) · [Handoff](task-10-handoff.md) |
 | [11](3d-study-prompts.md#task-11) | Prepare the paper and release | Manuscript, evidence and code provenance, failures, and a tested reproduction package. |
 
 ## After Task 9
@@ -121,4 +121,4 @@ Keep the [mechanical feasibility](3d-study-prompts.md#task-9e) and [biological e
 
 ## After Task 9F
 
-The [comparison](biology/v1.0.0/README.md) found no independent native PDL strain-law test in the reviewed corpus. The protective and access-only models produced identical observed simulation histories for cuts and forces at different local activities. [Task 10](3d-study-prompts.md#task-10) should expose this ambiguity and show a counterexample to a guaranteed peak reduction. Use the [case IDs](task-9f-handoff.md#cases-to-carry-forward) and [claim limits](biology/v1.0.0/claims.md) for playback and writing.
+The [comparison](biology/v1.0.0/README.md) found no independent native PDL strain-law test in the reviewed corpus. The protective and access-only models produced identical observed simulation histories for cuts and forces at different local activities. [Task 10](task-10-handoff.md) displays this ambiguity and shows a counterexample to a guaranteed peak reduction. Use the [case IDs](task-9f-handoff.md#cases-to-carry-forward) and [claim limits](biology/v1.0.0/claims.md) for playback and writing.

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>PDL Atlas · Ligament mechanics</title>
+<style>@style</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="35" height="38" viewBox="0 0 36 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 5C10 1 3 4 4 13c1 5 4 8 5 15 1 7 4 10 6 6 1-3 0-11 3-11s2 8 3 11c2 4 5 1 6-6 1-7 4-10 5-15C33 4 26 1 18 5Z"/><path d="M9 11q9 5 18 0M10 16q8 4 16 0"/></svg>PDL Atlas</div>
+ <div class="choice"><i data-i="layers"></i><select id="cases" aria-label="Reference case"></select></div>
+ <div class="grow"></div>
+ <button id="help"><i data-i="book"></i> <span>Evidence &amp; keys</span></button>
+ <button id="export"><i data-i="download"></i> <span>Export CSV</span></button>
+</header>
+<main>
+<div class="meta"><div><h1 id="title">Ligament mechanics</h1><div id="subtitle">Reading offline records…</div></div><div id="stage"></div></div>
+<section id="workspace">
+<div class="tools" id="tools">
+ <label><i data-i="palette"></i><select id="field" aria-label="Color field"></select></label>
+ <div id="scale"></div><div class="grow"></div>
+ <button id="fibers" aria-pressed="true"><i data-i="lines"></i>Fibers</button>
+ <button id="bone" aria-pressed="true"><i data-i="box"></i>Cutaway</button>
+ <label title="Clip anatomy perpendicular to the local Y axis">Section <input type="range" id="section" min="-3.6" max="3.5" value="-3.6" step=".05"></label>
+ <button id="reset" title="Reset shared camera (R)" aria-label="Reset shared camera"><i data-i="reset"></i></button>
+</div>
+<div id="volume"><div id="grid"></div><canvas id="canvas" aria-label="Linked 3D views. Drag to rotate, scroll to zoom and click a triangle to probe."></canvas><div id="panes"></div></div>
+<div id="stamp"></div>
+<div id="transport">
+ <button id="prev" title="Previous record (←)" aria-label="Previous record"><i data-i="prev"></i></button><button id="play" title="Play or pause (space)" aria-label="Play or pause"><i data-i="play"></i></button><button id="next" title="Next record (→)" aria-label="Next record"><i data-i="next"></i></button>
+ <select id="speed" aria-label="Playback rate"></select>
+ <div id="time"></div>
+ <div class="track"><input id="scrub" type="range" value="0" min="0" step="1" aria-label="Synchronized record"><div id="marks"></div></div>
+ <select id="jump" aria-label="Go to event"></select>
+</div>
+</section>
+<section id="details">
+ <div class="graph"><h3><i data-i="activity"></i>Force over time <small>N</small></h3><canvas id="timeplot"></canvas></div>
+ <div class="graph"><h3><i data-i="chart"></i>Force vs. displacement <small>N</small></h3><canvas id="zplot"></canvas></div>
+ <div id="probe"></div>
+</section>
+<section id="records"></section>
+<p id="note"></p>
+<footer>PDL Atlas &nbsp; / &nbsp; 1.0.0 &nbsp; · &nbsp; Computational study &nbsp; · &nbsp; FDI 31 anatomy adapted from <a href="https://doi.org/10.17632/97c3pf8h2h.1">Díaz, Ferro Sanchez &amp; Campo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</main>
+<dialog id="info"><button id="close">Close ✕</button><h2>Reading the evidence</h2>
+<p><b>Simulation</b> &nbsp; All force histories here are calculations. Only the bead plots contain digitized observations. M = reported or measured, D = digitized, E = transferred, A = assumed.</p>
+<p><b>M → A</b> &nbsp; <a href="https://doi.org/10.17632/97c3pf8h2h.1">FDI 31</a> is one adapted incisor. Millimetre scale, ligament geometry, directions and residual strain are assumptions. The origin and default rotation center are (0, 0, 0) mm in Task 5 coordinates. +Z points toward the crown. Pivot holds use (0, 0, −5) mm. Gap is a continuous lower bound through return only.</p>
+<p><b>E</b> &nbsp; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6251174/#Tab2">Human stiffness</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11745890/#T1">swine memory</a> transfer across preparations. Task 6 rate and creep checks failed. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9225053/#jfb-13-00076-f004">16 h pig comparison</a> measured an enzyme endpoint without controlled strain.</p>
+<p><b>9F</b> &nbsp; No reviewed study establishes the strain response of native PDL to external parent ColG. Protection and restricted access can reproduce identical cuts and forces. Measure early cleavage per local active enzyme at known strain to separate them. Cell-driven remodeling is a different process.</p>
+<p><b>Uncertainty</b> &nbsp; Paired intervals describe simulated seed sampling on one anatomy. Individual paths have no empirical error bands. The joint policy missed the 5% peak criterion and the reserved numerical direction check. In 20 of 64 reference pairs the peak rose despite more cuts and less tension. No clinical efficacy inference follows.</p>
+<h2>Playback controls</h2><p>Drag to orbit all arms. Scroll to zoom. Click the colored surface to probe. Use R to reset, space to play, ← → for one shared record, Home / End for stage limits, [ ] to change probe, and P for the pull. Use the event menu to inspect both sides of jumps. Playback samples the most recent record. Chart lines only connect observations. All geometry uses 1× scale.</p>
+<p>Export CSV includes all stages in the selected comparison and values at the selected probe. Blank cells mean unavailable.</p>
+<details><summary>Third-party licenses</summary><pre>@licenses</pre></details>
+</dialog>
+<script id="archive" type="application/json">@data</script><script>@code</script></body></html>
