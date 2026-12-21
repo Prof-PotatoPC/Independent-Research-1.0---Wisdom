@@ -1,10 +1,9 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md), [9C · Independent checks](task-9c-handoff.md), [9D · Temporary relaxation](task-9d-handoff.md) and [9E · Mechanical feasibility](task-9e-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9F](#task-9f).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
+Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md), [9C · Independent checks](task-9c-handoff.md), [9D · Temporary relaxation](task-9d-handoff.md), [9E · Mechanical feasibility](task-9e-handoff.md) and [9F · Biological evidence](task-9f-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 10](#task-10).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
 
 | Order | Question to answer |
 |---|---|
-| [9F · Biological evidence](#task-9f) | Can independent data distinguish the competing explanations? |
 | [10 · 3D playback](#task-10) | Can a reviewer inspect matched cases and verify the values? |
 | [11 · Paper and release](#task-11) | What can we conclude and reproduce? |
 
@@ -152,7 +151,7 @@ Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-ha
 
 ### Task 10
 
-**Build a synchronized 3D viewer of the verified records.** Use Tasks 5–9F, the [Task 9 playback notes](task-9-handoff.md#implications-for-task-10) and the representative cases from the Task 9F handoff. Deliver a browser viewer, versioned reference cases, a playback verification report and a Task 10 handoff.
+**Build a synchronized 3D viewer of the verified records.** Use Tasks 5–9F, the [Task 9 playback notes](task-9-handoff.md#implications-for-task-10) and the [representative cases from the Task 9F handoff](task-9f-handoff.md#cases-to-carry-forward). Deliver a browser viewer, versioned reference cases, a playback verification report and a Task 10 handoff.
 
 > Inventory the archived fields and export missing fields from reproducible offline runs where feasible. Keep the fixed-strain assay, guided advance, passive soak and final pull identifiable by case, seed, arm, stage and physical clock. Show separate labels for 3D finite elements, reduced attachment models, measured traces and interpolation. Where only regional values exist, display regional summaries. Never join unrelated runs or invent fracture frames.
 >
@@ -160,17 +159,21 @@ Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-ha
 >
 > Follow the [9E archive guide](motion/v1.0.0/data.md#how-to-read-the-archive). Start with ref/base/96100 and show passive B, joint C and encoder C at the same clock. Compare the fast case separately. Keep the ideal 9B jumps separate from the sampled controller. Show the coordinate origin, rotation center, lag, signed tightening and surviving mask. Verify a held pose, a correction and the separate reduced pull. Use site values only where available. Label the clearance lower bound and any interpolation explicitly.
 >
+> Use the [9F equality checks](biology/v1.0.0/results/history_checks.csv) to demonstrate the protective and access-only tie. In ref/base/96100 and access/base/96100 use the same policy, seed and recorded clock. Distinguish local activity, cuts, connected support and the subsequent peak. Label the time of each actual activity readout. Do not animate a continuous local history from endpoint summaries. Include the outcome-selected 96217 counterexample. Use the nonmonotone curve only as an assumed response where no matched pull exists.
+>
 > Compare matched arms with a shared camera, anatomical cutaway, section plane and probe. Show fiber direction, strain, local exposure, cleavage and mechanical loss where available. Synchronize force–time and force–displacement plots with sensor calls, true simulated losses, unloading, enzyme shutoff, recovery and release or censoring. Distinguish assumed laws, uncertainty bands and units. Use common color limits, label exaggerated motion and show missing fields explicitly. Provide real-time and accelerated playback, frame stepping, keyboard navigation and CSV export. Measure laptop performance and loading cost. Document archive paths, units and verification tolerances in `research/task-10-handoff.md`.
 
 **Review check.** Reproduce an event and a no-action case from the archive. Verify that an ideal relaxation target cannot be mistaken for an achieved motor trajectory. Check timestamps, probe values, both sides of a jump, the peak and the paired difference against source data within stated tolerances. A reviewer can distinguish a 3D conditioning field from a reduced pull estimate.
 
 ### Task 11
 
-**Write the computational paper and assemble a reproducible release.** Use the original protocol, Task 9B addendum, Task 9C evidence audit, Task 9D and 9E comparisons, Task 9F claim register and Task 10 handoff. Deliver a manuscript, figures, limitations, data and code manifest, archived example and final handoff.
+**Write the computational paper and assemble a reproducible release.** Use the original protocol, Task 9B addendum, Task 9C evidence audit, Task 9D and 9E comparisons, [Task 9F claim register](biology/v1.0.0/claims.md) and Task 10 handoff. Deliver a manuscript, figures, limitations, data and code manifest, archived example and final handoff.
 
 > Organize the paper around whether stretch affects cleavage, whether unloading during conditioning adds to passive enzyme exposure, and whether timing adds to equal motion. Distinguish the original questions from later exploratory analyses. For every principal claim identify the comparator, units, sample or virtual ensemble, source, uncertainty, validation status and analysis that could overturn it. Include discordant studies, failed rate and creep checks, null controls, early releases, sensitivity to model choice and the limits of a single guided incisor. Explain which results apply to the measured tissues and which are conditional predictions. Address clinical relevance only where supported.
 >
 > Report the effect of starting tension separately from relief imposed after a common start. Compare ideal relief, mechanically attainable relief and passive waiting. Explain which differences persist with vehicle and which depend on the assumed biological law. Identify the exploratory comparison that motivated 9D–9F. Keep independent validation and simulation reproducibility separate. State the domain of the [finite-motion bound](motion/v1.0.0/methods.md) and report the best searched path separately. Include the fixture reactions, assumed controller precision, the coordinate limits, and the change from site-resolved conditioning to a reduced axial pull. Report the 50% and 75% ideal relief benchmarks separately from the 5% peak criterion. Show paired sampling intervals alongside time and mesh changes for both held-out batches.
+>
+> Audit the [9F claim IDs](biology/v1.0.0/claims.md) against the [evidence table](biology/v1.0.0/results/evidence.csv). Separate assay rankings from the unresolved native PDL law. Report the protective/access tie, donor and swine-series overlap, the unresolved pig denominator and the opposite-direction pairs. Use the full reference batches for the motion claim. Identify matched subsets, outcome-selected examples and exploratory comparisons. Explain why force alone cannot identify intrinsic cleavage and which measurement could separate it from access.
 >
 > Trace each figure and headline number to data, code and a revision. Include reuse terms, geometry and mesh identifiers, parameter provenance, seeds, dependency versions, checksums, hardware and runtime. Provide a small offline reproduction and full run instructions. Test the small run in a clean environment and record the commands and results in `research/task-11-handoff.md`. State which missing measurement would reduce uncertainty most. Keep new formulations and clinical recommendations outside the study.
 

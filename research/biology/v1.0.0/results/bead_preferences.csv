@@ -1,0 +1,7 @@
+assay,setting,metric,model,observation,error
+adhikari,primary,rmse_fraction,constant,mixture,0.0299697225338
+adhikari,primary,scaled_rmse,constant,mixture,1.38362291082
+adhikari,primary,mae_fraction,constant,mixture,0.0188910680045
+camp,primary,rmse_fraction,constant,mixture,0.0540690278075
+camp,primary,scaled_rmse,saturation_fc_0p25,mixture,4.62041157669
+camp,primary,mae_fraction,saturation_fc_0p25,single,0.0370082243645

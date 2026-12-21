@@ -1,0 +1,15 @@
+task,batch,table,rows_each,columns,max_abs_change,max_activity_gap_h
+9D,main,runs,320,peak_N / cut / area / lost / whole_N / net_mJ,0,1.81931427412
+9D,main,events,3123,s / stage / third / force_N / tension_N / strain / cut / area / stiffness,0,2.33415929393
+9D,main,pulls,1042,s / stage / force_N / loss_id / z_mm,0,
+9E,main,runs,24,cut / area / lost / peak_N / whole_N / integral_Nh,0,1.8088134166
+9E,main,motions,576,tick_s / tx / ty / tz / rx / ry / rz / cut / area / pre_N / post_N / pre_Fx / pre_Fy / pre_Fz / pre_Mx / pre_My / pre_Mz / post_Fx / post_Fy / post_Fz / post_Mx / post_My / post_Mz / end_Fx / end_Fy / end_Fz / end_Mx / end_My / end_Mz,0,
+9E,main,patches,768,patch / fixed_Nh / cut / live / death_s,0,4.29007278769
+9E,main,pulls,699,second / stage / force_N / loss_id / z_mm,0,
+9D,check,runs,320,peak_N / cut / area / lost / whole_N / net_mJ,0,1.80156656408
+9D,check,events,3108,s / stage / third / force_N / tension_N / strain / cut / area / stiffness,0,2.42722155153
+9D,check,pulls,1077,s / stage / force_N / loss_id / z_mm,0,
+9E,check,runs,24,cut / area / lost / peak_N / whole_N / integral_Nh,0,1.79729663935
+9E,check,motions,576,tick_s / tx / ty / tz / rx / ry / rz / cut / area / pre_N / post_N / pre_Fx / pre_Fy / pre_Fz / pre_Mx / pre_My / pre_Mz / post_Fx / post_Fy / post_Fz / post_Mx / post_My / post_Mz / end_Fx / end_Fy / end_Fz / end_Mx / end_My / end_Mz,0,
+9E,check,patches,768,patch / fixed_Nh / cut / live / death_s,0,4.1841977437
+9E,check,pulls,695,second / stage / force_N / loss_id / z_mm,0,

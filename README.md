@@ -19,14 +19,17 @@ An independent computational dentistry study using public data. The periodontal 
 | 9C. Challenge the explanation and size | No resolved added benefit in 128 reference pairs | [Report and figure](research/independent-checks/v1.0.0/README.md) · [Evidence](research/independent-checks/v1.0.0/evidence.md) · [Claims](research/independent-checks/v1.0.0/claims.md) · [Handoff](research/task-9c-handoff.md) |
 | 9D. Test temporary relief | Benefit depends on the biological rule and support loss | [Report and figure](research/relaxation/v1.0.0/README.md) · [Plan](research/relaxation/v1.0.0/plan.md) · [Handoff](research/task-9d-handoff.md) |
 | 9E. Test mechanical feasibility | Partial relief, peak benefit unresolved | [Results and maps](research/motion/v1.0.0/README.md) · [Mechanical proof](research/motion/v1.0.0/methods.md) · [Handoff](research/task-9e-handoff.md) |
+| 9F. Compare biological explanations | Native strain response unresolved | [Comparison](research/biology/v1.0.0/README.md) · [Claims](research/biology/v1.0.0/claims.md) · [Handoff](research/task-9f-handoff.md) |
 
 **Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
 
-**Next up is [Task 9F](research/3d-study-prompts.md#task-9f).** Start with the [9E handoff](research/task-9e-handoff.md) and compare the biological explanations before 3D playback and manuscript preparation.
+**Next up is [Task 10](research/3d-study-prompts.md#task-10).** The [9F handoff](research/task-9f-handoff.md) identifies the matched cases and evidence limitations for 3D playback.
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
 
 ## Latest findings
+
+[Task 9F](research/biology/v1.0.0/README.md) found that lower intrinsic cleavage and less active enzyme reaching strained collagen could give the same simulated cuts and forces. The [reviewed evidence](research/biology/v1.0.0/results/evidence.csv) cannot distinguish them in native PDL. More simulated cuts also did not guarantee a lower peak. [Matched cases](research/biology/v1.0.0/results/discordance.csv)
 
 [Task 9E](research/motion/v1.0.0/README.md) found about 11% integrated tension relief under the assumed protective law. Bounded movement unloaded the middle third and tightened the apical third. Neither 9D relief benchmark was reachable in the reference simulations. Mean later peak force fell by 2.83% and 2.27%, but the change did not clear numerical uncertainty in both batches. [Matched results](research/motion/v1.0.0/results/effects.csv) · [Numerical checks](research/motion/v1.0.0/results/resolution.csv)
 
