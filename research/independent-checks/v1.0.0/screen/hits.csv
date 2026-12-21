@@ -1,0 +1,41 @@
+id,doi,title,queries
+MED/37461028,10.1186/s13036-023-00366-4,A novel computationally engineered collagenase reduces the force required for tooth extraction in an ex-situ porcine jaw model.,P1 P3 P7 P9
+MED/35735930,10.3390/jfb13020076,Collagenase Administration into Periodontal Ligament Reduces the Forces Required for Tooth Extraction in an Ex situ Porcine Jaw Model.,P1 P2 P3 P7 P9
+MED/41040999,10.5005/jp-journals-10005-3182,Evaluation of Cell Viability in Histidine-Tryptophan-Ketoglutarate Solution: A Storage Media for Avulsed Teeth.,P2
+MED/38975539,10.7759/cureus.61840,Medications and Orthodontic Tooth Movement: What Accelerates and Diminishes Tooth Movement?,P2
+MED/37896262,10.3390/pharmaceutics15102503,Collagenase-Responsive Hydrogel Loaded with GSK2606414 Nanoparticles for Periodontitis Treatment through Inhibiting Inflammation-Induced Expression of PERK of Periodontal Ligament Stem Cells.,P2
+MED/20948569,10.4061/2010/502318,Mechanical strength and viscoelastic response of the periodontal ligament in relation to structure.,P2
+MED/18605464,,[Regulation of integrin beta1 mRNA expression by mechanical stress in human periodontal ligament fibroblasts].,P2
+MED/21431259,,[Effect of tensile stress on fibronectin-integrins-cytoskeleton in cultured human periodontal ligament fibroblasts].,P2
+MED/17350083,10.1016/j.acthis.2007.01.002,MMP-13 (collagenase 3) immunolocalisation during initial orthodontic tooth movement in rats.,P2
+MED/12941067,10.1034/j.1600-0765.2003.00404.x,Effects of mechanical tension on matrix degradation by human periodontal ligament cells cultured in collagen gels.,P2
+MED/9722719,10.1902/annals.1998.3.1.350,Effect of aging on functional changes of periodontal tissue cells.,P2
+MED/30895001,10.1016/j.jds.2016.04.004,Injectable adipose tissue combined with stem cells for soft-tissue augmentation: A pilot study for dental applications.,P3
+MED/32589777,10.1111/iej.13351,Anti-inflammatory and immunomodulatory effects of Biodentine on human periapical lesion cells in culture.,P3
+MED/19583751,10.1111/j.1600-0722.2009.00620.x,Healing of extraction sockets in collagenase-2 (matrix metalloproteinase-8)-deficient mice.,P3
+MED/8814587,10.1111/j.1600-0765.1996.tb00481.x,Protease repertoires of cells adherent to membranes recovered after guided tissue regeneration.,P3
+MED/42656690,10.3389/froh.2026.1834419,Minimally invasive tooth extraction: the science and clinical strategies of socket preservation: a comprehensive review.,P5
+MED/39840129,10.3389/fbioe.2024.1491834,"Loading rate, geometry, and damage state influence vertical extraction biomechanics in an ex vivo swine dental model.",P5
+MED/41590171,10.3390/dj14010046,Impact of Conventional vs. Vertical Tooth Extraction on Three-Dimensional Soft Tissue Remodelling and Aesthetic Parameters of Adjacent Teeth: One-Year Results of a Randomized Clinical Trial.,P5
+MED/37335301,10.58929/jhd.2023.071.02.089,"The Perpendicular Extraction - Visionary Concept with the Prospect of Generating the Perfect Extraction of Teeth, or a Misguided Vision that had to Fail Due to Anatomical Circumstances?",P5
+MED/38941913,10.1016/j.jmbbm.2024.106641,Inverse finite element analysis for an axisymmetric model of vertical tooth extraction.,P5
+MED/37096865,10.1111/jerd.13059,Forced surgical extrusion using an axial tooth extraction system as a practicable technique for preserving severely destroyed teeth? - Clinical outcomes up to 4.8 years.,P5
+MED/29803427,10.1016/j.adaj.2018.03.022,Minimally invasive vertical versus conventional tooth extraction: An interrupted time series study.,P5
+MED/32279853,10.1016/j.jmbbm.2020.103711,Extraction force and its determinants for minimally invasive vertical tooth extraction.,P5
+MED/22762920,10.1016/j.oooo.2011.11.037,Atraumatic vertical tooth extraction: a proof of principle clinical study of a novel system.,P5
+MED/42686692,10.1038/s41413-026-00580-y,Mechano-metabolic axis involves mitochondrial responses via BMP/Smad regulatory effect on cyclophilin D.,P6
+MED/30515483,,Endodontic retreatment versus dental implants of teeth with an uncertain endodontic prognosis: 3-year results from a randomised controlled trial.,P6
+MED/28944357,,Endodontic retreatment vs dental implants of teeth with an uncertain endodontic prognosis: 1-year results from a randomised controlled trial.,P6
+MED/17266965,10.1016/j.jbiomech.2006.12.004,Analysis of contribution of collagen fibre component in viscoelastic behaviour of periodontal ligament using enzyme probe.,P7
+MED/12489190,10.1080/03008200290001023,Progenitor cells from dental follicle are able to form cementum matrix in vivo.,P7
+MED/3985384,10.1002/ar.1092110114,Ultrasonic microdissection of the mouse mandible: exposure of the vasculature of alveolar bone and myelinated axons of the pulp.,P7
+MED/2133806,,Biochemical study of human periodontal ligament: preparation of cell attachment materials induced by pulsed electromagnetic fields.,P7
+MED/2361966,10.1002/jbm.820240609,Development and testing of a human collagen graft material.,P7
+MED/3476610,10.1177/00220345870660082301,Mitogenic activity of cementum components to gingival fibroblasts.,P7
+MED/124336,10.1111/j.1600-0765.1975.tb00014.x,The collagen content of skin and gingival tissues in ascorbic acid-deficient monkeys.,P7
+MED/34365539,10.1007/s10237-021-01493-x,Residual stress and osmotic swelling of the periodontal ligament.,P8
+MED/18306634,,[Three-dimensional stress analysis of periodontal ligament of mandible incisors fixed bridge abutments under dynamic loads by finite element method].,P8
+MED/20079255,,[Three-dimensional finite element analysis of the stress in abutment periodontal ligament of cantilever fixed bridge under dynamic loads].,P8
+MED/42270449,10.1002/evj.70180,A study of the forces generated during equine cheek tooth extraction.,P10
+MED/37797368,10.1016/j.clinbiomech.2023.106116,A novel method for simulating ex vivo tooth extractions under varying applied loads.,P10
+MED/42291995,10.7759/cureus.108806,A Case of Fulminant Infective Endocarditis in Mitral Valve Prolapse With Septic Emboli and an Annular Abscess.,P10

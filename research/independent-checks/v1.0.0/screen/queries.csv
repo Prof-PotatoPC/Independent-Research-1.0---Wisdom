@@ -1,0 +1,10 @@
+id,Europe PMC,hits,returned
+P1,"(TITLE_ABS:""periodontal ligament"" OR TITLE_ABS:periodontium) AND (TITLE_ABS:""collagenase G"" OR TITLE_ABS:ColG OR TITLE_ABS:""clostridium histolyticum"")",2,2
+P2,"TITLE_ABS:""periodontal ligament"" AND TITLE_ABS:collagenase AND (TITLE_ABS:strain OR TITLE_ABS:stretch* OR TITLE_ABS:tension OR TITLE_ABS:load* OR TITLE_ABS:unload*)",10,10
+P3,"(TITLE_ABS:""tooth extraction"" OR TITLE_ABS:""dental extraction"" OR TITLE_ABS:exodontia) AND (TITLE_ABS:collagenase OR TITLE_ABS:ColG)",6,6
+P5,"(TITLE_ABS:""tooth extraction"" OR TITLE_ABS:""tooth removal"") AND (TITLE_ABS:""force hold"" OR TITLE_ABS:""initial damage"" OR TITLE_ABS:""loading history"" OR TITLE_ABS:""axial extraction"" OR TITLE_ABS:""vertical extraction"")",9,9
+P6,"(TITLE_ABS:""tooth extraction"" OR TITLE_ABS:""dental extraction"" OR TITLE_ABS:exodontia) AND (TITLE_ABS:retreat OR TITLE_ABS:retreating OR TITLE_ABS:unloading OR TITLE_ABS:""back-off"" OR TITLE_ABS:""force drop"" OR TITLE_ABS:""partial rupture"" OR TITLE_ABS:""load reversal"")",3,3
+P7,"(TITLE_ABS:""periodontal ligament"" OR TITLE_ABS:""periodontal membrane"") AND (TITLE_ABS:""bacterial collagenase"" OR TITLE_ABS:""clostridial collagenase"" OR TITLE_ABS:""collagenase-treated"")",9,9
+P8,"TITLE_ABS:""periodontal ligament"" AND (TITLE_ABS:prestress* OR TITLE_ABS:prestrain* OR TITLE_ABS:""residual strain"" OR TITLE_ABS:""residual stress"" OR TITLE_ABS:""initial tension"")",3,3
+P9,"(TITLE_ABS:ColG OR TITLE_ABS:""collagenase G"") AND (TITLE_ABS:tooth OR TITLE_ABS:dental OR TITLE_ABS:ligament)",2,2
+P10,"TITLE_ABS:""tooth extraction"" AND (TITLE_ABS:intermittent OR TITLE_ABS:oscillation OR TITLE_ABS:""force relaxation"") AND (TITLE_ABS:force OR TITLE_ABS:mechanical)",3,3

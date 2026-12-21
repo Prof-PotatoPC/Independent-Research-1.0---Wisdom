@@ -1,0 +1,7 @@
+observation_id,split,rate_N_min,y_variable,y_unit,y_value,source_uncertainty_value,prediction,error,error_SD,observed,difference
+wu2018-central-incisor-5N-E1,challenge,5,E1,MPa,1.82,1.07,0.4545783551932991,-1.365421644806701,-1.2760949951464493,1.82,-1.365421644806701
+wu2018-central-incisor-5N-E2,challenge,5,E2,MPa,5.59,1.23,2.8968966627159727,-2.693103337284027,-2.189514908360998,5.59,-2.693103337284027
+wu2018-central-incisor-5N-breakpoint,challenge,5,bilinear strain breakpoint,1,0.11,,0.1005,-0.0094999999999999,,0.11,-0.009499999999999995
+wu2018-lateral-incisor-5N-E1,challenge,5,E1,MPa,0.81,0.36,0.4545783551932991,-0.3554216448067009,-0.9872823466852804,0.81,-0.35542164480670096
+wu2018-lateral-incisor-5N-E2,challenge,5,E2,MPa,4.14,1.31,2.8968966627159727,-1.243103337284027,-0.9489338452549824,4.14,-1.243103337284027
+wu2018-lateral-incisor-5N-breakpoint,challenge,5,bilinear strain breakpoint,1,0.167,,0.1005,-0.0665,,0.167,-0.0665

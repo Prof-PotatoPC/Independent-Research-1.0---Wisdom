@@ -16,14 +16,17 @@ An independent computational dentistry study using public data. The periodontal 
 | 8. Test motor retreat | Conditional benchmark complete | [Matched extractions](research/motor/v1.0.0/README.md) · [Event trace](research/motor/v1.0.0/results/event.png) · [Handoff](research/task-8-handoff.md) |
 | 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
 | 9B. Test passive conditioning | No resolved motor advantage | [Report and figure](research/conditioning/v1.0.0/README.md) · [Protocol addendum](research/conditioning/v1.0.0/protocol.md) · [Handoff](research/task-9b-handoff.md) |
+| 9C. Challenge the explanation and size | No resolved added benefit in 128 reference pairs | [Report and figure](research/independent-checks/v1.0.0/README.md) · [Evidence](research/independent-checks/v1.0.0/evidence.md) · [Claims](research/independent-checks/v1.0.0/claims.md) · [Handoff](research/task-9c-handoff.md) |
 
 **Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
 
-**Next steps** begin with [9C · Independent checks](research/3d-study-prompts.md#task-9c). Then [9D](research/3d-study-prompts.md#task-9d) asks how much relaxation would matter, [9E](research/3d-study-prompts.md#task-9e) tests what movement can achieve and [9F](research/3d-study-prompts.md#task-9f) compares the biological explanations before 3D playback and manuscript preparation.
+**Next steps** begin with the [Task 9C handoff](research/task-9c-handoff.md). [9D](research/3d-study-prompts.md#task-9d) asks how much relaxation would matter, [9E](research/3d-study-prompts.md#task-9e) tests what movement can achieve and [9F](research/3d-study-prompts.md#task-9f) compares the biological explanations before 3D playback and manuscript preparation.
 
 [Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
 
-## Latest finding
+## Latest findings
+
+In [Task 9C](research/independent-checks/v1.0.0/README.md) the simulated motor relaxed some attachments while tightening others. The small increase in cleavage left the same attachments connected in all 128 reference pairs. The effect at higher resting tension depended on how the model represented attachment failures. The [evidence update](research/independent-checks/v1.0.0/evidence.md) found experimental support for residual stretch in ligament specimens. The amount of tension a motor can relieve remains open.
 
 Backing off lowered the simulated peak under some combinations of recovery, fiber angle and cleavage assumptions. No detectable mean advantage came from timing that motion to a break across 160 settings. [Task 9 sign map and uncertainty](research/sign-map/v1.0.0/README.md)
 

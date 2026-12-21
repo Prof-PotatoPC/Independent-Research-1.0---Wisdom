@@ -1,10 +1,9 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9 and [9B · Prolonged conditioning](task-9b-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9C](#task-9c).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
+Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md) and [9C · Independent checks](task-9c-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 9D](#task-9d).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
 
 | Order | Question to answer |
 |---|---|
-| [9C · Independent checks](#task-9c) | Which observations and calculations can we trust? |
 | [9D · Residual tension](#task-9d) | How much would relaxing the ligament during a soak change the later pull? |
 | [9E · Mechanical feasibility](#task-9e) | How much of that relaxation can tooth motion actually produce? |
 | [9F · Biological evidence](#task-9f) | Can independent data distinguish the competing explanations? |

@@ -1,0 +1,8 @@
+study,case,type,seed,peak_change_mN
+guided,90,confirmed,94000,-1.5536171995513826
+guided,91,confirmed,94000,0.2375850265927681
+guided,92,confirmed,94000,1.52562011177082
+soak,base,inactive,94000,0.0
+soak,base,below,94001,-0.953382294579086
+soak,base,verified,94089,-1.3044209387640393
+soak,mixed,early,94002,

@@ -10,7 +10,7 @@
 
 For a first hypothesis, test whether **moderate, sustained stretch protects an intact collagen fibril**. Give the tension-independent hypothesis equal scrutiny. A tooth ligament contains fibers at different stretches and orientations, and a motor retreat changes the loading history. Experiments on other tissues suggest the direction could change with loading regime. This makes the 3D spatial prediction scientifically interesting even if the dental cleavage law remains unresolved.
 
-**How to use this plan.** Tasks 1–9 and [9B](task-9b-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9) and [new questions](#after-task-9b) before Task 9C. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
+**How to use this plan.** Tasks 1–9, [9B](task-9b-handoff.md) and [9C](task-9c-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9) and [new questions](#after-task-9b) before Task 9D. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
 
 In this plan, **strain** is fractional change in length, **tension** is pulling force, and **cleavage** is an enzyme cutting collagen. The target ligament is the thin tissue connecting a tooth root to the socket wall.
 
@@ -71,7 +71,7 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [8](3d-study-prompts.md#task-8) | Compare continuing and backing off | [Matched extractions and control comparisons](motor/v1.0.0/README.md) · [Event trace](motor/v1.0.0/results/event.png) · [Task 8 handoff](task-8-handoff.md) |
 | [9](3d-study-prompts.md#task-9) | Quantify robustness and external agreement | [Sign map and uncertainty](sign-map/v1.0.0/README.md) · [Claims](sign-map/v1.0.0/claims.md) · [Task 9 handoff](task-9-handoff.md) |
 | [9B](3d-study-prompts.md#task-9b) | Test unloading during prolonged enzymatic conditioning | [Matched runs, support and final pulls](conditioning/v1.0.0/README.md) · [Handoff](task-9b-handoff.md) |
-| [9C](3d-study-prompts.md#task-9c) | Challenge the explanation and effect size | Updated evidence search, independent checks and a table of defensible claims. |
+| [9C](3d-study-prompts.md#task-9c) | Challenge the explanation and effect size | [Evidence update](independent-checks/v1.0.0/evidence.md) · [Checks](independent-checks/v1.0.0/README.md) · [Claims](independent-checks/v1.0.0/claims.md) · [Handoff](task-9c-handoff.md) |
 | [9D](3d-study-prompts.md#task-9d) | Estimate how much relaxation would matter | Starting-strain comparisons, ideal relief from a common start and conditional targets. |
 | [9E](3d-study-prompts.md#task-9e) | Test what motion can achieve | Mechanical constraints, best feasible paths and comparison with passive relaxation. |
 | [9F](3d-study-prompts.md#task-9f) | Weigh competing biological explanations | Evidence by assay, sensitivity to transfer assumptions and a revised claim register. |
@@ -109,4 +109,4 @@ To check the exploratory numbers, pair seeds 93000–93063 within arms A and B a
 | Same starting state, passive waiting versus feasible movement | What translation, rotation or a controller can achieve within verified limits, including any regions that tighten. |
 | Independent observations versus competing predictions | Which laws the measured system can distinguish and what uncertainty remains for native PDL. |
 
-[9C](3d-study-prompts.md#task-9c) audits the evidence first. [9D](3d-study-prompts.md#task-9d) defines conditional targets and [9E](3d-study-prompts.md#task-9e) checks whether motion can reach them. [9F](3d-study-prompts.md#task-9f) assesses biological support. Carry nulls, reversals, failed checks and indistinguishable mechanisms into [playback](3d-study-prompts.md#task-10) and [the paper](3d-study-prompts.md#task-11).
+[9C](task-9c-handoff.md) found no independent test of added motor benefit and documented sensitivity to attachment failure. [9D](3d-study-prompts.md#task-9d) defines conditional targets and [9E](3d-study-prompts.md#task-9e) checks whether motion can reach them. [9F](3d-study-prompts.md#task-9f) assesses biological support. Carry nulls, reversals, failed checks and indistinguishable mechanisms into [playback](3d-study-prompts.md#task-10) and [the paper](3d-study-prompts.md#task-11).
