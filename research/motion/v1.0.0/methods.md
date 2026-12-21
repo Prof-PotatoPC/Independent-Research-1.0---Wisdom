@@ -1,0 +1,46 @@
+# Which attachments can shorten together?
+
+[Plan](plan.md) · [Results](README.md) · [Reproduction](../../task-9e-handoff.md) · [Input and archive guide](data.md)
+
+## Opposing fibers and a check with a known answer
+
+For moving attachment **r**, fixed endpoint **b** = **r** + L **n**, **n** points from root toward bone. At the current configuration let **u** be a translation at center **c** and **ω** an infinitesimal rotation. The derivative of chord length is
+
+    δL = −n · (u + ω × (r − c)) = −G q
+    G = [nᵀ, ((r − c) × n)ᵀ],     q = (u, ω).
+
+Recompute n after changing the pose. In the taut range at fixed damage a shortening reduces tension. Strict simultaneous shortening requires every row of Gq positive. For translations restrict G to its first three columns. For rotation about a prescribed center use the last three. For a given axis both signs can be tested directly. In any of these spaces a solution exists exactly when the origin is outside the convex hull of those rows. A separating plane gives the motion. Conversely nonnegative row weights summing to one with zero resultant forbid strict positivity. This statement concerns a direction at one pose. Slack sites, losses and changing weights require separate treatment. A net force sensor does not measure individual tensions. [Task 4 derivation](../../load-sharing/v1.0.0/README.md)
+
+A parallel pair closes under translation along its common direction. Two opposite collinear directions at ±1 mm with anchors at ±2 mm cannot both close by translation. The moment columns vanish there. Even for a finite rigid pose the two lengths sum to at least 4 − 2 = 2 mm by the triangle inequality, their initial sum. [Code checks](mechanics.py) include these signs, 101 rotations with translation, finite differences of all four objectives and positive spanning on both FDI 31 meshes.
+
+## From a local result to a finite one
+
+Use numerical coordinates in mm and radians, with the Task 5 origin fixed as reference. For each of the 12 signed coordinate vectors solve Gᵀλ = ±eⱼ, λ ≥ 0. Divide by Σλ to put a point on that ray in the convex hull. Both meshes reach at least 0.593 on every ray at rest ([balance table](results/balance.csv), residual norm below 10⁻⁸ before normalization). Thus for any pose vector q = (t,w) at least one row satisfies Gq ≤ −0.592 ‖q‖∞, allowing slack in the numerical certificate. These are geometric weights, distinct from the initial tensions.
+
+The exact point shift is d = t + (exp([w]×) − I)r. Taylor's integral remainder and orthogonality give ‖d − t − w × r‖ ≤ ‖r‖ ‖w‖²/2. The supporting plane of the norm gives ΔL ≥ −n · d. Since ‖r‖ < 10 mm, at least one original site has
+
+    ΔL ≥ 0.592 m − 15 m² > 0,     m = ‖q‖∞,  0 < m ≤ 0.004.
+
+So even a finite path inside the box cannot put the **entire original loaded set** simultaneously below its starting lengths. The identity pose changes none. This proof neither fixes which site lengthens nor guarantees the same result after disconnections. It says nothing by itself about average relief or later peak.
+
+## A separate bound on integrated relief
+
+For the protective reference, define D as time-integrated passive tension on the common survivors, and N as the corresponding moving-arm tension with passive chemical weights. D is at most the full passive integral D₀. To lower-bound N without knowing the moving path, in each quarter retain only patches whose disconnection threshold exceeds the maximum possible cleavage by quarter end, 1 − exp(−k ∫activity). Protection caps the rate at the relaxed rate. For stiffness-only support all are retained. Require no mechanical rupture. Use the minimum passive live weight and minimum offset over that quarter. Discarding every other nonnegative contribution is conservative.
+
+For each retained site choose any unit direction l along the displaced bone-to-root chord at a trial pose. With 0 ≤ α ≤ 1, the following underestimates its tension after multiplying by area, passive survival and E.
+
+    [p − 1 + ‖d − L n‖/L]₊ ≥ α (p − 1 − l·n + l·(t + w×r)/L − ‖r‖ ‖w_max‖²/(2L))
+
+Use α from the smoothed positive part at the trial pose. Drop the nonnegative high-strain term. Sum the affine minorants **before** minimizing over the box. For constant a and gradient g this minimum is a − |g|·BOX. Subtract 10⁻¹⁰ N, clamp below at zero, multiply by quarter duration and sum to give L₀. The relief in percent cannot exceed 100(1 − L₀/D₀) when D > 0. This bound permits arbitrary poses in each interval, even instantaneous changes. It uses 9E's discrete passive histories, model assumptions and floating-point geometry. It does not rely on finding a global minimum. It applies only while the arms remain observable for the full window. No extension to an accelerating law, different motion box, physical tissue or peak-force response is implied. [Lower-bound implementation](mechanics.py) · [Subset and time weights](optimize.py)
+
+## Geometry, balance and continuous clearance
+
+[Task 5](../../anatomy/v1.0.0/README.md) supplies the centroid, chord and axis of every domain 12 triangle. Check that the distal point lies in its assigned domain 23 triangle. Group by the original 48 patch IDs using third, height and azimuth, and reconcile areas, lengths and axial cosines with [Task 8](../../motor/v1.0.0/geometry.py). Sum **individual** tensions and wrenches over site areas. Retain one exposure state, failure threshold and live flag per patch. Initial offsets from [9D](../../relaxation/v1.0.0/methods.md) exactly balance axial force. Tabulated forces and moments are ligament-on-root at unit specimen factor. Apply their negatives with the lateral supports and rotational clamp. Each draw scales the entire wrench by b. This is a guided preparation. Removing these reactions changes the initial state. No free six-axis rest state is inferred.
+
+[Clearance code](clearance.py) extracts every singly incident tetrahedral face of tooth and local bone, including the rim. Starting from the disjoint conforming domains, the [subdivision test](../../motor/v1.0.0/geometry.py) excludes triangle pairs using transverse bounding disks then axis-aligned boxes extended for **all** positive axial travel. Ambiguous pairs are bisected along longest edges until certified. This gives 0.040 mm for the whole aligned pull. For the separate general-pose check subtract ‖t‖ + 10‖w‖ from the rest lower bound. Every surface vertex is inside that radius and every triangle is a convex combination. This displacement envelope covers negative translations and rotations. Its maximum on a linear pose segment is bounded by its endpoint maximum. The same argument covers return. Reject any bound ≤0.020 mm. No tooth–bone contacts are permitted or solved through. No claim about omitted anatomy, deformed bone, intervening tissue self-contact or neighboring teeth. [Surface counts and depths](results/clearance.csv)
+
+## Applied load and survival checks
+
+For each site y = ‖d − L n‖/L − 1 + p. The magnitudes b A M S (E[y]₊ + H[y−J]₊) act toward the fixed endpoint, with rotated arms about the moving origin. The external wrench opposes them and includes matrix reaction k W (v + 0.541(v − a)) with memory da/dt = (v − a)/τ. W is live area fraction. For rotation use 25 mm² times the translation stiffness, an assumed 5 mm effective radius. Memory is integrated exactly for the componentwise linear pose ramps. Moments and work use small-angle generalized coordinates for this matrix and the trapezoidal rotation-vector work approximation for fibers. The 10 N/mm passive axial spring balances the end-of-hold external axial reaction at each sampled target to 10⁻¹¹ N with chemistry frozen. Other coordinates are constrained. The finite-speed guide is sampled, so transient imbalance during repositioning is taken by the fixture. Compare the ideal jump case separately.
+
+[Path guards](motion_trial.py) bound angular speed by ‖Δw‖/Δt using the exponential map's Jacobian, and point speed by ‖Δt_translation‖/Δt + 10‖Δw‖/Δt. Since a remains inside the pose envelope, use 2.082 times maximum displacement for the matrix including memory. For each site take its largest exact endpoint displacement plus ‖r‖ times the largest squared angular increment divided by eight. This covers interpolation because the second derivative of the matrix exponential along a rotation-vector line has operator norm bounded by ‖Δw‖² (the two ordered integrals of products of orthogonal matrices and two skew increments). Add 10⁻¹² mm for rounding. Bound each fiber by initial p plus that displacement divided by L, unit survival and full support. Use each site's own radius for the corresponding moment bound. Add the matrix envelopes. The first implementation used a common 10 mm lever and a triangle inequality for displacements. It stopped both 4% runs at conservative bounds of 12.04 and 12.60 N mm. The tighter certificate above was applied to all runs without changing any ceiling, pose or seed. Check the [9B opening energy](../../conditioning/v1.0.0/methods.md) at both ends and bound it continuously using this strain cap, matrix displacement squared plus 25 times rotation squared, and the smallest possible strength factor 0.04. Any violation aborts. Thus disconnection during exposure can only be chemical. The limits stop at return. Rupture is intentional in the later simulated pull.

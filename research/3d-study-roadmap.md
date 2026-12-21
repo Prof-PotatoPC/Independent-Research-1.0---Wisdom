@@ -10,7 +10,7 @@
 
 For a first hypothesis, test whether **moderate, sustained stretch protects an intact collagen fibril**. Give the tension-independent hypothesis equal scrutiny. A tooth ligament contains fibers at different stretches and orientations, and a motor retreat changes the loading history. Experiments on other tissues suggest the direction could change with loading regime. This makes the 3D spatial prediction scientifically interesting even if the dental cleavage law remains unresolved.
 
-**How to use this plan.** Tasks 1–9, [9B](task-9b-handoff.md), [9C](task-9c-handoff.md) and [9D](task-9d-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9) and [new questions](#after-task-9b) before Task 9E. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
+**How to use this plan.** Tasks 1–9, [9B](task-9b-handoff.md), [9C](task-9c-handoff.md), [9D](task-9d-handoff.md) and [9E](task-9e-handoff.md) have [archived results](README.md). Read the [comparison rules](#after-task-9), [new questions](#after-task-9b) and [mechanical limits](#after-task-9e) before Task 9F. Use the [execution prompts](3d-study-prompts.md) one at a time. The browser prototype illustrates assumptions and supplies no empirical observations. [Earlier resource inventory](simulation-research.md)
 
 In this plan, **strain** is fractional change in length, **tension** is pulling force, and **cleavage** is an enzyme cutting collagen. The target ligament is the thin tissue connecting a tooth root to the socket wall.
 
@@ -73,7 +73,7 @@ For the socket question, define the primary outcome for each matched pair as $\D
 | [9B](3d-study-prompts.md#task-9b) | Test unloading during prolonged enzymatic conditioning | [Matched runs, support and final pulls](conditioning/v1.0.0/README.md) · [Handoff](task-9b-handoff.md) |
 | [9C](3d-study-prompts.md#task-9c) | Challenge the explanation and effect size | [Evidence update](independent-checks/v1.0.0/evidence.md) · [Checks](independent-checks/v1.0.0/README.md) · [Claims](independent-checks/v1.0.0/claims.md) · [Handoff](task-9c-handoff.md) |
 | [9D](3d-study-prompts.md#task-9d) | Estimate how much relaxation would matter | [Results](relaxation/v1.0.0/README.md) · [Targets](relaxation/v1.0.0/results/targets.csv) · [Handoff](task-9d-handoff.md) |
-| [9E](3d-study-prompts.md#task-9e) | Test what motion can achieve | Mechanical constraints, best feasible paths and comparison with passive relaxation. |
+| [9E](3d-study-prompts.md#task-9e) | Test what motion can achieve | [Motion search and maps](motion/v1.0.0/README.md) · [Mechanical bounds](motion/v1.0.0/methods.md) · [Handoff](task-9e-handoff.md) |
 | [9F](3d-study-prompts.md#task-9f) | Weigh competing biological explanations | Evidence by assay, sensitivity to transfer assumptions and a revised claim register. |
 | [10](3d-study-prompts.md#task-10) | Build and verify 3D playback | Matched views of starting states, ideal relief and feasible motions with synchronized plots, probes and archive checks. |
 | [11](3d-study-prompts.md#task-11) | Prepare the paper and release | Manuscript, evidence and code provenance, failures, and a tested reproduction package. |
@@ -114,3 +114,7 @@ To check the exploratory numbers, pair seeds 93000–93063 within arms A and B a
 ## After Task 9D
 
 Keep the [mechanical feasibility](3d-study-prompts.md#task-9e) and [biological evidence](3d-study-prompts.md#task-9f) questions separate. In the [16 h reference simulation](relaxation/v1.0.0/README.md), an ideal uniform reduction of 50% was the first tested level to meet the assumed 5% lower-peak target in both batches under stretch protection. A stricter numerical check required 75%. These levels give 9E benchmarks for integrated relief on common survivors. A matching average can hide opposite changes across regions. Compute the later peak directly for each path, including rapid natural relaxation and stiffness-only weakening. Neither benchmark is a prescribed clinical setting. Retain the flat, acceleration and altered-access controls even if movement proves feasible.
+
+## After Task 9E
+
+[Bounded motion](motion/v1.0.0/README.md) gave about 11% integrated relief under reference protection. The [finite bound](motion/v1.0.0/methods.md) excludes 50% and 75% within this box for these passive histories. The later peak did not meet the 5% criterion. Keep the unresolved direction after numerical margins, regional tightening and fast natural relaxation visible. [9F](3d-study-prompts.md#task-9f) assesses biological evidence independently of these synthetic predictions. [Playback IDs and limits](task-9e-handoff.md)

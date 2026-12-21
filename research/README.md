@@ -18,15 +18,15 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 9B. Prolonged enzymatic conditioning | [Report and figure](conditioning/v1.0.0/README.md) | [Addendum](conditioning/v1.0.0/protocol.md) · [Paired effects](conditioning/v1.0.0/results/effects.csv) · [Handoff](task-9b-handoff.md) |
 | 9C. Independent checks | [Report and figure](independent-checks/v1.0.0/README.md) | [Evidence](independent-checks/v1.0.0/evidence.md) · [Claims](independent-checks/v1.0.0/claims.md) · [Handoff](task-9c-handoff.md) |
 | 9D. Temporary relaxation | [Report and figure](relaxation/v1.0.0/README.md) | [Dated plan](relaxation/v1.0.0/plan.md) · [Targets](relaxation/v1.0.0/results/targets.csv) · [Handoff](task-9d-handoff.md) |
+| 9E. Mechanical feasibility | [Motion search and maps](motion/v1.0.0/README.md) | [Finite bounds](motion/v1.0.0/methods.md) · [Paired simulations](motion/v1.0.0/results/effects.csv) · [Handoff](task-9e-handoff.md) |
 
 ## Remaining work
 
-Start with the [Task 9D handoff](task-9d-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
+Start with the [Task 9E handoff](task-9e-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
 
-1. [Task 9E · Mechanical feasibility](3d-study-prompts.md#task-9e) tests which relaxation targets tooth motion can reach.
-2. [Task 9F · Biological evidence](3d-study-prompts.md#task-9f) compares explanations and records which claims remain conditional.
-3. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays archived spatial fields and distinguishes ideal relief from feasible motion.
-4. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
+1. [Task 9F · Biological evidence](3d-study-prompts.md#task-9f) compares explanations and records which claims remain conditional.
+2. [Task 10 · Interactive 3D playback](3d-study-prompts.md#task-10) displays archived spatial fields and distinguishes ideal relief from feasible motion.
+3. [Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
 
 ## Background and prototype
 
