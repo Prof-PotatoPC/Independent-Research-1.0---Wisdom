@@ -1,0 +1,233 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #193347;
+  font:
+    12pt/1.4 "Liberation Serif",
+    "DejaVu Serif",
+    serif;
+}
+section {
+  width: 210mm;
+  height: 296.8mm;
+  position: relative;
+  break-after: page;
+  padding: 13mm 18mm;
+  background: white;
+}
+section:last-child {
+  break-after: auto;
+}
+header,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 700 8pt "Liberation Sans";
+  letter-spacing: 0.13em;
+  color: #526d7b;
+  text-transform: uppercase;
+}
+header {
+  padding-bottom: 3.4mm;
+  border-bottom: 1.5pt solid #147571;
+}
+footer {
+  position: absolute;
+  bottom: 10.5mm;
+  left: 18mm;
+  right: 18mm;
+  border-top: 0.7pt solid #bdced2;
+  padding-top: 2.7mm;
+  font-size: 7.4pt;
+}
+footer strong {
+  font-size: 10pt;
+  color: #147571;
+}
+header b,
+b {
+  color: #0a6765;
+}
+.area {
+  height: 246mm;
+  margin-top: 7.5mm;
+}
+main {
+  display: flow-root;
+  font-size: 12pt;
+}
+h1,
+h2,
+h3 {
+  font-family: "Liberation Sans", sans-serif;
+  color: #13344c;
+  letter-spacing: -0.025em;
+  line-height: 1.13;
+}
+h1 {
+  font-size: 1.97em;
+  margin: 0 0 0.66em;
+  max-width: 98%;
+}
+h2,
+h3 {
+  font-size: 1.22em;
+  color: #086965;
+  margin: 1.08em 0 0.42em;
+}
+h3 {
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 1.8em;
+}
+p {
+  margin: 0 0 0.78em;
+}
+p b {
+  color: #133f57;
+}
+aside {
+  font:
+    1em/1.42 "Liberation Sans",
+    "DejaVu Sans",
+    sans-serif;
+  background: #edf6f4;
+  padding: 0.85em 1em;
+  border-left: 2.6pt solid #0b8076;
+  margin: 1.1em 0;
+  color: #075e5d;
+}
+.first h1 {
+  font: 700 2.62em/1.045 "Liberation Serif";
+  letter-spacing: -0.032em;
+  margin: 0.3em 0 0.45em;
+}
+.first aside {
+  font-size: 1.08em;
+  padding: 0.4em 0 0.4em 0.9em;
+  background: none;
+  margin: 0.3em 0 1.65em;
+}
+table,
+.caption,
+.trace,
+.claim span,
+.toc {
+  font-family: "Liberation Sans", sans-serif;
+}
+table {
+  font-size: 0.81em;
+  border-collapse: collapse;
+  width: 100%;
+  line-height: 1.28;
+  margin: 1.12em 0;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  text-align: left;
+  padding: 0.55em;
+  border-bottom: 1px solid #cddade;
+  vertical-align: top;
+}
+th {
+  background: #20465b;
+  color: white;
+}
+tr:nth-child(odd) td {
+  background: #f0f6f6;
+}
+td:first-child {
+  font-weight: bold;
+}
+.caption {
+  font-size: 0.84em;
+  line-height: 1.38;
+  color: #3e596b;
+  margin: 0.75em 0 1.1em;
+}
+.caption b {
+  color: #096861;
+}
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+article {
+  padding-left: 2.5em;
+  position: relative;
+  margin: 0.93em 0;
+  line-height: 1.24;
+  font-size: 0.92em;
+}
+.ref {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font: bold 0.9em "Liberation Sans";
+}
+a {
+  color: #096861;
+  text-decoration: none;
+}
+.refs aside {
+  font-size: 0.8em;
+}
+.claim {
+  border-top: 0.65pt solid #ccd9df;
+  padding: 0.42em 0;
+  font-size: 0.92em;
+}
+.claim span {
+  font-size: 0.81em;
+  color: #456377;
+}
+.claim p {
+  margin: 0.18em 0;
+  line-height: 1.25;
+}
+.claim em {
+  color: #475969;
+}
+.toc {
+  display: flex;
+  gap: 1.25em;
+  border-bottom: 1px solid #c9d6da;
+  padding: 0.62em 0.4em;
+  font-size: 0.87em;
+}
+.toc span {
+  flex: 1;
+  color: #173349;
+}
+img {
+  display: block;
+  width: 100%;
+  max-height: 164mm;
+  object-fit: contain;
+  margin: 1em auto;
+}
+.plate .caption {
+  font-size: 1em;
+  margin: 1.4em 0;
+}
+.trace {
+  color: #476271;
+  font-size: 0.73em;
+  border-top: 1px solid #afc5ca;
+  padding-top: 1em;
+  overflow-wrap: anywhere;
+}
+.trace p {
+  margin-bottom: 0.35em;
+}

@@ -6,9 +6,9 @@
 
 **Objective.** Stretch could alter how quickly an external collagenase cuts collagen. If so, briefly relaxing a ligament might change the force required to detach it later. We asked whether the available measurements identify that response in native periodontal ligament (PDL), whether unloading adds to passive exposure, and whether synchronizing motion with a break matters.
 
-**Methods.** We audited 18 source records, compared predictions on their original assay scales and simulated paired histories on one reconstructed mandibular incisor. The original experiments compared fixed strain and event-triggered retreat. Later analyses tested a 16 h passive soak, hypothetical uniform relief and bounded rigid motion. We retained chemical damage and mechanical memory through a separate axial pull.
+**Methods.** We audited 18 source records, compared predictions on their original assay scales and simulated paired histories on one reconstructed mandibular incisor. The original simulations compared fixed strain and event-triggered retreat. Later analyses tested a 16 h passive soak, hypothetical uniform relief and bounded rigid motion. We retained chemical damage and mechanical memory through a separate axial pull.
 
-**Results.** No reviewed native PDL comparison isolated the strain response of externally supplied parent collagenase G (ColG). The mean pig root peak was lower after ColG than after vehicle, but strain was uncontrolled [6]. In the first guided benchmark, retreat unloaded taut survivors yet raised the later peak by 4.03 mN in 31 confirmed pairs. Equal-travel replay showed no resolved timing benefit. In two batches of 32 virtual pairs, the best searched family for integrated relief reduced tension by 10.80% and 10.75%. Later peak differences were −0.283 and −0.224 N. The reserved upper limit reached +0.048 N after numerical allowance. Twenty of 64 peaks rose despite greater cleavage and less integrated tension.
+**Results.** No reviewed native PDL comparison isolated the strain response of externally supplied parent collagenase G (ColG). The mean pig root peak was lower after ColG than after vehicle, but strain was uncontrolled [6]. In the first guided benchmark, retreat unloaded taut survivors yet raised the later peak by 4.03 mN in 31 confirmed pairs. Equal-travel replay showed no resolved timing benefit. In two batches of 32 virtual pairs, the best searched family for integrated relief reduced tension by 10.80% and 10.75%. Later peak differences were −0.283 and −0.224 N. The reserved 95% upper limit reached +0.048 N after numerical allowance. Twenty of 64 peaks rose despite greater cleavage and less integrated tension.
 
 **Conclusion.** This model establishes a limit on simultaneous unloading within specified mechanical constraints. It does not establish a reliable force advantage. Matching strain-dependent chemistry and local enzyme access reproduced the same cuts and forces. The most informative missing measurement is early native cleavage per active local enzyme and accessible substrate at measured strain.
 
@@ -56,7 +56,7 @@ For fibrils we compared signed source-inferred radial drift in nm/s. We omitted 
 
 ## Independence and model selection
 
-The high-load conditions had already been inspected in earlier tasks. Their omission tests extrapolation, with no blind confirmation. Pooled curves lack the raw run identifiers needed for donor holdout. Repeated readings, alternative models, time points and regions do not count as additional independent datasets.
+The high-load conditions had already been inspected in earlier tasks. Their omission tests extrapolation, without blind confirmation. Pooled curves lack the raw run identifiers needed for donor holdout. Repeated readings, alternative models, time points and regions do not count as additional independent datasets.
 
 We assigned no direct dental likelihood weight to a mismatch of enzyme, substrate, loading or endpoint. No comparable target observations or defensible transfer likelihoods supported a pooled Bayes factor. We therefore report within-assay prediction errors and directional constraints, plus sensitivity to proxy weights and priors. Claim IDs F01–F15 link each conclusion to its evidence and to a result that could change it.
 
@@ -92,7 +92,7 @@ For N equal taut springs of stiffness k, losing one at fixed extension leaves su
 
 ## One incisor and three spatial resolutions
 
-We adapted a public human mandibular left central incisor, FDI 31, and its local socket [19]. The source surface is M. The mm scale, reconstructed ligament near 0.25 mm, orientation field, truncated support and rigid guide are A. Three conforming meshes used two, three and four ligament layers. At refinement, the modeled ligament volume was 0.63% below the source and the socket surface discrepancy at the 95th percentile was 0.076 mm. Open cancellous edges limit interpretation of the local wall.
+We adapted a public human mandibular left central incisor, FDI 31, and its local socket [19]. The source surface is M. The origin is the tooth volume centroid. Positive z follows its principal long axis toward the crown. The mm scale, reconstructed ligament near 0.25 mm, orientation field, truncated support and rigid guide are A. Three conforming meshes used two, three and four ligament layers (65,799, 222,500 and 583,965 tetrahedra). Cervical and apical chords follow local radial directions. The middle field tilts 45° toward the crown (A). At refinement, the modeled ligament volume was 0.63% below the source and the socket surface discrepancy at the 95th percentile was 0.076 mm. Open cancellous edges limit interpretation of the local wall.
 
 The small-motion finite-element model used a relaxing matrix and tensile reinforcement. The intermediate model reached 1.910 N at 0.024 mm after a 6 s ramp. The refined calculation reached 1.908 N and relaxed to 1.353 N after 60 s. Benchmarks checked rigid motion, element deformation, balance and energy. A prescribed opening test checks the separation calculation only. It does not validate a complete extraction.
 
@@ -120,7 +120,7 @@ We resampled matched draws or replay-exchange blocks, typically 5,000 times. Bra
 
 ---
 
-# What the tissue studies establish
+# What the dental studies establish
 
 ## Evidence in dental preparations
 
@@ -199,7 +199,7 @@ In seed 31000 the loss at 6.8 s dropped the external reaction from 0.980 to 0.97
 
 *Table 2. Conditional protective reference except where varied. Resampling preserved the 20 schedule-exchange blocks. Positive change requires greater force. Replay exchanged motion schedules between adjacent assignments. Cases with equal timing do not enter the 26-pair timing comparison.*
 
-The confirmed mean peaks were 18.2121 and 18.2162 N. The whole-procedure change equaled the final change. Net work increased by 0.001056 mJ [0.001034, 0.001077]. Mean time to confirmed release was unchanged at 16.2529 s. The increase persisted without enzyme, consistent with a mechanical contribution. The observed early-release risk difference was zero by construction. These data cannot estimate that risk in tissue.
+The confirmed mean peaks were 18.2121 and 18.2162 N. The whole-procedure change equaled the final change. Net work increased by 0.001056 mJ [0.001034, 0.001077]. Mean time to confirmed release was unchanged at 16.2529 s. The increase persisted without enzyme, consistent with a mechanical contribution. There were no early releases in these pairs. These data cannot estimate that risk in tissue.
 
 ---
 
@@ -223,7 +223,7 @@ Only two exploratory cases retained a decrease under the strict individual-error
 
 The signs under protection and acceleration cleared the mean-based check and failed the worst-shift check. Splitting the bundles into 96 units gave −1.636, +0.279 and +1.906 mN, respectively. These calculations explain how the direction can change with the law or recovery even when local unloading succeeds. They do not demonstrate that timing a retreat to a spontaneous break is useful.
 
-A separate 3D check prescribed a single loss in seed 92002 and passed equilibrium and positive-Jacobian checks. Its conditioning solution supplied survival and axial history for a reduced pull. It is a numerical comparison within one geometry.
+A separate 3D check prescribed a single loss at 5.8 s in seed 92002 and passed equilibrium and positive-Jacobian checks. Only surface-cell snapshots enter playback. Survival and axial history pass to a reduced pull. It is a numerical comparison within one geometry.
 
 ---
 
@@ -248,7 +248,7 @@ The repeat comprised 24 designs and 15,360 assignments across five arms. In the 
 
 ## Missing peaks are outcomes
 
-With persistent hazard 0.145 h⁻¹, 23 of 128 roots released early in each enzyme arm with zero discordance. The remaining 105 paired peaks differed by +2.652 mN [0.342, 5.803], overlapping the numerical band. At persistent 0.5 h⁻¹ all released before pulling. We assigned no zero peaks. Splitting support thresholds changed eligibility, so the surviving sample cannot stand for all assignments.
+With persistent hazard 0.145 h⁻¹, 23 of 128 roots released early in each enzyme arm with zero discordance. The remaining 105 paired peaks differed by +2.652 mN [0.342, 5.803], overlapping the numerical band. At persistent 0.5 h⁻¹ all released before pulling. We left absent peaks undefined. Splitting support thresholds changed eligibility, so the surviving sample cannot stand for all assignments.
 
 ---
 
@@ -285,7 +285,7 @@ The engineering criterion was a 5% reduction in later peak, an assumption withou
 
 ## The fixture and local geometry
 
-The initial offset field balanced the axial component only. At unit specimen scale, summed tension was 0.17544 N. The ligament exerted (0.00749, 0.00588, approximately 0) N and (0.00052, −0.01382, −0.00415) N mm about the local origin. Lateral supports and clamps supplied the opposite wrench. These results concern a restrained incisor.
+The initial offset field balanced the axial component only. On the intermediate mesh at unit specimen scale, summed tension was 0.17544 N. The ligament exerted (0.00749, 0.00588, approximately 0) N and (0.00052, −0.01382, −0.00415) N mm about the local origin. Lateral supports and clamps supplied the opposite wrench. These results concern a restrained incisor.
 
 For a chord with root point r, unit direction n toward its socket endpoint and center c, the first-order shortening under translation u and rotation ω is n · u + [(r − c) × n] · ω. Strictly shortening all taut chords requires a motion with positive product against every row of this linear map. Nonnegative weights giving zero resultant rule it out by summation. Conversely, a separating plane supplies a solution if zero lies outside the row convex hull. Two opposite collinear fibers cannot both shorten by translation. Parallel fibers can.
 
@@ -303,7 +303,7 @@ A path within this box cannot put every initially loaded chord below its origina
 
 ## Integrated relief on common survivors
 
-At each tick we took the intersection of the passive and moving live masks. Let D be passive tension integrated on these sites, and N the moving tension on the same sites with the same passive chemical weights, in N h. Relief is 100(1 − N/D) when D > 0. We averaged within-draw ratios. No relief percentage is defined for the zero-tension denominator. The search separately penalized candidate disconnections. It optimized tension, with no objective for lowering the peak.
+At each tick we took the intersection of the passive and moving live masks. Let D be passive tension integrated on these sites, and N the moving tension on the same sites with the same passive chemical weights, in N h. Relief is 100(1 − N/D) when D > 0. We averaged within-draw ratios. No relief percentage is defined for the zero-tension denominator. The search retained every passive survivor in its objective, including sites lost by the moving arm. It minimized tension independently of the later peak.
 
 To bound this quantity under protection, we retained patches guaranteed to survive each quarter even at the maximum relaxed cleavage rate. Minimum passive weights and offsets give conservative contributions. A supporting plane to each displaced chord norm, a bound on rotation curvature and the positive tensile hinge give affine lower estimates. Summing those estimates before minimizing over the box yields a lower bound L on the moving integral. Since the entire passive integral D₀ bounds D above, relief cannot exceed 100(1 − L/D₀).
 
@@ -344,9 +344,9 @@ Combined motion produced the largest mean relief among the tested families. Tran
 
 *Figure 3. Each point represents one full-state versus passive comparison. Positive horizontal change means more connected area at shutoff. Positive vertical change means a higher reduced peak. Every pair had more cuts and positive integrated relief. Labeled extremes were selected after observing the outcome.*
 
-The common-weight main integral fell from 2.152 to 1.921 N h. On each arm’s own live set and weights it fell from 2.179 to 1.973 N h. Across shared patch area and time, 38.6% tightened in the main batch and 39.2% in reserve. Pooled middle-third relief reached 83.27% and 82.95%, while apical tension increased by 23.43% and 23.16%. Maximum sampled live strain reached 4.32% and 4.58%, from a 2% peak start. The middle and apical changes therefore had opposite signs.
+The mean integral on common survivors using passive weights in the main batch fell from 2.152 to 1.921 N h. On each arm’s own live set and weights it fell from 2.179 to 1.973 N h. Across shared patch area and time, 38.6% tightened in the main batch and 39.2% in reserve. Pooled middle-third relief reached 83.27% and 82.95%, while apical tension increased by 23.43% and 23.16%. Maximum sampled live strain reached 4.32% and 4.58%, from a 2% peak start. The middle and apical changes therefore had opposite signs.
 
-Every combined pair had greater total cleavage. Twelve retained more area. Twenty had higher later peaks, ten in each batch, including four with less connected area. Seed 96217, the largest increase, had 10.51% relief, 0.96 percentage points more cuts and 5.12 points more connected area. Peak rose from 8.998 to 10.225 N. Seed 96113, the largest decrease, fell from 11.220 to 9.590 N. These extremes illustrate how thresholds can change which patches carry load.
+Every combined pair had greater total cleavage. Twelve retained more area. Twenty had higher later peaks, ten in each batch, including four with less connected area. The outcome-selected case ref/base/96217, the largest increase, had 10.51% relief, 0.96 percentage points more cuts and 5.12 points more connected area. Peak rose from 8.998 to 10.225 N. Seed 96113, the largest decrease, fell from 11.220 to 9.590 N. These extremes illustrate how thresholds can change which patches carry load.
 
 In the main batch mean net work fell from 1.055 to 0.995 mJ. In reserve it fell from 1.050 to 0.984 mJ. The whole-procedure tensile maximum was the final peak in these comparisons. A descriptive work decrease does not identify the process that changed support.
 
@@ -424,7 +424,7 @@ Neither brief triggering nor prolonged feedback showed a reliable additional adv
 
 ## Reconstructing one comparison
 
-In the offline viewer, select the protective reference, base resolution and seed 96100. At 28,802 s the recorded pose follows the 28,800 s sample, 1 s delay and 1 s ramp. For site 8 the viewer reconstructs strain geometrically. Cleavage and effective activity belong to patch 18. The latter is cumulative in active hours at the last sample. Neither activity nor a new cut measurement was acquired during the ramp.
+In the offline viewer, select the protective reference, base resolution and seed 96100. At 28,802 s the recorded pose follows the 28,800 s sample, 1 s delay and 1 s ramp. For site 8 the viewer reconstructs strain geometrically. Cleavage and effective activity belong to patch 18. Activity is cumulative in active hours at the last sample. Neither activity nor a new cut measurement was acquired during the ramp.
 
 | Path | Strain % | Cleaved % | Active h | Axial N | Later peak N |
 |---|---|---|---|---|---|
