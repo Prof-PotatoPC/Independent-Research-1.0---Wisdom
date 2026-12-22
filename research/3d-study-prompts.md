@@ -1,6 +1,6 @@
 # Execution prompts for the 3D periodontal ligament study
 
-Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md), [9C · Independent checks](task-9c-handoff.md), [9D · Temporary relaxation](task-9d-handoff.md), [9E · Mechanical feasibility](task-9e-handoff.md), [9F · Biological evidence](task-9f-handoff.md) and [10 · Playback](task-10-handoff.md) have [archived outputs and handoffs](README.md). **Next up is [Task 11](#task-11).** Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
+Use one prompt at a time. Tasks 1–9, [9B · Prolonged conditioning](task-9b-handoff.md), [9C · Independent checks](task-9c-handoff.md), [9D · Temporary relaxation](task-9d-handoff.md), [9E · Mechanical feasibility](task-9e-handoff.md), [9F · Biological evidence](task-9f-handoff.md) and [10 · Playback](task-10-handoff.md) have [archived outputs and handoffs](README.md). [Task 11](#task-11) is complete. See the [illustrated paper](paper/v1.0.0/manuscript.pdf) and [final handoff](task-11-handoff.md). Keep the [original protocol](study-protocol-v1.0.0.md), [9B addendum](conditioning/v1.0.0/protocol.md) and completed results intact. [Why the plan changed](3d-study-roadmap.md#after-task-9b)
 
 | Order | Question to answer |
 |---|---|

@@ -21,12 +21,11 @@ The study uses public data to investigate collagen cleavage and load redistribut
 | 9E. Mechanical feasibility | [Motion search and maps](motion/v1.0.0/README.md) | [Finite bounds](motion/v1.0.0/methods.md) · [Paired simulations](motion/v1.0.0/results/effects.csv) · [Handoff](task-9e-handoff.md) |
 | 9F. Biological evidence | [Model comparison](biology/v1.0.0/README.md) | [Evidence](biology/v1.0.0/results/evidence.csv) · [Claims](biology/v1.0.0/claims.md) · [Handoff](task-9f-handoff.md) |
 | 10. Synchronized playback | [Viewer](../docs/viewer/index.html) | [Versioned cases](playback/v1.0.0/cases.json) · [Checks](playback/v1.0.0/verification.md) · [Handoff](task-10-handoff.md) |
+| 11. Computational paper | [Illustrated paper and appendices](paper/v1.0.0/manuscript.pdf) | [Release instructions](paper/v1.0.0/README.md) · [Data and code trace](paper/v1.0.0/trace.csv) · [Final handoff](task-11-handoff.md) |
 
-## Remaining work
+## Final result
 
-Start with the [Task 10 handoff](task-10-handoff.md) and [why the plan changed](3d-study-roadmap.md#after-task-9b). Use the shared context at the top of the [prompt file](3d-study-prompts.md) with one task at a time.
-
-[Task 11 · Paper and release](3d-study-prompts.md#task-11) links claims to evidence and tests reproduction.
+On the modeled incisor, bounded motion could unload some fibers while tightening others. Neither the later force benefit nor a timing advantage was reliable. [Reproduce the comparisons](task-11-handoff.md) and see [what evidence could change the conclusion](paper/v1.0.0/claim-audit.csv).
 
 ## Background and prototype
 

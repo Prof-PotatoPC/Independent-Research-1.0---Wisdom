@@ -2,6 +2,8 @@
 
 An independent computational dentistry study using public data. The periodontal ligament, or PDL, is the thin layer of fibers that holds a tooth root in its socket. The study asks whether stretch changes how quickly collagenase G cuts those fibers and whether briefly unloading surviving fibers after a break changes the force needed for a later pull.
 
+**[Read the illustrated computational paper](research/paper/v1.0.0/manuscript.pdf)** · [Reproduce the main results](research/paper/v1.0.0/README.md) · [Final handoff](research/task-11-handoff.md)
+
 ## Study progress
 
 | Task | Status | Start here |
@@ -21,12 +23,13 @@ An independent computational dentistry study using public data. The periodontal 
 | 9E. Test mechanical feasibility | Partial relief, peak benefit unresolved | [Results and maps](research/motion/v1.0.0/README.md) · [Mechanical proof](research/motion/v1.0.0/methods.md) · [Handoff](research/task-9e-handoff.md) |
 | 9F. Compare biological explanations | Native strain response unresolved | [Comparison](research/biology/v1.0.0/README.md) · [Claims](research/biology/v1.0.0/claims.md) · [Handoff](research/task-9f-handoff.md) |
 | 10. Verify 3D playback | Synchronized reference cases | [PDL Atlas](docs/viewer/index.html) · [Verification](research/playback/v1.0.0/verification.md) · [Handoff](research/task-10-handoff.md) |
+| 11. Paper and release | Complete · native mechanism and added force benefit unresolved | [Paper](research/paper/v1.0.0/manuscript.pdf) · [Claim audit](research/paper/v1.0.0/claim-audit.csv) · [Reproduction](research/paper/v1.0.0/README.md) |
 
 **Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
 
-**Next up is [Task 11](research/3d-study-prompts.md#task-11).** Download [PDL Atlas](docs/viewer/index.html) as a single HTML file or follow the [Task 10 handoff](research/task-10-handoff.md) to serve it locally. The earlier synthetic prototype remains separate.
+Download [PDL Atlas](docs/viewer/index.html) as a single HTML file or follow the [Task 10 handoff](research/task-10-handoff.md) to serve it locally. The earlier synthetic prototype remains separate.
 
-[Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Remaining prompts](research/README.md#remaining-work)
+[Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Study prompts](research/3d-study-prompts.md)
 
 ## Latest findings
 
