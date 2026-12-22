@@ -1,0 +1,21 @@
+1	Abstract and headline comparisons	biology:evidence biology:dental motor:primary motion:effects motion:resolution biology:discordance	biology:evidence motor:analysis motion:analysis biology:compare
+2	Protocol, estimands and addendum	study-protocol-v1.0.0.md @conditioning:protocol.md	study-protocol-v1.0.0.md
+3	Search, proxy scoring and exclusions	@independent-checks:screen/queries.csv @independent-checks:screen/hits.csv @independent-checks:screen/firecrawl.csv biology:evidence	independent-checks:search biology:evidence
+4	Initial slope, survival law and equivalence screens	biology:predictions @coupling:inputs.csv	coupling:kinetics sign-map:core
+5	Geometry, load sharing and intact model	@anatomy:quality.md intact:history intact:resolution @motor:methods.md	load-sharing:verify anatomy:verify intact:study motor:geometry
+6	Material, controls and stopping	@motion:data.md @motor:methods.md @conditioning:protocol.md	motor:trial conditioning:engine motion:motion_trial
+7	Pig counts, reading limits and donor overlap	biology:dental independent-checks:pig_check biology:evidence @evidence:source-notes/dental.md	biology:evidence independent-checks:observations
+8	Figure 1 and proxy comparison	@evidence:digitization/molecular-timecourses.csv @evidence:digitization/molecular-axis-calibrations.csv cleavage-rules:molecular-parameters biology:beads biology:fibrils biology:tissue	cleavage-rules:molecular biology:evidence paper:review
+9	Table 1, failures, virtual assay and fixed hold	coupling:endpoints coupling:regional independent-checks:human_check independent-checks:swine_check @intact:calibration.md	coupling:run intact:swine independent-checks:observations
+10	Table 2, true losses and replay	motor:detector_audit motor:primary motor:analysis motor:example motor:unloading motor:disposition	motor:audit motor:analysis
+11	Table 3, sensitivity and secondary timing checks	sign-map:effects sign-map:strict sign-map:spatial motor:resolution independent-checks:resolution independent-checks:guided_summary	sign-map:grid sign-map:report independent-checks:summarize
+12	Table 4, sensor activity and early outcomes	conditioning:primary conditioning:resolution independent-checks:soak_summary independent-checks:disposition independent-checks:calls independent-checks:path_summary	conditioning:analysis independent-checks:summarize independent-checks:paths
+13	Table 5, starting states and offset contrasts	relaxation:starts relaxation:start_differences relaxation:starting_summary relaxation:curves relaxation:paired	relaxation:archive relaxation:analysis
+14	Benchmarks, fixture and finite certificate	relaxation:targets motion:balance @motion:methods.md	relaxation:analysis motion:mechanics
+15	Bound, guards and optimizer	motion:pairs_main motion:pairs_check motion:runs_main motion:runs_check @motion:plan.md	motion:optimize motion:motion_trial motion:clearance motion:verify
+16	Table 6 and Figure 2	motion:effects motion:resolution motion:pairs_main motion:pairs_check @motion:results/search_main.csv.gz @motion:results/search_check.csv.gz	motion:analysis motion:verify paper:review
+17	Figure 3, connected support and outcome-selected examples	motion:regions motion:means motion:runs_main motion:runs_check motion:pairs_main motion:pairs_check biology:discordance	motion:spatial motion:analysis biology:compare paper:review
+18	Table 7, control interactions and sensitivity	motion:effects biology:contrasts biology:history_checks	biology:compare motion:analysis
+19	Table 8, rival models and assumed priors	biology:predictions biology:transfer biology:history_checks biology:prior_odds independent-checks:rivals	biology:evidence biology:compare independent-checks:experiments
+20	Sensitivity, attrition and computational checks	relaxation:curves independent-checks:analytic_errors @playback:verification.md	independent-checks:independent playback:verify
+21	Playback and reproduction	@playback:cases.json @playback:browser.json @playback:verification.md @motion:results/motions_main.csv.gz @motion:results/pulls_main.csv.gz	playback:verify @playback:verify.mjs paper:review
