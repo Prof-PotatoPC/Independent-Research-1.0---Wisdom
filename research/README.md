@@ -1,5 +1,7 @@
 # Research index
 
+[Browse by task](../tasks/README.md) · [Open figure gallery](../figures/README.md) · [Read the paper](paper/v1.0.0/manuscript.pdf) · [Study home](../README.md)
+
 The study uses public data to investigate collagen cleavage and load redistribution in the periodontal ligament. The [roadmap](3d-study-roadmap.md) sets out the sequence of experiments and checks. The [task prompts](3d-study-prompts.md) specify each deliverable.
 
 ## Completed work

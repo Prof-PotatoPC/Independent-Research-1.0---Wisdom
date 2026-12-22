@@ -1,37 +1,64 @@
 # Periodontal ligament mechanics study
 
-An independent computational dentistry study using public data. The periodontal ligament, or PDL, is the thin layer of fibers that holds a tooth root in its socket. The study asks whether stretch changes how quickly collagenase G cuts those fibers and whether briefly unloading surviving fibers after a break changes the force needed for a later pull.
+This computational study asks whether stretch changes collagen cleavage and whether unloading the ligament makes a later tooth pull easier. It uses public measurements and simulations of a single guided incisor.
 
-**[Read the illustrated computational paper](research/paper/v1.0.0/manuscript.pdf)** · [Reproduce the main results](research/paper/v1.0.0/README.md) · [Final handoff](research/task-11-handoff.md)
+**[Read the paper](research/paper/v1.0.0/manuscript.pdf)** · **[Browse tasks](tasks/README.md)** · **[Browse figures](figures/README.md)** · [Download the viewer](docs/viewer/index.html) · [Reproduce the results](research/paper/v1.0.0/README.md)
 
-## Study progress
+[![Three matched simulations of the guided incisor in PDL Atlas](figures/10-synchronized-playback.png)](tasks/10-viewer/README.md)
 
-| Task | Status | Start here |
-| --- | --- | --- |
-| 1. Design the comparisons | Complete | [Study protocol](research/study-protocol-v1.0.0.md) |
-| 2. Build the public evidence dataset | Complete | [Evidence release](research/evidence/v1.0.0/README.md) |
-| 3. Compare cleavage rules | Complete | [Figure 1 and results](research/cleavage-rules/v1.0.0/README.md) |
-| 4. Derive load redistribution after a cut | Complete | [Mathematical note and solver benchmark](research/load-sharing/v1.0.0/README.md) · [Handoff](research/task-4-handoff.md) |
-| 5. Prepare the 3D anatomical reference | Complete | [FDI 31 geometry and fiber fields](research/anatomy/v1.0.0/README.md) · [Mesh checks](research/anatomy/v1.0.0/quality.md) · [Handoff](research/task-5-handoff.md) |
-| 6. Test intact mechanics | Numerical checks passed, validation limited | [Solver and results](research/intact/v1.0.0/README.md) · [Handoff](research/task-6-handoff.md) |
-| 7. Couple cleavage to the 3D ligament | Conditional scenarios verified | [Results and figure](research/coupling/v1.0.0/README.md) · [ParaView playback](research/coupling/v1.0.0/results/Task7-ParaView.zip) · [Handoff](research/task-7-handoff.md) |
-| 8. Test motor retreat | Conditional benchmark complete | [Matched extractions](research/motor/v1.0.0/README.md) · [Event trace](research/motor/v1.0.0/results/event.png) · [Handoff](research/task-8-handoff.md) |
-| 9. Map changes in direction | Conditional sensitivity analysis complete | [Sign map](research/sign-map/v1.0.0/README.md) · [Claims](research/sign-map/v1.0.0/claims.md) · [Handoff](research/task-9-handoff.md) |
-| 9B. Test passive conditioning | No resolved motor advantage | [Report and figure](research/conditioning/v1.0.0/README.md) · [Protocol addendum](research/conditioning/v1.0.0/protocol.md) · [Handoff](research/task-9b-handoff.md) |
-| 9C. Challenge the explanation and size | No resolved added benefit in 128 reference pairs | [Report and figure](research/independent-checks/v1.0.0/README.md) · [Evidence](research/independent-checks/v1.0.0/evidence.md) · [Claims](research/independent-checks/v1.0.0/claims.md) · [Handoff](research/task-9c-handoff.md) |
-| 9D. Test temporary relief | Benefit depends on the biological rule and support loss | [Report and figure](research/relaxation/v1.0.0/README.md) · [Plan](research/relaxation/v1.0.0/plan.md) · [Handoff](research/task-9d-handoff.md) |
-| 9E. Test mechanical feasibility | Partial relief, peak benefit unresolved | [Results and maps](research/motion/v1.0.0/README.md) · [Mechanical proof](research/motion/v1.0.0/methods.md) · [Handoff](research/task-9e-handoff.md) |
-| 9F. Compare biological explanations | Native strain response unresolved | [Comparison](research/biology/v1.0.0/README.md) · [Claims](research/biology/v1.0.0/claims.md) · [Handoff](research/task-9f-handoff.md) |
-| 10. Verify 3D playback | Synchronized reference cases | [PDL Atlas](docs/viewer/index.html) · [Verification](research/playback/v1.0.0/verification.md) · [Handoff](research/task-10-handoff.md) |
-| 11. Paper and release | Complete · native mechanism and added force benefit unresolved | [Paper](research/paper/v1.0.0/manuscript.pdf) · [Claim audit](research/paper/v1.0.0/claim-audit.csv) · [Reproduction](research/paper/v1.0.0/README.md) |
+The simulated motion relieved about 11% of integrated tension. Some regions tightened, and the later force benefit remained uncertain. The [evidence review](tasks/09F-biological-evidence/README.md) explains why the strain response in native ligament is still unresolved.
 
-**Task 9B** found a small increase in simulated cleavage under assumed stretch protection. Unloading left the same attachments connected in all 64 reference pairs. The later peak change was below numerical resolution. See [why the starting tension matters](research/3d-study-roadmap.md#after-task-9b).
+## Browse by task
 
-Download [PDL Atlas](docs/viewer/index.html) as a single HTML file or follow the [Task 10 handoff](research/task-10-handoff.md) to serve it locally. The earlier synthetic prototype remains separate.
+Open a task to find its report, inputs, code, checks and figures. The [task index](tasks/README.md) also links directly to each handoff.
 
-[Research index](research/README.md) · [Full study roadmap](research/3d-study-roadmap.md) · [Study prompts](research/3d-study-prompts.md)
+### Design and evidence
 
-## Latest findings
+| Task | Research question |
+| --- | --- |
+| [1 · Study design](tasks/01-study-design/README.md) | Which comparisons can answer the original research questions? |
+| [2 · Public evidence](tasks/02-evidence/README.md) | What measurements were available, and how were they recovered? |
+| [3 · Cleavage models across assays](tasks/03-assay-comparisons/README.md) | Which model predicts an omitted load in each preparation? |
+
+### Mechanics and anatomy
+
+| Task | Research question |
+| --- | --- |
+| [4 · Load sharing after a cut](tasks/04-load-sharing/README.md) | When does retreat actually unload the surviving fibers? |
+| [5 · Incisor geometry and meshes](tasks/05-anatomy/README.md) | How was the FDI 31 tooth and socket reconstructed? |
+| [6 · Intact ligament mechanics](tasks/06-intact-mechanics/README.md) | How well does the intact model reproduce the mechanical measurements? |
+| [7 · Spatial cleavage and weakening](tasks/07-spatial-cleavage/README.md) | How do fixed strain and a fixed root pose differ? |
+
+### Motion and sensitivity
+
+| Task | Research question |
+| --- | --- |
+| [8 · Event-triggered motor retreat](tasks/08-motor-retreat/README.md) | Does retreat after a loss change the later pull compared with a pause, continued advance or replay? |
+| [9 · Sensitivity and sign changes](tasks/09-sensitivity/README.md) | Which assumptions can reverse the effect of retreat? |
+
+### Prolonged exposure and biological interpretation
+
+| Task | Research question |
+| --- | --- |
+| [9B · Prolonged conditioning](tasks/09B-conditioning/README.md) | Does a brief axial correction during exposure add to passive waiting? |
+| [9C · Independent checks](tasks/09C-independent-checks/README.md) | Do new virtual draws or independent measurements change the interpretation? |
+| [9D · Starting strain and ideal relief](tasks/09D-ideal-relief/README.md) | How does starting relaxed differ from relieving tension after a common start? |
+| [9E · Feasible tooth motion](tasks/09E-motion/README.md) | How much integrated tension can a bounded rigid motion relieve? |
+| [9F · Biological explanations](tasks/09F-biological-evidence/README.md) | Can the evidence distinguish intrinsic protection, restricted access and damage? |
+
+### Viewer and paper
+
+| Task | Research question |
+| --- | --- |
+| [10 · Synchronized 3D viewer](tasks/10-viewer/README.md) | How can a reader inspect the recorded poses, local fields and later peaks? |
+| [11 · Computational paper and release](tasks/11-paper/README.md) | What did the study establish, and how can a reader reproduce it? |
+
+## Study records
+
+[Final handoff](research/task-11-handoff.md) · [Claim audit](research/paper/v1.0.0/claim-audit.csv) · [Data and figure sources](research/paper/v1.0.0/trace.csv) · [Study roadmap](research/3d-study-roadmap.md) · [Original prompts](research/3d-study-prompts.md)
+
+<details>
+<summary>Findings by stage</summary>
 
 [Task 9F](research/biology/v1.0.0/README.md) found that lower intrinsic cleavage and less active enzyme reaching strained collagen could give the same simulated cuts and forces. The [reviewed evidence](research/biology/v1.0.0/results/evidence.csv) cannot distinguish them in native PDL. More simulated cuts also did not guarantee a lower peak. [Matched cases](research/biology/v1.0.0/results/discordance.csv)
 
@@ -49,13 +76,15 @@ The 3D model produced the same cleavage and tooth-force histories under two diff
 
 The model that best predicted a new load depended on the experiment. A constant rate predicted the Adhikari bead data best. In Camp's bead experiment, a rate that kept slowing with force predicted too many beads remaining at the highest load. The response of native PDL to the dental enzyme remains unresolved. [Figure 1 reading guide](research/cleavage-rules/v1.0.0/README.md#how-to-read-figure-1) · [Camp et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3299535/#F4) · [Adhikari et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4800024/#F2)
 
+</details>
+
 ## Repository guide
 
 | Folder | Contents |
 | --- | --- |
-| [`research/`](research/) | Study plan, versioned evidence and analyses, and handoffs |
-| [`research/background/`](research/background/) | Original wisdom-tooth literature review, exploratory notes, and an early synthetic model |
-| [`docs/`](docs/) | Ligament Mechanics Lab browser prototype, which uses synthetic examples |
-| [`tests/`](tests/) | Verification for the browser prototype |
-
-[Prototype setup and reproduction](docs/README.md)
+| [tasks](tasks/) | Numbered study sections with links to results, data, checks and handoffs |
+| [figures](figures/) | Main graphs, supplementary figures and viewer screenshots |
+| [research](research/) | Versioned source data, analyses, geometry, model code and release materials |
+| [docs/viewer](docs/viewer/) | PDL Atlas, the standalone browser viewer for archived cases |
+| [research/background](research/background/) | Literature review and early conceptual work |
+| [docs](docs/README.md) and [tests](tests/) | Earlier synthetic browser prototype and its tests |

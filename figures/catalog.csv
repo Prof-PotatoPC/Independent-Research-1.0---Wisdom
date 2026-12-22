@@ -1,0 +1,27 @@
+task,figure,title,category,file,original,sha256
+1,S01,Why peak and work can differ,Synthetic background,00-background-release-curves.png,research/background/release_curves.png,c1b26ed08591a0cb5bf9e2ad6d8f41cfbff59be4e7b05335f8dd575a9739d96c
+3,S02,Assay-specific model comparisons,Study figure,03-assay-comparisons.png,research/cleavage-rules/v1.0.0/results/figure-1.png,4777c2b79e0c516e7de7fe92d6e521671b56939fef34c20b8d03d815ac8997ab
+3,S02,Assay-specific model comparisons,Alternate PDF,03-assay-comparisons.pdf,research/cleavage-rules/v1.0.0/results/figure-1.pdf,52ac8c401ac394a348dd3c776b8ba296443484c8e9f8ffb5d224f034da37eef3
+5,S03,The reconstructed incisor in section,Study figure,05-incisor-sections.png,research/anatomy/v1.0.0/sections.png,08f64cdae173ae58103a877b0bbabd46e01cde653cb5240accb2b10948f9c317
+6,S04,Checks on intact mechanics,Study figure,06-intact-mechanics.png,research/intact/v1.0.0/results/comparison.png,2b4b12d03814cbca684e7adf13270d3c9035fb2495a0e078564a4824b1c070b2
+7,S05,Fixed strain and a fixed root pose,Study figure,07-spatial-cleavage.png,research/coupling/v1.0.0/results/coupling.png,8cdf5ccca30001c0d4c63ff5815e63a243acdff65cf859efbfee98b0d8522cd1
+8,S06,The signal at a partial loss,Study figure,08a-loss-and-retreat.png,research/motor/v1.0.0/results/event.png,54d9ad13b7852d18e61e622c973fb309c485e511c386455f8f0587f00fdbb0ae
+8,S07,Pause and replay as controls,Study figure,08b-pause-and-replay.png,research/motor/v1.0.0/results/contrast.png,6a1423d43819df95f4cc2751b6ba2f7ec99a31190f2c78502db65e7b8fdcefa0
+9,S08,When the sign changes,Study figure,09-sensitivity-map.png,research/sign-map/v1.0.0/results/sign-map.png,ff6ee291e45ac3d9b4a2e9d7952f161f6a407d78700b75cdee196593dd17d5d3
+9B,S09,One correction during a passive soak,Study figure,09B-axial-conditioning.png,research/conditioning/v1.0.0/results/conditioning.png,27954f0412d3391ebe009d8fa3a9676cf251cef0d16a0a1030ecfec34e6942ed
+9C,S10,The independent draw challenge,Study figure,09C-independent-checks.png,research/independent-checks/v1.0.0/results/checks.png,2ab7bf15b35eeb0b7ea8d223a93893d8611e6225cd3ae898d0fc7a952fc82c39
+9D,S11,Ideal relief from a common starting state,Study figure,09D-ideal-relief.png,research/relaxation/v1.0.0/results/relief.png,7d4c9eb3fbc3a6d2e537f57e931aacd045818e47dd142c1596fc76b42a8fce4e
+9E,S12,What bounded motion achieved,Study figure,09E-1-motion-comparison.png,research/motion/v1.0.0/results/comparison.png,57db43cbd3b382108bc9ad146f0b6f031cc257da9099c3237629f56a9e606c75
+9E,S13,Where tension moved,Study figure,09E-2-regional-tension.png,research/motion/v1.0.0/results/regions.png,dfa8d76a66d4fe709b587f3119d9a8d67e14a002ffaa8b0a73b6980c354bea11
+9F,S14,What could distinguish rival explanations,Study figure,09F-1-biological-mechanisms.png,research/biology/v1.0.0/results/mechanisms.png,2ed82c62422fe8539ba08061307fba51725769f62652070e627e200ad7cf7f5b
+9F,S15,From available support to the pull peak,Study figure,09F-2-connected-support.png,research/biology/v1.0.0/results/support.png,e719351b95a16b28262b345922f070b08a6f180301d1123e213c404762ece31e
+10,S16,Synchronized playback of the three paths,Study figure,10-synchronized-playback.png,research/playback/v1.0.0/preview.png,d913d1bae83c13ef26dc6fe46f3e08722eebac7766037d3211f8073eccd083b3
+11,Fig. 1,Bead survival at 15 pN,Main figure,11-1-bead-survival.svg,research/paper/v1.0.0/example/curve.svg,09800c608f25ab00fdafa3c2d3e372dc916cb6bb4f190eb05002a5b081d89d36
+11,Fig. 2,Tension relief and later peak differences,Main figure,11-2-motion-effects.svg,research/paper/v1.0.0/example/motion.svg,9b61614f06f7fc2d3f5e67c6dae07ced1b65762280ebc6491b7e1fe8154e5120
+11,Fig. 3,Connected area and later peak changes,Main figure,11-3-area-and-peak.svg,research/paper/v1.0.0/example/discordance.svg,1578facc64e0154ece57e09c03ddc181a8d7537524ff4e4feb1ed96d5d61c5b6
+10,,Matched conditioning on desktop,Browser check,viewer/desktop.png,research/playback/v1.0.0/.cache/desktop.png,dcdd1a15aa9d8e1e0a5a7ccfc082599d83e44b664bbd9f3f482f32aeaff65877
+10,,Reduced axial pull,Browser check,viewer/pull.png,research/playback/v1.0.0/.cache/pull.png,33e4a9358328c7cb43451ea1f65f1ead5a0c56f4ebf1c2f6a87eda09d65aedcc
+10,,Hypothetical relief targets,Browser check,viewer/ideal.png,research/playback/v1.0.0/.cache/ideal.png,a489dc1b15f142ba6aba14aaded1b3cc998ac8a3c2816c6ecda66f2b51d4898d
+10,,Protection and access comparison,Browser check,viewer/tie.png,research/playback/v1.0.0/.cache/tie.png,11d11300c8ca120630c14af81ef30a128f6d7c8141ff114a484a95b2ae3c2624
+10,,Finite-element snapshots,Browser check,viewer/fe.png,research/playback/v1.0.0/.cache/fe.png,b91c7a83ed6a2e9295b7bcbdb78870b1c31ae48a380f6bcc3173b82c807b67a6
+10,,Mobile layout,Browser check,viewer/mobile.png,research/playback/v1.0.0/.cache/mobile.png,1ccc4c207f12c801ae7d44288d236ee92bf5f83ffe7264cdb1f731a30170f2bf
